@@ -13,3 +13,5 @@
 - archive the Espressif DXF link and exclude the unneeded radio. See the source manifest under AUX.
 - record the optional converter without inventing a footprint. See the source manifest under DC.
 - [cad: name the master layout Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a91594b41908d80c6858b48f) — Reused empty Part Studio 1. Confirmed zero user features and no prior assembly instances. Read back the new tab name.
+
+- [assembly: designate the original assembly as the Stage 1 root](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Confirmed the root was empty and retained its existing element ID. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/c1f26fbe2f77af5cb562f532/e/a2084b790cf7301ee7638760).
