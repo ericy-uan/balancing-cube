@@ -1,0 +1,18 @@
+{
+  "ref": "SW",
+  "name": "NKK S1A cutoff candidate",
+  "model": "S1A",
+  "status": "packaging candidate only",
+  "footprint": [
+    18,
+    30
+  ],
+  "body": 23.7,
+  "lugs": 5.7,
+  "panel_cutout": 12.5,
+  "bushing": 10,
+  "lever": 17.5,
+  "angle_total_deg": 25,
+  "resistive_A": 20,
+  "rating_VDC": 30
+}

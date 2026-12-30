@@ -43,3 +43,11 @@ Retrieved the DXF for reference only. The module name does not identify the exis
 ## DC · DearRoad converter
 
 [8–40 V to 5 V, advertised 10 A](https://item.jd.com/54284108709.html). JD did not expose a verifiable outline or datasheet. No separate 5 V load is established here. Leave this module offboard. Check the controller input range and any regulator requirements before electrical integration. If needed, confirm the actual case, cooling, conductor exits and mounting holes, then reopen the packaging review.
+
+## SW · NKK S1A cutoff candidate
+
+[Manufacturer and 3D CAD selector](https://www.nkkswitches.com/wp-content/themes/impress-blank/search/inc/part.php?part_no=S1A) · [Series S drawing, p. 3](https://www.nkk.com/pdf/toggle_S.pdf#page=3)
+
+S1A is a maintained SPST ON–OFF toggle with solder lugs, Ø12.5 panel hole, M12 × 1 bush, 17.5 actuator and 25° total travel. The family drawing indicates an 18 × 30 footprint, 23.7 body, 5.7 terminal projection and 10 mm bush. Confirm the current outline and insulation boots before machining. Recess the control to protect it while leaving room to reach it.
+
+The published 20 A at 30 V DC is a resistive rating. That voltage exceeds the 25.2 V full static battery voltage by 4.8 V. The rating alone does not verify opening a live motor bus, controller inrush, arc endurance, transient margin or regeneration. Require DC load approval and fault checks before use.
