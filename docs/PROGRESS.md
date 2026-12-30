@@ -31,3 +31,5 @@
 - [cad: create Panels · Drive and service Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1) — Define removable faces independently of the frame, with access and recessed heads inside the cube. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/2fecd2f456083d126f2ea635/e/e9940414f36c759a1e11f5d1).
 
 - [cad: create C58A · Controller reference Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/dcf38075ff7e2fb8df1f3906) — Carry the controller, onboard IMU and connector spaces without assuming a hole pattern. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/6af05289c1238dec5f164c34/e/dcf38075ff7e2fb8df1f3906).
+
+- [cad: create E626S · Kit battery Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/adc284a1de49b75849f69d18) — Separate the documented 85.6 × 61.6 × 42 mm E626S from its removable supports. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/1f5d7b9a54e02e6ab0070609/e/adc284a1de49b75849f69d18).
