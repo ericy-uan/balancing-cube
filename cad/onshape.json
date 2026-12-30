@@ -113,7 +113,7 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1",
       "name": "07 | Panels · Drive and service",
       "kind": "PARTSTUDIO",
-      "mid": "bf337fd5d00f43b05c2871dd",
+      "mid": "07849536bd8d1a2c7890ce0f",
       "parts": [
         {
           "id": "JHD",
@@ -122,11 +122,16 @@
         {
           "id": "R2BD",
           "name": "Port | instrument service panel"
+        },
+        {
+          "id": "RKFD",
+          "name": "Rear | slotted service panel"
         }
       ],
       "features": {
         "FIHqPSaBSYTFHZK_0": "cad: assign the common drive glazing and fastener datums",
-        "FJovIa8gw4iLAKc_1": "cad: form the slotted electronics access face"
+        "FJovIa8gw4iLAKc_1": "cad: form the slotted electronics access face",
+        "FKPHOCoaCnTpATL_2": "cad: add the slotted rear closure to the panel studio"
       }
     },
     "dcf38075ff7e2fb8df1f3906": {
