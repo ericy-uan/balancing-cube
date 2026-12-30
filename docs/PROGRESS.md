@@ -1,0 +1,7 @@
+# CAD history
+
+[Target workspace](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a91594b41908d80c6858b48f) · [Commit history](https://github.com/ericy-uan/balancing-cube/commits/main/)
+
+## 2026-12-30
+
+- Established the design brief, controlled scope, initial BOM and source policy. The repository had no existing commits. No geometry was changed at this checkpoint.

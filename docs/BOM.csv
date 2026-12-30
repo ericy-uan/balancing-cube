@@ -1,0 +1,20 @@
+ref,qty,item,basis,status
+M,3,WHEELTEC BM50 standard 24 V with driver and encoder,user selection,verify mounting and 24 V geometry
+W,3,CNC reaction wheel,6061-T6 candidate,design required
+H,3,Shaft interface,custom,confirm shaft and positive retention
+MT,3,Motor carrier,printed PLA candidate,confirm bolts
+FR,1,Frame set,printed PLA candidate,design required
+G,3,Rotor guard set,custom,containment unqualified
+PA,TBD,Removable panels,custom,design required
+C,1,WHEELTEC C58A with IMU and OLED,user selection,verify board and plugs
+BT,1,WHEELTEC 24 V 2550 mAh kit battery,user selection,verify case jack and mass
+TR,1,Electronics tray and battery restraint set,custom,design required
+SW,1,DC isolator,candidate pending,verify ratings and outline
+F,1,DC fuse and holder,candidate pending,verify coordination
+J,TBD,WAGO 221-415,distribution as required,verify wiring
+WH,3,Motor lead set,supplied,verify ends and length
+PW,1,Battery and power lead set,supplied plus distribution,verify topology and gauge
+HW,TBD,Fasteners and inserts,steel or brass as applicable,design required
+CH,0,External charger,kit accessory,offboard
+AUX,0,ESP32-WROOM board,wireless optional,no Stage 1 requirement
+DC,0,DearRoad 5 V converter,optional,no confirmed auxiliary load
