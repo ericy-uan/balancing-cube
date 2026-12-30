@@ -1,0 +1,26 @@
+"""Contact frame and service covers. The envelope is ±75 mm in all directions."""
+from geometry import *
+from drive import lug_xy
+
+corners=[(i*58.5,j*58.5) for i in (-1,1) for j in (-1,1)]
+offset=-6
+p=Part('Frame',5,'Frame | twelve contact rails','PLA','173542',
+       'Single printed frame proposed. Outer rails set the contact planes. Thread reservations require inserts or a validated tapping process.')
+seat=p.dim('seatDepth','Panel recess depth',3.5)
+lip=p.dim('aperture','Opening between backing ledges',125.6)
+pocket=p.dim('panelPocket','Face pocket width',133)
+half=pocket/2
+cuts=[box(-half,half,-half,half,-half,half)]
+for axis in range(3):
+    for side in (-1,1):
+        lower,upper=(75-seat,76) if side>0 else (-76,-75+seat)
+        def window(a,b,c,d):
+            return ('B',cycle((-a,-b,c),axis),cycle((a,b,d),axis))
+        cuts.extend([window(half,half,lower,upper),window(lip/2,53,-76,76),window(53,lip/2,-76,76)] if side==1 else [window(half,half,lower,upper)])
+        for x,y in corners:
+            cuts.append(cylinder(cycle((x,y,side*65.9),axis),cycle((x,y,side*72),axis),1.52))
+p.solid=cut(native_block(150,150,150),*cuts)
+# Ordered connectors for the three cartridges, then the three service covers.
+for k in (0,1,2):p.mc(cycle((offset,offset,53),k),cycle(Z,k),cycle(X,k))
+for k in (0,1,2):p.mc(cycle((0,0,-71.5),k),cycle(NEG_Z,k),cycle(X,k))
+p.mc(O)
