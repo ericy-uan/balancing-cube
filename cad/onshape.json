@@ -160,11 +160,12 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2",
       "name": "80 | Drive module · single axis",
       "kind": "ASSEMBLY",
-      "mid": "84b7aa25efe10f133418c09e",
+      "mid": "b2e8408071b9fbfe69dc7677",
       "features": {
         "MtNFiAZML/gOwtxbE": "assembly: fasten the BM50 case to the carrier",
         "MXBv7iT9U9uEALjLr": "assembly: allow shaft rotation about the bearing axis",
-        "MDkXXLEIbVGOvovvz": "assembly: fasten the clamp to the output shaft"
+        "MDkXXLEIbVGOvovvz": "assembly: fasten the clamp to the output shaft",
+        "MIMbGbCubwuPvmrBE": "assembly: fasten the CNC reaction wheel to the hub"
       }
     }
   }
