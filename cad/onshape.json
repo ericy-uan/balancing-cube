@@ -113,15 +113,20 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1",
       "name": "07 | Panels · Drive and service",
       "kind": "PARTSTUDIO",
-      "mid": "00f24356e2cef7f993875fe3",
+      "mid": "bf337fd5d00f43b05c2871dd",
       "parts": [
         {
           "id": "JHD",
           "name": "Window | recessed drive face"
+        },
+        {
+          "id": "R2BD",
+          "name": "Port | instrument service panel"
         }
       ],
       "features": {
-        "FIHqPSaBSYTFHZK_0": "cad: assign the common drive glazing and fastener datums"
+        "FIHqPSaBSYTFHZK_0": "cad: assign the common drive glazing and fastener datums",
+        "FJovIa8gw4iLAKc_1": "cad: form the slotted electronics access face"
       }
     },
     "dcf38075ff7e2fb8df1f3906": {
