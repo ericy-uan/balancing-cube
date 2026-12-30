@@ -34,15 +34,16 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/18bad0e519749e0b5fe12325",
       "name": "02 | Flywheel · 6061-T6",
       "kind": "PARTSTUDIO",
-      "mid": "0baea69319c6fed1014aa127",
+      "mid": "18f05eb84b4c1cc2befad395",
       "features": {
         "FSTyXEbJqsDrq6u_0": "cad: constrain the 100 mm wheel blank",
-        "FJHxNiaU2sz3qfP_0": "cad: extrude the common flywheel stock"
+        "FJHxNiaU2sz3qfP_0": "cad: extrude the common flywheel stock",
+        "FcqO4xA2ZJwzRlA_1": "cad: machine the native wheel stock into the six-window rotor"
       },
       "parts": [
         {
           "id": "JHD",
-          "name": "Part 1"
+          "name": "Rotor | six-window CNC wheel"
         }
       ]
     },
