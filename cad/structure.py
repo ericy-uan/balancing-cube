@@ -64,3 +64,7 @@ p=Part('LogicCover',7,'Port | instrument service panel','PLA','224554',
        'Removable negative X panel. Four recessed mounting positions keep the controller tray independent from the motor modules.')
 service(p,1,tray_locs,vents([(i*22,z) for i in (-1,1) for z in (-51,-43,-35,-27)],29))
 p.mc(O)
+
+p=Part('RearCover',7,'Rear | slotted service panel','PLA','224554',
+       'Negative Y service panel. The assembly can be inspected from this side after power isolation and removal of the cover.')
+service(p,2,reliefs=vents([(i*24,z) for i in (-1,1) for z in (-46,-38,-30,-22,22,30,38,46)],34))
