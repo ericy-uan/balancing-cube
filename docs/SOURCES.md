@@ -33,3 +33,9 @@ User identification and advertisement give STM32F407VET6, an onboard nine-axis s
 [Manufacturer CAD selector, project 0221-0415_0999-0962](https://wago-embedded.customer-domain.wago.com/3d-cad-models/?info=wago%2Fpg07%2Fserie221%2F0221-0415_0999-0962.prj) · [Product page](https://www.wago.com/global/p/221-415)
 
 The manufacturer's high-detail CAD listing specifies 29.80 width × 18.30 depth × 8.15 height, 4.048 g and 11 mm strip length. Reserve separate housings for positive and return if this topology is needed. Avoid exposed moving parts and allow lever operation before fitting the service cover. The listed 32 A and 450 V do not establish harness, DC interruption or battery ratings. Use an original dimensional proxy pending exact vendor CAD and clearance checks.
+
+## AUX · Existing ESP32-WROOM board
+
+[Official V4 guide](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html) · [Official dimension DXF](https://dl.espressif.com/dl/schematics/esp32_devkitc_v4_dimensions.dxf)
+
+Retrieved the DXF for reference only. The module name does not identify the existing carrier revision. The user-supplied DevKitC V4 comparison is 48.2 × 27.9 and 54.4 overall. Obtain board markings and a photo or measurements before using that outline. No wireless feature is needed for the agreed mechanical stage. Quantity zero, no duplicate IMU.

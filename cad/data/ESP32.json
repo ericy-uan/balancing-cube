@@ -1,0 +1,7 @@
+{
+  "ref": "AUX",
+  "name": "Existing ESP32-WROOM board",
+  "installed": false,
+  "existing_revision": null,
+  "comparison_only": "DevKitC V4"
+}
