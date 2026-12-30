@@ -40,3 +40,17 @@ p.solid=cut(blank(50,60.5,69.5),cyl(hubdiam/2,59,71),
     cut(cyl(51,68.8,70),cone(50.2,49,68.8,70)),
     cut(cyl(51,60,61.2),cone(49,50.2,60,61.2)))
 p.mc((0,0,53))
+
+p=Part('Hub',3,'Split flange | provisional shaft clamp','AL','DE8742',
+       'Concept clamp. Bore fit, D-flat, hub slip capacity, bolt preload, residual imbalance and axial retention are unresolved.')
+bore=p.dim('shaftHole','Nominal bore reservation',6.05)
+sleeve=p.dim('registerOD','Sleeve diameter',23.6)
+pitch=p.dim('boltPitch','Rotor bolt pitch diameter',31)
+split=p.dim('slotWidth','Split width',0.8)
+# Place the split between adjacent flange screws. Fit the wheel after access to the pinch screw.
+p.solid=cut(union(cyl(18.5,57,60.5),cyl(sleeve/2,60,69.25)),
+    cyl(bore/2,56,70),box(-split/2,split/2,0,20,56,70),
+    cylinder((-14,7.2,64),(14,7.2,64),1.55),
+    cylinder((3.5,7.2,64),(14,7.2,64),2.95),
+    *(cyl(1.52,56.8,61,x,y) for x,y in ring(6,pitch/2)))
+p.mc((0,0,53))
