@@ -70,3 +70,11 @@ p.solid=cut(ear_disc(55.5,53,56.5),cyl(opening/2,52,57),
     *(cyl(1.72,52.8,57,x,y) for x,y in lug_xy),
     *(cyl(11,55.4,57,x,y) for x,y in ring(8,38,22.5)))
 p.mc((0,0,53))
+
+p=Part('Shield',6,'Shroud | continuous radial guard','PC','C07832',
+       'Proposed polycarbonate radial barrier and spacer. Containment, fragment impact and mounting strength require independent qualification.')
+inside=p.dim('shellBore','Guard inside diameter',107)
+outside=p.dim('shellOD','Outer diameter before lugs',113)
+p.solid=cut(ear_disc(outside/2,56.5,71.5),cyl(inside/2,56,72),
+    *(cyl(1.72,56,72,x,y) for x,y in lug_xy))
+p.mc((0,0,53))
