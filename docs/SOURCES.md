@@ -57,3 +57,9 @@ The published 20 A at 30 V DC is a resistive rating. That voltage exceeds the 25
 [297 MINI 32 V series, pp. 1–2, rev. 2024-09-27](https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1) · [5 A ordering variant](https://www.digikey.com/en/products/detail/littelfuse-inc/0297005-H/3996936)
 
 The shared MINI envelope is 10.9 × 3.8 with 8.8 body and 7.5 projected blades. A 5 A geometrical candidate is rated 32 V DC, above 25.2 V. This is not a selected trip threshold. Check normal current, startup, duty, ambient derating, time-current curve, conductor and connector ampacity, prospective short-circuit current, interrupt rating and BMS behaviour. An ampere label alone does not protect a pack or controller.
+
+## FH · Littelfuse 0FHM0001ZXJ-RED holder candidate
+
+[Manufacturer drawing OL-0FHM0001ZXJ-RED Rev D, 2022-03-11](https://www.littelfuse.com/assetdocs/ol0fhm0001zxjredd-2d-print?assetguid=e2d6b038-2b1c-4cc0-8c72-5019ee7f7e65)
+
+The drawing lists 20 A maximum at 58 V DC and red 14 AWG GXL leads of 94 ± 5 mm each. The moulded span is 56 ± 1.5, centre 17 ± 0.25, with 22 ± 0.25 height and 15.4 ± 0.25 across the detail. Use a conservative space for the boot, service and blade extraction. Actual routes require final termination and bend checks. Put protection close to the pack. Do not confuse this holder limit with a fuse rating.

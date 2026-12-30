@@ -1,0 +1,14 @@
+{
+  "ref": "FH",
+  "name": "Littelfuse 0FHM0001ZXJ-RED holder candidate",
+  "model": "0FHM0001ZXJ-RED",
+  "revision": "D",
+  "length": 56,
+  "body": 17,
+  "width": 15.4,
+  "height": 22,
+  "leads": 94,
+  "wire_AWG": 14,
+  "rating_VDC": 58,
+  "max_A": 20
+}
