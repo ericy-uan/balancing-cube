@@ -66,7 +66,16 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/216659202a37ceb94d32c2f3",
       "name": "04 | Motor mount · Carrier",
       "kind": "PARTSTUDIO",
-      "mid": "6976790ea8dadcc5155b4ae0"
+      "mid": "f360aeb19780fef9e8f38680",
+      "parts": [
+        {
+          "id": "JHD",
+          "name": "Stationary carrier | M3 × 3"
+        }
+      ],
+      "features": {
+        "FkTcoDgjj2jM24h_0": "cad: add the shared PLA motor carrier to Main"
+      }
     },
     "0c3d5ea5eae29eee067fc549": {
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/0c3d5ea5eae29eee067fc549",
