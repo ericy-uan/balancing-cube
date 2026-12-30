@@ -12,3 +12,4 @@
 - verify WAGO 221-415 manufacturer dimensions and mass. See the source manifest under J.
 - archive the Espressif DXF link and exclude the unneeded radio. See the source manifest under AUX.
 - record the optional converter without inventing a footprint. See the source manifest under DC.
+- [cad: name the master layout Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a91594b41908d80c6858b48f) — Reused empty Part Studio 1. Confirmed zero user features and no prior assembly instances. Read back the new tab name.
