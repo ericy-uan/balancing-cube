@@ -51,7 +51,16 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/66f43b852f4d14599391370b",
       "name": "03 | Shaft interface · Clamp hub",
       "kind": "PARTSTUDIO",
-      "mid": "e2c7c0f8a292d860ace7d4aa"
+      "mid": "1298dd791f3244eb3aa11159",
+      "parts": [
+        {
+          "id": "JHD",
+          "name": "Split flange | provisional shaft clamp"
+        }
+      ],
+      "features": {
+        "FNUPTD0FUGmwzSG_0": "cad: install the adjustable split hub definition"
+      }
     },
     "216659202a37ceb94d32c2f3": {
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/216659202a37ceb94d32c2f3",
