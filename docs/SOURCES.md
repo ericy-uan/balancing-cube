@@ -15,3 +15,9 @@ Three M3 tapped positions are evenly spaced on a Ø41 pitch circle. Three M4 cou
 ## WH · BM50 motor leads
 
 The [standard pack contents](https://gw.alicdn.com/imgextra/i2/723377223/O1CN01apW3cZ23EBv70IdP3_!!723377223.jpg_q90.jpg) show one 20 cm single-ended XH2.54 7-pin lead for each standard motor. Verify end termination, wiring order, gauge, bend allowance, motor-side plug height, board sockets and connector current limits. Seven conductors do not establish a pinout. Do not infer that a matching controller plug is supplied.
+
+## BT · WHEELTEC E626S
+
+[Specified bundle](https://item.jd.com/10193211249495.html) · [24 V battery kit contents](https://gw.alicdn.com/imgextra/i1/723377223/O1CN018OfAMt23EBv7CikKX_!!723377223.jpg_q90.jpg) · [WHEELTEC 24-DC, pp. 12–13](https://www.wheeltec.net/24-DC.pdf#page=12)
+
+The kit illustration identifies E626S for the 24 V 2550 mAh option. Match the delivered label before release. WHEELTEC gives a plastic case 85.6 × 61.6 × 42 mm, 337 g, 22.2 V nominal, 25.2 V fully charged, 18 V cutoff, 6 A continuous and 13 A instantaneous discharge. The duration of that peak is unspecified. The shared charging and discharge port is a DC 5.5 × 2.1 mm female socket. Its exact location, polarity, plug envelope, cable length and strain relief need inspection. Keep the charger external. Allow non-crushing retention, thermal separation and removal. Do not use the 13 A value as a design current.

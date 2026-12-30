@@ -1,0 +1,19 @@
+{
+  "ref": "BT",
+  "name": "WHEELTEC E626S",
+  "source": "24-DC p.12",
+  "case": [
+    85.6,
+    61.6,
+    42
+  ],
+  "mass_g": 337,
+  "nominal_V": 22.2,
+  "full_V": 25.2,
+  "cutoff_V": 18,
+  "continuous_A": 6,
+  "peak_A": 13,
+  "peak_duration_s": null,
+  "port": "DC 5.5 x 2.1 female",
+  "port_position": null
+}
