@@ -125,3 +125,5 @@
 - [assembly: fasten the Z drive to its frame datum](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Solved the Z drive connection using the source coordinate systems. Feature M038EEAadeQehjzYY. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/577d0552c4badf29a8125dd1/e/a2084b790cf7301ee7638760).
 
 - [assembly: fasten the X drive to its frame datum](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Solved the X drive connection using the source coordinate systems. Feature MDeYHk5RDG/Ry5DoJ. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/4203bc3fefe4cfd227d2d81d/e/a2084b790cf7301ee7638760).
+
+- [assembly: fasten the Y drive to its frame datum](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Solved the Y drive connection using the source coordinate systems. Feature Md+aHwu+hv484VuZf. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/a077b7094e1ad960935b9348/e/a2084b790cf7301ee7638760).
