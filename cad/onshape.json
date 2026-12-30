@@ -6,9 +6,10 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760",
       "name": "90 | Cube · Stage 1",
       "kind": "ASSEMBLY",
-      "mid": "577d0552c4badf29a8125dd1",
+      "mid": "4203bc3fefe4cfd227d2d81d",
       "features": {
-        "M038EEAadeQehjzYY": "assembly: fasten the Z drive to its frame datum"
+        "M038EEAadeQehjzYY": "assembly: fasten the Z drive to its frame datum",
+        "MDeYHk5RDG/Ry5DoJ": "assembly: fasten the X drive to its frame datum"
       }
     },
     "edca9e7fc8a3cd087f59bcbb": {
