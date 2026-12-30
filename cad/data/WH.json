@@ -1,0 +1,8 @@
+{
+  "ref": "WH",
+  "name": "BM50 motor leads",
+  "type": "XH2.54 7-pin single-ended",
+  "nominal_length": 200,
+  "quantity": 3,
+  "controller_end": null
+}
