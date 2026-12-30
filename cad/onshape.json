@@ -98,7 +98,7 @@
       "kind": "PARTSTUDIO",
       "mid": "d859a0888d75bf6ceebe3761",
       "features": {
-        "FqkGYrBokGbsh0m_0": "cad: locate the first 100 mm sweep at the offset axis"
+        "FqkGYrBokGbsh0m_0": "cad: add the native diameter-driven BM50 profile"
       }
     }
   }
