@@ -87,7 +87,16 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ec41be33a7578d51c1491bc5",
       "name": "06 | Guards · Rotor perimeter",
       "kind": "PARTSTUDIO",
-      "mid": "724acc88fcd4bfca3ee7364c"
+      "mid": "15685d1b302b195608b02925",
+      "parts": [
+        {
+          "id": "JHD",
+          "name": "Shroud | continuous radial guard"
+        }
+      ],
+      "features": {
+        "FsobypN7pyl0ZW1_0": "cad: add the continuous polycarbonate shroud to Main"
+      }
     },
     "e9940414f36c759a1e11f5d1": {
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1",
