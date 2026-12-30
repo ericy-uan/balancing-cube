@@ -68,3 +68,15 @@ p.mc(O)
 p=Part('RearCover',7,'Rear | slotted service panel','PLA','224554',
        'Negative Y service panel. The assembly can be inspected from this side after power isolation and removal of the cover.')
 service(p,2,reliefs=vents([(i*24,z) for i in (-1,1) for z in (-46,-38,-30,-22,22,30,38,46)],34))
+
+# All hole positions are in world X and Y. Keep the corner ledges clear.
+cradle_locs=[(x,y) for x in (-48,7) for y in (-49,-10)]
+power_locs=[(x,y) for x in (-16,48) for y in (13,56)]
+switch_xy=(-38,37)
+p=Part('PowerCover',7,'Base | recessed isolator well','PLA','224554',
+       'Removable negative Z assembly carrying a recessed cutoff, fuse and battery supports. Check access with the selected hardware.')
+service(p,0,cradle_locs+power_locs)
+opening=p.dim('panelHole','Switch bushing cutout',12.5)
+p.solid=cut(union(p.solid,box(-52,-24,15,59,-72,-43)),
+    box(-50,-26,17,57,-76,-46),cyl(opening/2,-47,-42,*switch_xy))
+p.mc(O)
