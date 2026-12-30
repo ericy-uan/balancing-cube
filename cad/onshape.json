@@ -12,7 +12,16 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/edca9e7fc8a3cd087f59bcbb",
       "name": "01 | BM50 · Motor reference",
       "kind": "PARTSTUDIO",
-      "mid": "ef3be3cafdb62c80f3a6f1db"
+      "mid": "1e659283a3ab3818b82f34f4",
+      "parts": [
+        {
+          "id": "JHD",
+          "name": "Part 1"
+        }
+      ],
+      "features": {
+        "F4pc20ZSu9uXQHJ_0": "cad: extrude the 48 mm motor casing from its local profile"
+      }
     },
     "18bad0e519749e0b5fe12325": {
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/18bad0e519749e0b5fe12325",
