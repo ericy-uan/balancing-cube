@@ -20,7 +20,8 @@
         }
       ],
       "features": {
-        "F4pc20ZSu9uXQHJ_0": "cad: extrude the 48 mm motor casing from its local profile"
+        "F4pc20ZSu9uXQHJ_0": "cad: extrude the 48 mm motor casing from its local profile",
+        "FjBOww5d3sdDuP6_0": "cad: add the native diameter-driven BM50 profile"
       }
     },
     "18bad0e519749e0b5fe12325": {
@@ -115,9 +116,10 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a91594b41908d80c6858b48f",
       "name": "00 | Layout · 150 mm envelope",
       "kind": "PARTSTUDIO",
-      "mid": "d859a0888d75bf6ceebe3761",
+      "mid": "0baea69319c6fed1014aa127",
       "features": {
-        "FqkGYrBokGbsh0m_0": "cad: add the native diameter-driven BM50 profile"
+        "FqkGYrBokGbsh0m_0": "cad: constrain the native 150 mm contact square",
+        "FQ77Y135uUoIUXx_0": "cad: locate the first 100 mm sweep at the offset axis"
       }
     }
   }
