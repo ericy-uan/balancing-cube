@@ -21,3 +21,5 @@
 - [cad: create Flywheel · 6061-T6 Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/18bad0e519749e0b5fe12325) — Reserve one shared CNC rotor definition for the X, Y and Z instances. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/603563e9ca7597e7fd1581a6/e/18bad0e519749e0b5fe12325).
 
 - [cad: create Shaft interface · Clamp hub Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/66f43b852f4d14599391370b) — Isolate hub engagement, bore and retention from the wheel definition for later measurement. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/e2c7c0f8a292d860ace7d4aa/e/66f43b852f4d14599391370b).
+
+- [cad: create Motor mount · Carrier Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/216659202a37ceb94d32c2f3) — Separate the stationary mounting plate and its bolt pattern from the motor. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/6976790ea8dadcc5155b4ae0/e/216659202a37ceb94d32c2f3).
