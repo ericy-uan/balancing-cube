@@ -12,16 +12,17 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/edca9e7fc8a3cd087f59bcbb",
       "name": "01 | BM50 · Motor reference",
       "kind": "PARTSTUDIO",
-      "mid": "1e659283a3ab3818b82f34f4",
+      "mid": "f63cced14a8b0a1125d4a651",
       "parts": [
         {
           "id": "JHD",
-          "name": "Part 1"
+          "name": "BM50 | housing · 24 V provisional"
         }
       ],
       "features": {
         "F4pc20ZSu9uXQHJ_0": "cad: extrude the 48 mm motor casing from its local profile",
-        "FjBOww5d3sdDuP6_0": "cad: add the native diameter-driven BM50 profile"
+        "FjBOww5d3sdDuP6_0": "cad: add the native diameter-driven BM50 profile",
+        "FWIqY9Mrr8BewMR_1": "cad: detail the provisional 24 V BM50 body in Onshape"
       }
     },
     "18bad0e519749e0b5fe12325": {
