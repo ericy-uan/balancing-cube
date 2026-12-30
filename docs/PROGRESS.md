@@ -8,3 +8,4 @@
 - distinguish the BM50 standard family drawing from 24 V confirmation. See the source manifest under M.
 - record the 200 mm seven-way motor lead and open terminations. See the source manifest under WH.
 - match the 2550 mAh kit to the E626S case and limits. See the source manifest under BT.
+- record the C58A revision and isolate unknown connector dimensions. See the source manifest under C.

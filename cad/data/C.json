@@ -1,0 +1,11 @@
+{
+  "ref": "C",
+  "name": "WHEELTEC C58A",
+  "advertised_mass_g": 56,
+  "processor": "STM32F407VET6",
+  "motor_ports": 4,
+  "imu": "onboard, orientation unknown",
+  "outline": null,
+  "holes": null,
+  "plug_depth": null
+}

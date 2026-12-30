@@ -21,3 +21,9 @@ The [standard pack contents](https://gw.alicdn.com/imgextra/i2/723377223/O1CN01a
 [Specified bundle](https://item.jd.com/10193211249495.html) · [24 V battery kit contents](https://gw.alicdn.com/imgextra/i1/723377223/O1CN018OfAMt23EBv7CikKX_!!723377223.jpg_q90.jpg) · [WHEELTEC 24-DC, pp. 12–13](https://www.wheeltec.net/24-DC.pdf#page=12)
 
 The kit illustration identifies E626S for the 24 V 2550 mAh option. Match the delivered label before release. WHEELTEC gives a plastic case 85.6 × 61.6 × 42 mm, 337 g, 22.2 V nominal, 25.2 V fully charged, 18 V cutoff, 6 A continuous and 13 A instantaneous discharge. The duration of that peak is unspecified. The shared charging and discharge port is a DC 5.5 × 2.1 mm female socket. Its exact location, polarity, plug envelope, cable length and strain relief need inspection. Keep the charger external. Allow non-crushing retention, thermal separation and removal. Do not use the 13 A value as a design current.
+
+## C · WHEELTEC C58A
+
+[Specified C58A SKU](https://item.jd.com/10193211249497.html) · [Matching product family listing](https://tao.hooos.com/goods_djoe4e42FZt3vvmyg4QhjoZset3-vz2ooBsB2RRBywJSp.html)
+
+User identification and advertisement give STM32F407VET6, an onboard nine-axis sensor, an OLED, four motor connections and 56 g. No reliable board outline, exact mounting coordinates, connector pinout, voltage input specification, IMU orientation or public CAD for this revision has yet been verified. Do not substitute a C15A board. Use an adjustable board reservation and hole-free edge support until the actual board, both sides and fully inserted plugs can be measured. Keep the IMU tied rigidly to the frame and document its axes after inspection.
