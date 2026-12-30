@@ -17,3 +17,5 @@
 - [assembly: designate the original assembly as the Stage 1 root](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Confirmed the root was empty and retained its existing element ID. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/c1f26fbe2f77af5cb562f532/e/a2084b790cf7301ee7638760).
 
 - [cad: create BM50 · Motor reference Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/edca9e7fc8a3cd087f59bcbb) — Allocate shared standard motor body and rotating shaft references. Keep the 24 V interface provisional. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/ef3be3cafdb62c80f3a6f1db/e/edca9e7fc8a3cd087f59bcbb).
+
+- [cad: create Flywheel · 6061-T6 Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/18bad0e519749e0b5fe12325) — Reserve one shared CNC rotor definition for the X, Y and Z instances. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/603563e9ca7597e7fd1581a6/e/18bad0e519749e0b5fe12325).
