@@ -78,3 +78,10 @@ outside=p.dim('shellOD','Outer diameter before lugs',113)
 p.solid=cut(ear_disc(outside/2,56.5,71.5),cyl(inside/2,56,72),
     *(cyl(1.72,56,72,x,y) for x,y in lug_xy))
 p.mc((0,0,53))
+
+# Keep fastener connector axes on their respective moving or stationary parts.
+for x,y in ring(3,20.5,180):
+    PARTS['Carrier'].mc((x,y,56.5))
+for x,y in ring(6,15.5):
+    PARTS['Rotor'].mc((x,y,65.5))
+PARTS['Hub'].mc((3.5,7.2,64),X,Y)

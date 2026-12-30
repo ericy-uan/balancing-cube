@@ -143,6 +143,12 @@ export const cubeRotor = defineFeature(function(context is Context, id is Id, de
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.MATERIAL, "value" : material("Aluminium 6061-T6 | candidate", 2.7 * gram / centimeter ^ 3) });
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.APPEARANCE, "value" : color(0.717647059, 0.784313725, 0.819607843) });
         opMateConnector(context, id + "mc0", { "owner" : finished, "coordSystem" : coordSystem(vector(0, 0, 53) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc1", { "owner" : finished, "coordSystem" : coordSystem(vector(15.5, 0, 65.5) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc2", { "owner" : finished, "coordSystem" : coordSystem(vector(7.75, 13.423393762, 65.5) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc3", { "owner" : finished, "coordSystem" : coordSystem(vector(-7.75, 13.423393762, 65.5) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc4", { "owner" : finished, "coordSystem" : coordSystem(vector(-15.5, 0, 65.5) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc5", { "owner" : finished, "coordSystem" : coordSystem(vector(-7.75, -13.423393762, 65.5) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc6", { "owner" : finished, "coordSystem" : coordSystem(vector(7.75, -13.423393762, 65.5) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
     }, { "pocketDiameter" : 84 * millimeter, "pilotClear" : 24.2 * millimeter, "windowBore" : 18.4 * millimeter, "boltPitch" : 31 * millimeter, "windowPitch" : 62 * millimeter });
 
 // Concept clamp. Bore fit, D-flat, hub slip capacity, bolt preload, residual imbalance and axial retention are unresolved.
@@ -186,6 +192,7 @@ export const cubeHub = defineFeature(function(context is Context, id is Id, defi
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.MATERIAL, "value" : material("Aluminium 6061-T6 | candidate", 2.7 * gram / centimeter ^ 3) });
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.APPEARANCE, "value" : color(0.870588235, 0.529411765, 0.258823529) });
         opMateConnector(context, id + "mc0", { "owner" : finished, "coordSystem" : coordSystem(vector(0, 0, 53) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc1", { "owner" : finished, "coordSystem" : coordSystem(vector(3.5, 7.2, 64) * millimeter, vector(0, 1, 0), vector(1, 0, 0)) });
     }, { "shaftHole" : 6.05 * millimeter, "registerOD" : 23.6 * millimeter, "boltPitch" : 31 * millimeter, "slotWidth" : 0.8 * millimeter });
 
 // Stationary back plate. M3 positions use the standard family illustration. Verify printed seats, screw depth and thermal behaviour.
@@ -242,6 +249,9 @@ export const cubeCarrier = defineFeature(function(context is Context, id is Id, 
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.MATERIAL, "value" : material("PLA | bulk reference", 1.24 * gram / centimeter ^ 3) });
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.APPEARANCE, "value" : color(0.105882353, 0.207843137, 0.254901961) });
         opMateConnector(context, id + "mc0", { "owner" : finished, "coordSystem" : coordSystem(vector(0, 0, 53) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc1", { "owner" : finished, "coordSystem" : coordSystem(vector(-20.5, 0, 56.5) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc2", { "owner" : finished, "coordSystem" : coordSystem(vector(10.25, -17.753520782, 56.5) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc3", { "owner" : finished, "coordSystem" : coordSystem(vector(10.25, 17.753520782, 56.5) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
     }, { "mountPitch" : 41 * millimeter, "throat" : 16 * millimeter });
 
 // Proposed polycarbonate radial barrier and spacer. Containment, fragment impact and mounting strength require independent qualification.
