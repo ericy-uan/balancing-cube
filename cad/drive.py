@@ -54,3 +54,19 @@ p.solid=cut(union(cyl(18.5,57,60.5),cyl(sleeve/2,60,69.25)),
     cylinder((3.5,7.2,64),(14,7.2,64),2.95),
     *(cyl(1.52,56.8,61,x,y) for x,y in ring(6,pitch/2)))
 p.mc((0,0,53))
+
+lug_xy=[(i*42.5,j*42.5) for i in (-1,1) for j in (-1,1)]
+
+def ear_disc(r,z0,z1):
+    return union(cyl(r,z0,z1),*(cyl(6.5,z0,z1,x,y) for x,y in lug_xy),
+        *(slab(x*0.94,y*0.94,z0,10,10,z1-z0) for x,y in lug_xy))
+
+p=Part('Carrier',4,'Stationary carrier | M3 × 3','PLA','1B3541',
+       'Stationary back plate. M3 positions use the standard family illustration. Verify printed seats, screw depth and thermal behaviour.')
+pcd=p.dim('mountPitch','Motor bolt circle | verify',41)
+opening=p.dim('throat','Central opening',16)
+p.solid=cut(ear_disc(55.5,53,56.5),cyl(opening/2,52,57),
+    *(csk(x,y,56.5,53) for x,y in ring(3,pcd/2,180)),
+    *(cyl(1.72,52.8,57,x,y) for x,y in lug_xy),
+    *(cyl(11,55.4,57,x,y) for x,y in ring(8,38,22.5)))
+p.mc((0,0,53))
