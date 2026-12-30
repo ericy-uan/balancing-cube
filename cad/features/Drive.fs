@@ -2,7 +2,7 @@ FeatureScript 3149;
 import(path : "onshape/std/common.fs", version : "3149.0");
 
 // Standard family case. The mass estimate excludes the separate shaft. Check the 24 V variant and safe screw engagement.
-annotation { "Feature Type Name" : "BM50 | housing · 24 V provisional" }
+annotation { "Feature Type Name" : "BM50 | housing / 24 V provisional" }
 export const cubeMotor = defineFeature(function(context is Context, id is Id, definition is map)
     precondition
     {
@@ -52,7 +52,7 @@ export const cubeMotor = defineFeature(function(context is Context, id is Id, de
     }, { "mountPitch" : 41 * millimeter, "socketReach" : 49.8 * millimeter, "tapDepth" : 4.5 * millimeter, "bossDepth" : 1.2 * millimeter });
 
 // Nominal steel shaft. The undimensioned D-flat, fillet, end form and allowable loads require inspection.
-annotation { "Feature Type Name" : "BM50 | output shaft · verify flat" }
+annotation { "Feature Type Name" : "BM50 | output shaft / verify flat" }
 export const cubeShaft = defineFeature(function(context is Context, id is Id, definition is map)
     precondition
     {
@@ -189,7 +189,7 @@ export const cubeHub = defineFeature(function(context is Context, id is Id, defi
     }, { "shaftHole" : 6.05 * millimeter, "registerOD" : 23.6 * millimeter, "boltPitch" : 31 * millimeter, "slotWidth" : 0.8 * millimeter });
 
 // Stationary back plate. M3 positions use the standard family illustration. Verify printed seats, screw depth and thermal behaviour.
-annotation { "Feature Type Name" : "Stationary carrier | M3 × 3" }
+annotation { "Feature Type Name" : "Stationary carrier | M3 x 3" }
 export const cubeCarrier = defineFeature(function(context is Context, id is Id, definition is map)
     precondition
     {

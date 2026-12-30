@@ -174,8 +174,9 @@ class Part:
         for i,(org,z,x) in enumerate(self.connectors):
             emit(f'opMateConnector(context, id + "mc{i}", {{ "owner" : finished, "coordSystem" : coordSystem({v(org)} * millimeter, {v(x)}, {v(z)}) }});')
         if test:emit('println(evVolume(context, { "entities" : finished }) / millimeter ^ 3);')
+        label_ascii=self.name.replace('·','/').replace('×','x').replace('Ø','D').encode('ascii','replace').decode()
         return '\n'.join(['// '+self.note,
-          'annotation { "Feature Type Name" : '+json.dumps(self.name,ensure_ascii=False)+' }',
+          'annotation { "Feature Type Name" : '+json.dumps(label_ascii)+' }',
           'export const '+self.feature+' = defineFeature(function(context is Context, id is Id, definition is map)',
           '    precondition','    {',*pre,'    }','    {',*lines,'    }, { '+', '.join(defaults)+' });',''])
 
