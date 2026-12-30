@@ -46,3 +46,4 @@
 - screen a recessed NKK S1A against the full pack voltage. See the source manifest under SW.
 - bound a MINI blade fuse and leave trip coordination open. See the source manifest under F.
 - check the inline MINI holder body, cable exits and DC rating. See the source manifest under FH.
+- [cad: define native constrained profile and circular datum inputs](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a91594b41908d80c6858b48f) — Added a square with a driving length, coincident endpoints, perpendicular sides, equal edge lengths and a fixed reference corner. Native feature readback to follow.
