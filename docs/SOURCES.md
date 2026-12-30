@@ -27,3 +27,9 @@ The kit illustration identifies E626S for the 24 V 2550 mAh option. Match the de
 [Specified C58A SKU](https://item.jd.com/10193211249497.html) · [Matching product family listing](https://tao.hooos.com/goods_djoe4e42FZt3vvmyg4QhjoZset3-vz2ooBsB2RRBywJSp.html)
 
 User identification and advertisement give STM32F407VET6, an onboard nine-axis sensor, an OLED, four motor connections and 56 g. No reliable board outline, exact mounting coordinates, connector pinout, voltage input specification, IMU orientation or public CAD for this revision has yet been verified. Do not substitute a C15A board. Use an adjustable board reservation and hole-free edge support until the actual board, both sides and fully inserted plugs can be measured. Keep the IMU tied rigidly to the frame and document its axes after inspection.
+
+## J · WAGO 221-415
+
+[Manufacturer CAD selector, project 0221-0415_0999-0962](https://wago-embedded.customer-domain.wago.com/3d-cad-models/?info=wago%2Fpg07%2Fserie221%2F0221-0415_0999-0962.prj) · [Product page](https://www.wago.com/global/p/221-415)
+
+The manufacturer's high-detail CAD listing specifies 29.80 width × 18.30 depth × 8.15 height, 4.048 g and 11 mm strip length. Reserve separate housings for positive and return if this topology is needed. Avoid exposed moving parts and allow lever operation before fitting the service cover. The listed 32 A and 450 V do not establish harness, DC interruption or battery ratings. Use an original dimensional proxy pending exact vendor CAD and clearance checks.
