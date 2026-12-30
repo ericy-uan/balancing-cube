@@ -12,17 +12,22 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/edca9e7fc8a3cd087f59bcbb",
       "name": "01 | BM50 · Motor reference",
       "kind": "PARTSTUDIO",
-      "mid": "f63cced14a8b0a1125d4a651",
+      "mid": "5c5565220029b7f1ce656b24",
       "parts": [
         {
           "id": "JHD",
           "name": "BM50 | housing · 24 V provisional"
+        },
+        {
+          "id": "RIBD",
+          "name": "BM50 | output shaft · verify flat"
         }
       ],
       "features": {
         "F4pc20ZSu9uXQHJ_0": "cad: extrude the 48 mm motor casing from its local profile",
         "FjBOww5d3sdDuP6_0": "cad: add the native diameter-driven BM50 profile",
-        "FWIqY9Mrr8BewMR_1": "cad: detail the provisional 24 V BM50 body in Onshape"
+        "FWIqY9Mrr8BewMR_1": "cad: detail the provisional 24 V BM50 body in Onshape",
+        "Fx0wZYL32Mn1x34_1": "cad: separate the revolving BM50 output shaft"
       }
     },
     "18bad0e519749e0b5fe12325": {
