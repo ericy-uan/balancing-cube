@@ -1,0 +1,12 @@
+{
+  "ref": "F",
+  "name": "Littelfuse 0297005.H MINI candidate",
+  "model": "0297005.H",
+  "status": "size candidate only",
+  "width": 10.9,
+  "depth": 3.8,
+  "body": 8.8,
+  "blades": 7.5,
+  "rating_VDC": 32,
+  "candidate_A": 5
+}

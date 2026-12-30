@@ -51,3 +51,9 @@ Retrieved the DXF for reference only. The module name does not identify the exis
 S1A is a maintained SPST ON–OFF toggle with solder lugs, Ø12.5 panel hole, M12 × 1 bush, 17.5 actuator and 25° total travel. The family drawing indicates an 18 × 30 footprint, 23.7 body, 5.7 terminal projection and 10 mm bush. Confirm the current outline and insulation boots before machining. Recess the control to protect it while leaving room to reach it.
 
 The published 20 A at 30 V DC is a resistive rating. That voltage exceeds the 25.2 V full static battery voltage by 4.8 V. The rating alone does not verify opening a live motor bus, controller inrush, arc endurance, transient margin or regeneration. Require DC load approval and fault checks before use.
+
+## F · Littelfuse 0297005.H MINI candidate
+
+[297 MINI 32 V series, pp. 1–2, rev. 2024-09-27](https://www.littelfuse.com/assetdocs/littelfuse_datasheet_297_mini32v.pdf?assetguid=42c9dd21-a88e-4328-8e67-2f832444faf1) · [5 A ordering variant](https://www.digikey.com/en/products/detail/littelfuse-inc/0297005-H/3996936)
+
+The shared MINI envelope is 10.9 × 3.8 with 8.8 body and 7.5 projected blades. A 5 A geometrical candidate is rated 32 V DC, above 25.2 V. This is not a selected trip threshold. Check normal current, startup, duty, ambient derating, time-current curve, conductor and connector ampacity, prospective short-circuit current, interrupt rating and BMS behaviour. An ampere label alone does not protect a pack or controller.

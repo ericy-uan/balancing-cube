@@ -44,3 +44,4 @@
 
 - [cad: create Electronics · Tray and supports Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5917add5532dec0af65f12c5) — Keep the adjustable controller tray and accessory support interfaces separate from bought parts. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/9e7f49a4153c690972855b0e/e/5917add5532dec0af65f12c5).
 - screen a recessed NKK S1A against the full pack voltage. See the source manifest under SW.
+- bound a MINI blade fuse and leave trip coordination open. See the source manifest under F.
