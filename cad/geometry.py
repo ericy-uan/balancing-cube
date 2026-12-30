@@ -70,6 +70,12 @@ def csk(x,y,ztop,zbot,bore=1.7,outer=3.25):
     return union(cyl(bore,zbot-0.2,ztop+0.1,x,y),cone(bore,outer+0.1,ztop-(outer-bore),ztop+0.1,x,y))
 def blank(r,z0,z1):
     return ('N',r,z0,z1)
+def native_block(x,y,z):
+    return ('NB',x,y,z)
+def prism(points,lo,hi):
+    return ('P',points,lo,hi)
+def hexagon(across,lo,hi):
+    return prism(ring(6,across/sqrt(3)),lo,hi)
 def cycle(pt,k):
     a,b,c=pt
     return [pt,(c,a,b),(b,c,a)][k%3]
@@ -138,6 +144,24 @@ class Part:
                 else:
                     emit('opBoolean(context, '+idv+', { "targets" : '+nodes[0]+', "tools" : qUnion(['+', '.join(nodes[1:])+']), "operationType" : BooleanOperationType.SUBTRACTION });')
                 return nodes[0]
+            if k=='NB':
+                x,y,z=a
+                if not test:
+                    emit('const stock = qNthElement(qBodyType(qEverything(EntityType.BODY), BodyType.SOLID), 0);')
+                    emit('opTransform(context, '+idv+', { "bodies" : stock, "transform" : transform(vector(0, 0, '+n(-z/2)+') * millimeter) });')
+                    return 'stock'
+                k='B'
+                a=[(-x/2,-y/2,-z/2),(x/2,y/2,z/2)]
+            if k=='P':
+                points,lo,hi=a
+                args=', '.join(v(pt)+' * millimeter' for pt in points+[points[0]])
+                sk=f'id + "p{seq}"'
+                emit(f'var profile{seq} = newSketchOnPlane(context, {sk}, {{ "sketchPlane" : plane(vector(0, 0, {n(lo)}) * millimeter, vector(0, 0, 1), vector(1, 0, 0)) }});')
+                emit(f'skPolyline(profile{seq}, "boundary", {{ "points" : [{args}] }});')
+                emit(f'skSolve(profile{seq});')
+                emit(f'opExtrude(context, {idv}, {{ "entities" : qSketchRegion({sk}), "direction" : vector(0, 0, 1), "endBound" : BoundingType.BLIND, "endDepth" : {n(hi-lo)} * millimeter }});')
+                emit(f'opDeleteBodies(context, id + "clean{seq}", {{ "entities" : qCreatedBy({sk}, EntityType.BODY) }});')
+                return q
             if k=='N':
                 if not test:
                     emit('const stock = qNthElement(qBodyType(qEverything(EntityType.BODY), BodyType.SOLID), 0);')
@@ -194,6 +218,12 @@ def brep(g):
         if k=='D':b=b.cut(*shapes[1:])
         else:b=b.fuse(*shapes[1:])
         return b.clean()
+    if k=='NB':
+        x,y,z=a
+        return brep(slab(0,0,-z/2,x,y,z))
+    if k=='P':
+        pts,lo,hi=a
+        return cq.Workplane('XY').workplane(offset=float(lo)).polyline([xyz(pt) for pt in pts]).close().extrude(float(hi-lo)).val()
     if k=='N':return brep(cyl(*a))
     if k=='B':
         lo,hi=map(xyz,a)
