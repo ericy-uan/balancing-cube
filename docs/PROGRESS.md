@@ -39,3 +39,5 @@
 - [cad: create Wiring · Harness routes Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277) — Represent supply and signal paths as physical routing reservations for clearance checks. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/80354219302e61ebc09bd37c/e/19023d192c35509be14f3277).
 
 - [cad: create Hardware · Fasteners Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba) — Organise standard fasteners by shared definition and reserve installation space. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/a7ea14cd3aa167cf5504778c/e/87feb530e752a639d6993aba).
+
+- [cad: create Battery · Cradle and retention Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/3ae28e434e18419be4f20178) — Separate the battery restraint from the E626S case, including service removal. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/022f3b8c06e4c589ebd59ba8/e/3ae28e434e18419be4f20178).
