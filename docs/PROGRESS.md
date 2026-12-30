@@ -27,3 +27,5 @@
 - [cad: create Frame · Contact edges Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/0c3d5ea5eae29eee067fc549) — Use the structural frame to define the envelope and edge and vertex support contacts. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/b6796594fd2ca5985f1b155c/e/0c3d5ea5eae29eee067fc549).
 
 - [cad: create Guards · Rotor perimeter Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ec41be33a7578d51c1491bc5) — Keep perimeter shields independently editable for a containment review. No impact rating is claimed. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/724acc88fcd4bfca3ee7364c/e/ec41be33a7578d51c1491bc5).
+
+- [cad: create Panels · Drive and service Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1) — Define removable faces independently of the frame, with access and recessed heads inside the cube. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/2fecd2f456083d126f2ea635/e/e9940414f36c759a1e11f5d1).
