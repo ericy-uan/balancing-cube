@@ -1,0 +1,17 @@
+{
+  "ref": "M",
+  "name": "WHEELTEC BM50 standard 24 V",
+  "source": "standard family drawing, undated",
+  "status": "provisional for 24 V",
+  "case_d": 48,
+  "case_length": 27.4,
+  "rear_projection": 1.2,
+  "width_over_socket": 49.8,
+  "shaft_d": 6,
+  "shaft_length": 14.5,
+  "thread": "M3",
+  "pcd": 41,
+  "holes": 3,
+  "existing_screw_pcd": 25,
+  "mass_estimate_g": 174
+}

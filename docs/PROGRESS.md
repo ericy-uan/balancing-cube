@@ -5,3 +5,4 @@
 ## 2026-12-30
 
 - Established the design brief, controlled scope, initial BOM and source policy. The repository had no existing commits. No geometry was changed at this checkpoint.
+- distinguish the BM50 standard family drawing from 24 V confirmation. See the source manifest under M.
