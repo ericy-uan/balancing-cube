@@ -25,3 +25,18 @@ sd=p.dim('shaftDia','Shaft diameter',motor['shaft_d'])
 sl=p.dim('projection','Projection from face',motor['shaft_length'])
 p.solid=cyl(sd/2,53,53+sl)
 p.mc((0,0,53))
+
+p=Part('Rotor',2,'Rotor | six-window CNC wheel','AL','B7C8D1',
+       'Candidate 6061-T6 blank. Concentric relief with six equal windows. Review stress, finish, balance and containment before manufacture.')
+rim=p.dim('pocketDiameter','Rim inner diameter',84)
+hubdiam=p.dim('pilotClear','Hub clearance diameter',24.2)
+spider=p.dim('windowBore','Web window diameter',18.4)
+pitch=p.dim('boltPitch','Interface pitch circle',31)
+windowPitch=p.dim('windowPitch','Web window pitch circle',62)
+p.solid=cut(blank(50,60.5,69.5),cyl(hubdiam/2,59,71),
+    annulus(rim/2,20.5,59.5,62.5),cyl(rim/2,65.5,71),
+    *(cyl(spider/2,59,71,x,y) for x,y in ring(6,windowPitch/2,30)),
+    *(csk(x,y,65.5,60.5) for x,y in ring(6,pitch/2)),
+    cut(cyl(51,68.8,70),cone(50.2,49,68.8,70)),
+    cut(cyl(51,60,61.2),cone(49,50.2,60,61.2)))
+p.mc((0,0,53))
