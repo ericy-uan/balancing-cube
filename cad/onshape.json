@@ -113,7 +113,7 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1",
       "name": "07 | Panels · Drive and service",
       "kind": "PARTSTUDIO",
-      "mid": "07849536bd8d1a2c7890ce0f",
+      "mid": "3c8f7a3d8fc65f88f9ea373a",
       "parts": [
         {
           "id": "JHD",
@@ -126,12 +126,17 @@
         {
           "id": "RKFD",
           "name": "Rear | slotted service panel"
+        },
+        {
+          "id": "RdJD",
+          "name": "Base | recessed isolator well"
         }
       ],
       "features": {
         "FIHqPSaBSYTFHZK_0": "cad: assign the common drive glazing and fastener datums",
         "FJovIa8gw4iLAKc_1": "cad: form the slotted electronics access face",
-        "FKPHOCoaCnTpATL_2": "cad: add the slotted rear closure to the panel studio"
+        "FKPHOCoaCnTpATL_2": "cad: add the slotted rear closure to the panel studio",
+        "F7ZrMx5csBK00MV_3": "cad: form the bottom service panel with the S1A pocket"
       }
     },
     "dcf38075ff7e2fb8df1f3906": {
