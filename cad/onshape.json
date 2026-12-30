@@ -81,10 +81,17 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/0c3d5ea5eae29eee067fc549",
       "name": "05 | Frame · Contact edges",
       "kind": "PARTSTUDIO",
-      "mid": "e24acadb9e67ed9225446170",
+      "mid": "328c5e1265f0463bd52e72b3",
       "features": {
-        "FQ28aOVyI7dss0u_0": "cad: constrain the frame footprint in its source studio"
-      }
+        "FQ28aOVyI7dss0u_0": "cad: constrain the frame footprint in its source studio",
+        "Fj0O8cUZSNm4P6Z_0": "cad: extrude the 150 mm cube stock"
+      },
+      "parts": [
+        {
+          "id": "JHD",
+          "name": "Part 1"
+        }
+      ]
     },
     "ec41be33a7578d51c1491bc5": {
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ec41be33a7578d51c1491bc5",

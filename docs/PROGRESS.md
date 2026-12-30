@@ -103,3 +103,5 @@
 - [assembly: attach screw datums to their stationary or rotating hosts](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/469e9451c900c63cdbf4f7ba) — Read back the published Feature Studio source and compared it with cad/features/Drive.fs. See the linked Part Studios for instances and regeneration checks.
 
 - [cad: constrain the frame footprint in its source studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/0c3d5ea5eae29eee067fc549) — The native 150 mm square uses a driven size and equal sides, independent of any purchased reference. Feature FQ28aOVyI7dss0u_0. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/e24acadb9e67ed9225446170/e/0c3d5ea5eae29eee067fc549).
+
+- [cad: extrude the 150 mm cube stock](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/0c3d5ea5eae29eee067fc549) — Full-depth native solid for the contact frame before cutting its ledges and openings. Feature Fj0O8cUZSNm4P6Z_0. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/328c5e1265f0463bd52e72b3/e/0c3d5ea5eae29eee067fc549).
