@@ -24,3 +24,13 @@ p.solid=cut(native_block(150,150,150),*cuts)
 for k in (0,1,2):p.mc(cycle((offset,offset,53),k),cycle(Z,k),cycle(X,k))
 for k in (0,1,2):p.mc(cycle((0,0,-71.5),k),cycle(NEG_Z,k),cycle(X,k))
 p.mc(O)
+
+p=Part('Window',7,'Window | recessed drive face','PC','B7DAE942',
+       'Transparent polycarbonate face proposal with flush fasteners. Verify impact, edge distance, preload and local bearing stresses.')
+t=p.dim('thickness','Window thickness',3)
+drive_corners=[(x-offset,y-offset) for x,y in corners]
+p.solid=cut(rounded(-offset,-offset,71.5,132,132,t,4),
+    *(csk(x,y,71.5+t,71.5) for x,y in drive_corners+lug_xy))
+p.mc((0,0,53))
+for x,y in drive_corners+lug_xy:p.mc((x,y,71.5+t))
+for x,y in lug_xy:p.mc((x,y,53),NEG_Z,X)
