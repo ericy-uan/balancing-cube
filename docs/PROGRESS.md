@@ -23,3 +23,5 @@
 - [cad: create Shaft interface · Clamp hub Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/66f43b852f4d14599391370b) — Isolate hub engagement, bore and retention from the wheel definition for later measurement. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/e2c7c0f8a292d860ace7d4aa/e/66f43b852f4d14599391370b).
 
 - [cad: create Motor mount · Carrier Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/216659202a37ceb94d32c2f3) — Separate the stationary mounting plate and its bolt pattern from the motor. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/6976790ea8dadcc5155b4ae0/e/216659202a37ceb94d32c2f3).
+
+- [cad: create Frame · Contact edges Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/0c3d5ea5eae29eee067fc549) — Use the structural frame to define the envelope and edge and vertex support contacts. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/b6796594fd2ca5985f1b155c/e/0c3d5ea5eae29eee067fc549).
