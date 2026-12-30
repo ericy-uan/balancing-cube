@@ -34,3 +34,33 @@ p.solid=cut(rounded(-offset,-offset,71.5,132,132,t,4),
 p.mc((0,0,53))
 for x,y in drive_corners+lug_xy:p.mc((x,y,71.5+t))
 for x,y in lug_xy:p.mc((x,y,53),NEG_Z,X)
+
+def on_negative(g,k):
+    """Place a local outer panel on -Z, -X or -Y by proper rotation."""
+    def tr(pt):
+        x,y,z=pt
+        return cycle((x,-y,-z),k)
+    typ,*a=g
+    if typ in ('U','D'):return (typ,*(on_negative(t,k) for t in a))
+    s,t=tr(a[0]),tr(a[1])
+    if typ=='B':
+        return ('B',tuple(map(min,s,t)),tuple(map(max,s,t)))
+    return (typ,s,t,*a[2:])
+
+def service(part,k,holes=(),reliefs=()):
+    all_holes=corners+list(holes)
+    face=cut(rounded(0,0,71.5,132,132,3,4),
+        *(csk(x,-y,74.5,71.5) for x,y in all_holes),*reliefs)
+    part.solid=on_negative(face,k)
+    part.mc(cycle((0,0,-71.5),k),cycle(NEG_Z,k),cycle(X,k))
+    for x,y in all_holes:
+        part.mc(cycle((x,y,-74.5),k),cycle(NEG_Z,k),cycle(X,k))
+
+def vents(centres,width=32):
+    return [union(slab(x,-y,71,width,3,4),cyl(1.5,71,75,x-width/2,-y),cyl(1.5,71,75,x+width/2,-y)) for x,y in centres]
+
+tray_locs=[(y,z) for y in (-49,49) for z in (-4,52)]
+p=Part('LogicCover',7,'Port | instrument service panel','PLA','224554',
+       'Removable negative X panel. Four recessed mounting positions keep the controller tray independent from the motor modules.')
+service(p,1,tray_locs,vents([(i*22,z) for i in (-1,1) for z in (-51,-43,-35,-27)],29))
+p.mc(O)
