@@ -11,3 +11,4 @@
 - record the C58A revision and isolate unknown connector dimensions. See the source manifest under C.
 - verify WAGO 221-415 manufacturer dimensions and mass. See the source manifest under J.
 - archive the Espressif DXF link and exclude the unneeded radio. See the source manifest under AUX.
+- record the optional converter without inventing a footprint. See the source manifest under DC.

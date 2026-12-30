@@ -39,3 +39,7 @@ The manufacturer's high-detail CAD listing specifies 29.80 width × 18.30 depth 
 [Official V4 guide](https://docs.espressif.com/projects/esp-dev-kits/en/latest/esp32/esp32-devkitc/user_guide.html) · [Official dimension DXF](https://dl.espressif.com/dl/schematics/esp32_devkitc_v4_dimensions.dxf)
 
 Retrieved the DXF for reference only. The module name does not identify the existing carrier revision. The user-supplied DevKitC V4 comparison is 48.2 × 27.9 and 54.4 overall. Obtain board markings and a photo or measurements before using that outline. No wireless feature is needed for the agreed mechanical stage. Quantity zero, no duplicate IMU.
+
+## DC · DearRoad converter
+
+[8–40 V to 5 V, advertised 10 A](https://item.jd.com/54284108709.html). JD did not expose a verifiable outline or datasheet. No separate 5 V load is established here. Leave this module offboard. Check the controller input range and any regulator requirements before electrical integration. If needed, confirm the actual case, cooling, conductor exits and mounting holes, then reopen the packaging review.
