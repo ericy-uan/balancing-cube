@@ -35,3 +35,5 @@
 - [cad: create E626S · Kit battery Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/adc284a1de49b75849f69d18) — Separate the documented 85.6 × 61.6 × 42 mm E626S from its removable supports. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/1f5d7b9a54e02e6ab0070609/e/adc284a1de49b75849f69d18).
 
 - [cad: create Power · Switch, fuse and distribution Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ee96cb27c3ec67ea12d94771) — Reserve separate purchasable switch, fuse, holder and distribution models. Ratings require system verification. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/fbad0143b29bb60a2c0adbeb/e/ee96cb27c3ec67ea12d94771).
+
+- [cad: create Wiring · Harness routes Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277) — Represent supply and signal paths as physical routing reservations for clearance checks. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/80354219302e61ebc09bd37c/e/19023d192c35509be14f3277).
