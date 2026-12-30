@@ -25,3 +25,5 @@
 - [cad: create Motor mount · Carrier Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/216659202a37ceb94d32c2f3) — Separate the stationary mounting plate and its bolt pattern from the motor. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/6976790ea8dadcc5155b4ae0/e/216659202a37ceb94d32c2f3).
 
 - [cad: create Frame · Contact edges Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/0c3d5ea5eae29eee067fc549) — Use the structural frame to define the envelope and edge and vertex support contacts. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/b6796594fd2ca5985f1b155c/e/0c3d5ea5eae29eee067fc549).
+
+- [cad: create Guards · Rotor perimeter Part Studio](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ec41be33a7578d51c1491bc5) — Keep perimeter shields independently editable for a containment review. No impact rating is claimed. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/724acc88fcd4bfca3ee7364c/e/ec41be33a7578d51c1491bc5).
