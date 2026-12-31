@@ -347,3 +347,5 @@
 - [assembly: fasten Return to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 21. Pack return | negative junction <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MlaOAIG+MFd9dBHRT.MzNkJvLJcEZae5eCy.
 
 - [assembly: fasten Plus to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 22. Positive junction | board supply <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MSbPrpGooCHQxAkfM.
+
+- [assembly: fasten Minus to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 23. Return junction | board return <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MuklXbukLWXKUAyG3.
