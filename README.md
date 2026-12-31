@@ -16,7 +16,7 @@ Onshape detected no interferences at the installed wheel angles with standard co
 
 Start [the Windows launcher](Start%20simulator.cmd) from a local checkout, or see the [lab guide](sim/README.md). Adjust PID gains, change the contact model, apply an impulse and export the resulting telemetry. The [mass and inertia file](cad/mass.json) comes from 138 CAD occurrences. Motor and sensor settings still need measurement.
 
-[Assembled STEP](exports/03-cube-stage-1.step) · [Exploded STEP](exports/04-cube-exploded.step) · [Drive module](exports/02-drive-module.step) · [Computed clearances](cad/verification.json) · [Live assembly](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760)
+[Onshape V1 STEP](exports/05-onshape-v1-assembled.step) · [Independent assembled STEP](exports/03-cube-stage-1.step) · [Exploded STEP](exports/04-cube-exploded.step) · [Drive module](exports/02-drive-module.step) · [Computed clearances](cad/verification.json) · [Live assembly](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760)
 
 ## Geometry and service checks
 
