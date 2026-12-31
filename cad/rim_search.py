@@ -34,9 +34,12 @@ def web(count, width, ro, fillet=FILLET):
 def band(ro):
     return rim(ro)
 
+def plate(n,width,t,ro,z):
+    area,polar,_ = web(n,width,ro)
+    return t*np.array([area,polar,area*(z-53)])
+
 def spoked(n, width, t, ro, density, rim_density=None):
-    area = web(n,width,ro)
-    body = HUB+area*np.array([t,t,t*(65.5-t/2-53)])
+    body = HUB+plate(n,width,t,ro,65.5-t/2)
     return properties(body,density)+properties(band(ro),rim_density or density)
 
 def evaluate(record, wheel):

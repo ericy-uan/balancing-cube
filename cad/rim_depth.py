@@ -1,8 +1,7 @@
 """Explore a longer rim inside the existing PC shield. Reuse the V1 wheel section check."""
 from functools import lru_cache
 import csv
-from rim_search import (web, BASE, MATERIALS, HUB, HERE, section, properties, evaluate)
-import numpy as np
+from rim_search import (plate, BASE, MATERIALS, HUB, HERE, section, properties, evaluate)
 
 @lru_cache(None)
 def outer(ro,t):
@@ -12,8 +11,7 @@ def outer(ro,t):
 def section_properties(n,width,t,ro,depth,rho):
     # At 11 mm the rim is centered on Z64. The hub-side web top remains flush or recessed.
     z=min(65.5-t/2,69.5-depth/2)
-    plate=web(n,width,ro)*np.array([t,t,t*(z-53)])
-    return properties(HUB+plate+outer(ro,depth),rho)
+    return properties(HUB+plate(n,width,t,ro,z)+outer(ro,depth),rho)
 
 def row(n,width,t,ro,depth,mat):
     rho=MATERIALS[mat]

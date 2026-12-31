@@ -1,6 +1,6 @@
 {
   "total": 29483,
-  "feasible": 1131,
+  "feasible": 843,
   "groups": {
     "6061-T6 circular 6": {
       "tried": 64,
@@ -8,19 +8,19 @@
     },
     "6061-T6 spoke 3": {
       "tried": 1818,
-      "passed": 160
+      "passed": 115
     },
     "6061-T6 spoke 4": {
       "tried": 1818,
-      "passed": 144
+      "passed": 101
     },
     "6061-T6 spoke 6": {
       "tried": 1818,
-      "passed": 112
+      "passed": 76
     },
     "6061-T6 spoke 8": {
       "tried": 1818,
-      "passed": 80
+      "passed": 54
     },
     "7075 circular 6": {
       "tried": 63,
@@ -28,19 +28,19 @@
     },
     "7075 spoke 3": {
       "tried": 1818,
-      "passed": 158
+      "passed": 118
     },
     "7075 spoke 4": {
       "tried": 1818,
-      "passed": 143
+      "passed": 106
     },
     "7075 spoke 6": {
       "tried": 1818,
-      "passed": 115
+      "passed": 84
     },
     "7075 spoke 8": {
       "tried": 1818,
-      "passed": 81
+      "passed": 56
     },
     "Ti-6Al-4V circular 6": {
       "tried": 63,
@@ -48,11 +48,11 @@
     },
     "Ti-6Al-4V spoke 3": {
       "tried": 1818,
-      "passed": 66
+      "passed": 65
     },
     "Ti-6Al-4V spoke 4": {
       "tried": 1818,
-      "passed": 49
+      "passed": 45
     },
     "Ti-6Al-4V spoke 6": {
       "tried": 1818,
@@ -97,8 +97,8 @@
     "stack_g": 113.51665445929211,
     "stack_J_kgm2": 0.00016011910105750458,
     "stack_J_per_m_mm2": 1410.5340033160019,
-    "stack_com_overhang_mm": 10.496368897332454,
-    "face_gravity_Nm": 0.011684747835048293,
+    "stack_com_overhang_mm": 10.91439814502034,
+    "face_gravity_Nm": 0.012150105559675257,
     "gravity_N": 1.113218099453217,
     "modeled_unbalance_N": 0.16967573850409745,
     "H_Nms": 0.08803007352679015,
