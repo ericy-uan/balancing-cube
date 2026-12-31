@@ -55,8 +55,8 @@ def add(group,host,seat,key,ref='',foot=0,moving=False):
 
 def cartridge():
     group=[Instance('Carrier','Carrier',np.eye(4))]
-    for key,host in [('Motor','Carrier'),('Shaft','Motor'),('Rotor','Shaft'),
-                     ('Hub','Shaft'),('Shield','Carrier'),('Window','Shield')]:
+    for key,host in [('Motor','Carrier'),('Shaft','Motor'),('Hub','Shaft'),
+                     ('Rotor','Hub'),('Shield','Carrier'),('Window','Shield')]:
         add(group,host,0,key,moving=key in ('Shaft','Rotor','Hub'))
     for i in range(1,4):add(group,'Carrier',i,'CS6','Motor bolt '+str(i))
     for i in range(1,7):add(group,'Rotor',i,'CS8','Rim bolt '+str(i),moving=True)
@@ -71,6 +71,18 @@ def chassis():
         add(fixed,'Frame',seat,key)
     for key,count in [('LogicCover',8),('RearCover',4),('PowerCover',12)]:
         for i in range(1,count+1):add(fixed,key,i,'CS8',f'{key} bolt {i:02}')
+    add(fixed,'LogicCover',9,'Tray')
+    add(fixed,'Tray',1,'Board',foot=1)
+    add(fixed,'PowerCover',13,'Cradle')
+    add(fixed,'Cradle',1,'Battery')
+    for i in (1,2):add(fixed,'Cradle',i+1,'Strap','Webbing '+str(i))
+    add(fixed,'PowerCover',13,'Switch')
+    add(fixed,'Switch',1,'SwitchNut')
+    add(fixed,'PowerCover',13,'Deck')
+    add(fixed,'Deck',1,'Wago','Positive junction')
+    add(fixed,'Deck',2,'Wago','Return junction')
+    add(fixed,'Deck',3,'Holder')
+    add(fixed,'Holder',1,'Fuse')
     return fixed
 
 def installed():
