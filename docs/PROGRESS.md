@@ -281,3 +281,5 @@
 - [fix: reverse the first nut to the underside of the carrier](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Onshape measured the installed centre at (-42.5, -42.5, 51.8) mm after the flip. The default orientation put it at Z 54.2 mm inside the carrier. Feature MpNTSSYLrWBv1vR0B.
 
 - [assembly: fasten Nut 2 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 19. M3 | hex nut 5.5 AF <2> connector 0 to Window | recessed drive face <1> connector 10. Feature MwFfS8rj6D052KB3J.
+
+- [assembly: fasten Nut 3 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 20. M3 | hex nut 5.5 AF <3> connector 0 to Window | recessed drive face <1> connector 11. Feature Mp3CNxE/5bHwnY4nF.
