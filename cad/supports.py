@@ -23,3 +23,21 @@ p.solid=cut(union(*tray),
     *(cylinder((-72,y,z),(-65.5,y,z),1.52) for y,z in tray_locs),
     *(box(x-1,x+thick+1,y-8,y+8,-6,46) for y in (-26,0,26)))
 p.mc().mc((-54,0,20),X,Y)
+
+strap_x=(-33,-8)
+p=Part('Cradle',13,'Battery cradle | twin strap channels','PLA','1F7780',
+       'Lower tray, side lips and twin strap grooves. Allow for case movement, temperature and cable withdrawal. Do not preload cells.')
+height=p.dim('rise','Side lip above shelf',5)
+slot=p.dim('slot','Strap slot width',9)
+base=union(box(-62.5,26.5,-54,10.7,-64,-62),
+           box(-62.5,-61.1,-53,10,-63,-62+height),
+           box(24.9,26.5,-53,10,-63,-62+height),
+           box(-61.5,25.5,-54,-52.7,-63,-62+height),
+           box(-61.5,25.5,9.3,10.7,-63,-62+height),
+           *(cyl(3.65,-71.5,-63,x,y) for x,y in cradle_locs))
+p.solid=cut(base,*(cyl(1.52,-72,-65.8,x,y) for x,y in cradle_locs),
+            *(box(x-slot/2,x+slot/2,y0,y1,-65,-56) for x in strap_x
+              for y0,y1 in [(-55,-52.45),(9.05,11)]),
+            box(-20,-12.5,9.2,12,-66,-55))
+p.mc().mc((3.1,7.5,0))
+for x in strap_x:p.mc((x,0,0))
