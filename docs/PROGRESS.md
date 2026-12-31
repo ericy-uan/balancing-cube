@@ -370,3 +370,5 @@
 - [assembly: fasten LogicCover bolt 08 to LogicCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 31. M3 × 8 | countersunk <8> connector 0 to Port | instrument service panel <1> connector 8. Feature M9xKAX2wUDLHhl3Xp.
 
 - [assembly: insert the four slotted rear cover screws](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Shared source definitions. RearCover bolt 01, RearCover bolt 02, RearCover bolt 03, RearCover bolt 04. Position with explicit fastened mates in the next checkpoints.
+
+- [assembly: fasten RearCover bolt 01 to RearCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 32. M3 × 8 | countersunk <9> connector 0 to Rear | slotted service panel <1> connector 1. Feature M2Vf4UcTnHMxXdm6d.
