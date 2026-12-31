@@ -243,3 +243,5 @@
 - [assembly: insert the seven rotating fasteners](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Shared source definitions. Rim bolt 1, Rim bolt 2, Rim bolt 3, Rim bolt 4, Rim bolt 5, Rim bolt 6, Clamp bolt. Position with explicit fastened mates in the next checkpoints.
 
 - [assembly: fasten Rim bolt 1 to Rotor](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 3. M3 × 8 | countersunk <1> connector 0 to Rotor | six-window CNC wheel <1> connector 1. Feature MNSX43eToCdLT8jCU.
+
+- [assembly: fasten Rim bolt 2 to Rotor](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 4. M3 × 8 | countersunk <2> connector 0 to Rotor | six-window CNC wheel <1> connector 2. Feature Me4wZgCCZwMYpJ2fv.
