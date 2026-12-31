@@ -63,3 +63,7 @@ The shared MINI envelope is 10.9 × 3.8 with 8.8 body and 7.5 projected blades. 
 [Manufacturer drawing OL-0FHM0001ZXJ-RED Rev D, 2022-03-11](https://www.littelfuse.com/assetdocs/ol0fhm0001zxjredd-2d-print?assetguid=e2d6b038-2b1c-4cc0-8c72-5019ee7f7e65)
 
 The drawing lists 20 A maximum at 58 V DC and red 14 AWG GXL leads of 94 ± 5 mm each. The moulded span is 56 ± 1.5, centre 17 ± 0.25, with 22 ± 0.25 height and 15.4 ± 0.25 across the detail. Use a conservative space for the boot, service and blade extraction. Actual routes require final termination and bend checks. Put protection close to the pack. Do not confuse this holder limit with a fuse rating.
+
+## HW · M3 countersunk head
+
+[ISO 10642:2013 dimensions, secondary table](https://www.globalfastener.com/standards/detail.php?sid=NTQ0MQ%3D%3D). M3 × 0.5, theoretical maximum head Ø6.72, height 1.86 maximum, 2 mm hex drive. Use the ideal maximum cone, 90° included, and an unthreaded Ø3 envelope for steel screws. Length includes the head. A Ø6.50 nominal mouth leaves the theoretical cone 0.11 mm proud. The installed faces remain recessed relative to the 150 mm frame. Confirm head form, thread class, contact pressure and drive access before selecting 6, 8 or 25 mm lengths.
