@@ -219,7 +219,16 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/3ae28e434e18419be4f20178",
       "name": "13 | Battery · Cradle and retention",
       "kind": "PARTSTUDIO",
-      "mid": "022f3b8c06e4c589ebd59ba8"
+      "mid": "53099d46f86efcdaa79a29cb",
+      "parts": [
+        {
+          "id": "JHD",
+          "name": "Battery cradle | twin strap channels"
+        }
+      ],
+      "features": {
+        "F0Cd8zUjPCj1Ahp_0": "cad: instantiate Battery cradle | twin strap channels in studio 13"
+      }
     },
     "5917add5532dec0af65f12c5": {
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5917add5532dec0af65f12c5",
