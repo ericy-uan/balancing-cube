@@ -83,6 +83,9 @@ def chassis():
     add(fixed,'Deck',2,'Wago','Return junction')
     add(fixed,'Deck',3,'Holder')
     add(fixed,'Holder',1,'Fuse')
+    add(fixed,'Battery',1,'Plug',foot=1)
+    for key in ('LeadZ','LeadX','LeadY','Feed','Fused','Switched','Return','Plus','Minus'):
+        add(fixed,'Frame',6,key)
     return fixed
 
 def installed():
