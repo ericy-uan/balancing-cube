@@ -389,3 +389,5 @@
 - [assembly: fasten PowerCover bolt 03 to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 38. M3 × 8 | countersunk <15> connector 0 to Base | recessed isolator well <1> connector 3. Feature MZKYewWGanUZX8Bmw.
 
 - [assembly: fasten PowerCover bolt 04 to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 39. M3 × 8 | countersunk <16> connector 0 to Base | recessed isolator well <1> connector 4. Feature M24Kb7jyiwCgD7oPf.
+
+- [assembly: fasten PowerCover bolt 05 to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 40. M3 × 8 | countersunk <17> connector 0 to Base | recessed isolator well <1> connector 5. Feature MLK6HD5xk0tZu4QsV.
