@@ -1,0 +1,12 @@
+{
+  "name": "cube-150-view",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild view.js --bundle --format=esm --outfile=web/view.js --minify --legal-comments=inline"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.188.0"
+  }
+}

@@ -1,7 +1,2 @@
-* text=auto eol=lf
-*.png binary
-*.jpg binary
-*.glb binary
-*.pdf binary
-*.zip binary
-*.step binary
+sim/web/view.js linguist-generated=true -diff -whitespace
+*.step -diff
