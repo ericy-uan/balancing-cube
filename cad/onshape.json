@@ -181,7 +181,16 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ee96cb27c3ec67ea12d94771",
       "name": "10 | Power · Switch, fuse and distribution",
       "kind": "PARTSTUDIO",
-      "mid": "fbad0143b29bb60a2c0adbeb"
+      "mid": "65a35051f248e4f49857b33f",
+      "parts": [
+        {
+          "id": "JHD",
+          "name": "S1A | recessed cutoff candidate"
+        }
+      ],
+      "features": {
+        "FtqDpquFWftCEQw_0": "cad: instantiate S1A | recessed cutoff candidate in studio 10"
+      }
     },
     "19023d192c35509be14f3277": {
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277",
