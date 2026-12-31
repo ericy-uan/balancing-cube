@@ -4,17 +4,10 @@ import numpy as np
 import cadquery as cq
 from geometry import brep, INPUT, ROOT
 from rim import rimmed
-from rim_depth import section_properties
+from rim_depth import section_properties, CASES
 from wheel_study import metrics, V1_WHEEL
 
 # CadQuery output in .work is also the input to the independent tetrahedral study.
-CASES={
-    'light':(3,5.,2.5,42.7,11.,2800.),
-    'capacity':(3,5.,2.5,41.6,11.,2800.),
-    'wide':(3,6.,3.,42.4,11.,2700.),
-    'six':(6,5.,2.5,42.5,11.,2700.),
-}
-
 def compare(name,case):
     shape=brep(rimmed(*case[:-1]))
     assert shape.isValid() and len(shape.Solids())==1

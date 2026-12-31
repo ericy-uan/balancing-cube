@@ -3,6 +3,13 @@ from functools import lru_cache
 import csv
 from rim_search import (plate, BASE, MATERIALS, HUB, HERE, section, properties, evaluate)
 
+CASES={
+    'light':(3,5.,2.5,42.7,11.,2800.),
+    'capacity':(3,5.,2.5,41.6,11.,2800.),
+    'wide':(3,6.,3.,42.4,11.,2700.),
+    'six':(6,5.,2.5,42.5,11.,2700.),
+}
+
 @lru_cache(None)
 def outer(ro,t):
     z=69.5-t/2
