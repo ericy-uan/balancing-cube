@@ -293,3 +293,5 @@
 - [assembly: fasten Tray to LogicCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 1. Instrument tray | edge clips <1> connector 0 to Port | instrument service panel <1> connector 9. Feature MpG3lbGmOOUKxoDkd.
 
 - [assembly: fasten Board to Tray](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 2. C58A | UNMEASURED board and plugs <1> connector 1 to Instrument tray | edge clips <1> connector 1. Feature MzZrWt/8BtzeZeeek.
+
+- [fix: move motor screw 2 to the vacant carrier seat](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — The tree selection pointed to the same seat as screw 1. Replaced that reference with carrier mc2. Onshape now measures its centre at (10.250, -17.754, 54.365) mm. Feature Mf0NZmfuux54RCXy7.
