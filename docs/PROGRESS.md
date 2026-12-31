@@ -303,3 +303,5 @@
 - [assembly: insert the E626S, cradle and two straps](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Shared source definitions. Cradle, Battery, Webbing 1, Webbing 2. Position with explicit fastened mates in the next checkpoints.
 
 - [assembly: fasten Cradle to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 3. Battery cradle | twin strap channels <1> connector 0 to Base | recessed isolator well <1> connector 13. Feature MGxi50F44VhvRdaa2.
+
+- [assembly: fasten Battery to Cradle](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 4. E626S | pack and assumed port <1> connector 0 to Battery cradle | twin strap channels <1> connector 1. Feature Mwj0Ap28W5FKdxX9Q.
