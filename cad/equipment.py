@@ -79,3 +79,18 @@ af=p.dim('flats','Assumed nut width',17)
 t=p.dim('height','Assumed nut thickness',3)
 p.solid=cut(prism([(x+i,y+j) for i,j in ring(6,af/sqrt(3))],-46-t,-46),cyl(6.1,-47-t,-45,x,y))
 p.mc((x,y,-46),NEG_Z,X)
+
+fh=evidence('FH')
+p=Part('Holder',10,'0FHM0001ZXJ-RED | MINI holder','TPV','AC3434',
+       'Rev D outer dimensions. Boot, insertion cavity and lead relief profiles are approximate. Verify installed sealing and cooling.')
+span=p.dim('total','Overall moulded length',fh['length'])
+w=p.dim('body','Centre length',fh['body'])
+d=p.dim('depth','Depth',fh['width'])
+h=p.dim('height','Centre height',fh['height'])
+relief=p.dim('boot','Assumed lead boss diameter',7)
+x,y,z=12,45,-55
+p.solid=cut(union(rounded(x,y,z,w,d,h,1.5),
+              cylinder((x-span/2,y,z+6),(x+span/2,y,z+6),relief/2)),
+              slab(x,y,z+h-17,11.4,4.4,18))
+p.mc(O).mc((x,y,z+h))
+p.mc((x-span/2,y,z+6),NEG_X,Z).mc((x+span/2,y,z+6),X,Y)
