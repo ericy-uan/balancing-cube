@@ -175,15 +175,20 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba",
       "name": "12 | Hardware · Fasteners",
       "kind": "PARTSTUDIO",
-      "mid": "8f04556af8b61041202af887",
+      "mid": "c41413d62d091541f3f5a926",
       "parts": [
         {
           "id": "JHD",
           "name": "M3 × 6 | countersunk"
+        },
+        {
+          "id": "JWD",
+          "name": "M3 × 8 | countersunk"
         }
       ],
       "features": {
-        "FhZ54eTWfX6YaEA_0": "cad: instantiate M3 × 6 | countersunk in studio 12"
+        "FhZ54eTWfX6YaEA_0": "cad: instantiate M3 × 6 | countersunk in studio 12",
+        "FBP893EWQkMp6iX_1": "cad: instantiate M3 × 8 | countersunk in studio 12"
       }
     },
     "3ae28e434e18419be4f20178": {
