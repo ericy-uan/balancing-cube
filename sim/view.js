@@ -40,7 +40,7 @@ export async function createView(host, cad, onRender) {
   key.shadow.normalBias=.65
   key.shadow.bias=-.0002
   key.shadow.radius=6
-  const floor=new T.Mesh(new T.PlaneGeometry(1800,1800),new T.ShadowMaterial({opacity:.12,color:0x23394a}))
+  const floor=new T.Mesh(new T.PlaneGeometry(1800,1800),new T.ShadowMaterial({opacity:.22,color:0x23394a}))
   floor.receiveShadow=true
   world.add(floor)
   const grid=new T.GridHelper(2200,88,0x99aeb7,0xb8cad3)
@@ -49,11 +49,13 @@ export async function createView(host, cad, onRender) {
   grid.material.opacity=.33
   grid.material.transparent=true
   world.add(grid)
-  const ground=new T.Mesh(new T.RingGeometry(8,9,64),new T.MeshBasicMaterial({color:0x18795e,side:T.DoubleSide}))
-  ground.position.z=.1
+  const ground=new T.Group()
+  const contactInk=new T.MeshBasicMaterial({color:0x18795e,side:T.DoubleSide})
+  const points=Array.from({length:4},()=>new T.Mesh(new T.RingGeometry(5,7,48),contactInk))
+  ground.add(...points)
   world.add(ground)
   const bearings={},groups={},markers=[],parts=[],geos={},materials={}
-  const colors=['#d35c20','#078677','#286bd2']
+  const colors=['#eb6522','#009684','#286bd2']
   for(const [i,a] of Array.from('XYZ').entries()){
     const axis=new T.Vector3().setComponent(i,1)
     const pivot=new T.Vector3(...cad.rotors[a].bearing_m).multiplyScalar(1000)
@@ -67,8 +69,14 @@ export async function createView(host, cad, onRender) {
     marker.position.copy(axis).multiplyScalar(16.65)
     marker.quaternion.setFromUnitVectors(new T.Vector3(0,0,1),axis)
     const ink=new T.MeshBasicMaterial({color:colors[i],side:T.DoubleSide})
-    marker.add(new T.Mesh(new T.RingGeometry(42.9,44,128),ink))
-    marker.add(new T.Mesh(new T.RingGeometry(44,49.25,24,1,.1,.34),ink))
+    const white=new T.MeshBasicMaterial({color:0xffffff,side:T.DoubleSide})
+    marker.add(new T.Mesh(new T.RingGeometry(42.4,48.9,128),ink))
+    for(let j=0;j<12;j++){
+      const width=j===0?.4:.038
+      const tick=new T.Mesh(new T.RingGeometry(j===0?42.4:46.5,48.9,12,1,j*Math.PI/6-width/2,width),white)
+      tick.position.z=.08
+      marker.add(tick)
+    }
     markers.push(marker)
     group.add(marker)
   }
@@ -84,6 +92,8 @@ export async function createView(host, cad, onRender) {
       transparent:k==='Window',opacity:k==='Window'?.105:1,depthWrite:k!=='Window',
       side:k==='Window'?T.DoubleSide:T.FrontSide
     })
+    if(k==='Shield')materials[k].color.set('#344956')
+    if(k==='Rotor')materials[k].color.set('#d8e5ed')
   }
   for(const p of scene.instances){
     const mesh=new T.Mesh(geos[p.key],materials[p.key])
@@ -97,7 +107,7 @@ export async function createView(host, cad, onRender) {
     mesh.receiveShadow=p.key!=='Window'
     parts.push({mesh,key:p.key,offset:new T.Vector3(...p.spread),at:mesh.position.clone(),spin:p.spin})
   }
-  let exploded=false, shells=true, labels=true, height=130, last
+  let exploded=false, labels=true, last
   const labelEls=Array.from(host.querySelectorAll('.axisLabel'))
   const center=new T.Vector3()
   const com=new T.Mesh(new T.SphereGeometry(3.6,18,12),new T.MeshBasicMaterial({color:0xdb2d4c,depthTest:false}))
@@ -107,9 +117,14 @@ export async function createView(host, cad, onRender) {
   function draw(){
     if(!last)return
     const q=last.q
+    camera.updateMatrixWorld()
     cube.position.fromArray(last.position).multiplyScalar(1000)
     cube.quaternion.set(q[1],q[2],q[3],q[0])
     com.position.fromArray(last.com).multiplyScalar(1000)
+    for(const [i,point] of points.entries()){
+      point.visible=!!last.feet[i]
+      if(point.visible)point.position.set(last.feet[i][0]*1000,last.feet[i][1]*1000,.15)
+    }
     for(const [i,a] of Array.from('XYZ').entries()){
       const {axis,group}=groups[a]
       group.quaternion.setFromAxisAngle(axis,last.wheels[i])
@@ -119,17 +134,18 @@ export async function createView(host, cad, onRender) {
         const pt=axis.clone().multiplyScalar(exploded?155:20).add(bearings[a])
         pt.applyQuaternion(cube.quaternion).add(cube.position).project(camera)
         labelEls[i].style.left=((1+pt.x)*50)+'%'
-        labelEls[i].style.top=((1-pt.y)*50)+'%'
+        labelEls[i].style.top=((1-pt.y)*canvas.clientHeight/2)+'px'
       }
     }
-    if(!moving||!renderer.info.render.frame||renderer.info.render.frame%12===0)renderer.shadowMap.needsUpdate=true
+    if(!moving||last.assist>0||renderer.info.render.frame%12===0)renderer.shadowMap.needsUpdate=true
     renderer.render(world,camera)
     onRender?.(renderer.info.render.triangles)
   }
   function resize(){
-    const {clientWidth:w,clientHeight:h}=host
+    const w=host.clientWidth
+    const h=host.clientHeight-(w<=640?84:0)
     if(!w||!h)return
-    const half=(exploded?382:165)*Math.max(1,h/w)
+    const half=(exploded?382:150)*Math.max(1,h/w)
     Object.assign(camera,{left:-half*w/h,right:half*w/h,top:half,bottom:-half})
     camera.updateProjectionMatrix()
     // Cap fill cost during motion on large displays, restore detail when paused.
@@ -139,9 +155,8 @@ export async function createView(host, cad, onRender) {
     draw()
   }
   function home(){
-    center.set(0,0,height)
     controls.target.copy(center)
-    camera.position.copy(center).add(new T.Vector3(270,-330,1470))
+    camera.position.copy(center).add(new T.Vector3(540,740,610))
     camera.zoom=1
     controls.update()
     resize()
@@ -159,12 +174,25 @@ export async function createView(host, cad, onRender) {
   return {
     frame(s,reset=false){
       last=s
-      if(reset){height=s.position[2]*1000;home()}
-      else draw()
+      center.fromArray(s.position).multiplyScalar(1000)
+      if(reset)home()
+      else {
+        // Follow translation without undoing the user's orbit or zoom.
+        camera.position.sub(controls.target).add(center)
+        controls.target.copy(center)
+        draw()
+      }
     },
     home, setExploded,
     motion(value){if(moving!==value){moving=value;resize()}},
-    covers(value){shells=value;for(const p of parts)if(['LogicCover','PowerCover','RearCover','Window','Shield','Carrier'].includes(p.key))p.mesh.visible=shells;draw()},
+    parts(drives,covers){
+      for(const p of parts){
+        const cover=['LogicCover','PowerCover','RearCover','Window','Shield','Carrier'].includes(p.key)
+        p.mesh.visible=drives?!!p.spin||p.key==='Motor':covers||!cover
+      }
+      renderer.shadowMap.needsUpdate=true
+      draw()
+    },
     labels(value){labels=value;markers.forEach(m=>m.visible=value);draw()},
     mass(value){com.visible=value;draw()}
   }

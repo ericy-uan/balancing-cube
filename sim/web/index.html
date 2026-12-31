@@ -17,27 +17,34 @@
 <main>
  <section class="work" aria-label="Simulation and measurements">
   <div class="toolbar">
-   <div class="switchset" id="mode" role="group" aria-label="Balance support">
-    <button data-value="vertex" aria-pressed="true">Vertex</button><button data-value="edge" aria-pressed="false">Edge</button>
+   <div class="switchset" id="mode" role="group" aria-label="Experiment">
+    <button data-value="demo" aria-pressed="true">Assist demo</button><button data-value="motor" aria-pressed="false" title="Unassisted spin-up and electrical stop">Motor only</button><button data-value="edge" aria-pressed="false">Edge</button><button data-value="vertex" aria-pressed="false">Vertex</button>
    </div>
    <select id="contact" aria-label="Support model" title="Changing the support restarts the run">
-    <option value="free">Floor contact</option><option value="pivot">Fixed pivot</option>
+    <option value="free">Table contact</option><option value="pivot">Fixed pivot</option>
    </select>
    <span class="spacer"></span>
    <select aria-label="Playback speed" id="speed"><option value="0.1">0.1×</option><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select>
    <button id="step" class="icon" aria-label="Advance 10 ms" title="Step 10 ms (.)"><svg viewBox="0 0 24 24"><path d="m5 5 10 7-10 7ZM19 5v14"/></svg></button>
    <button id="reset" class="icon" aria-label="Reset motion" title="Reset motion (R)"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg></button>
-   <button id="play" class="primary" disabled><span id="playIcon">▶</span> <span id="playText">Run</span><kbd>Space</kbd></button>
+   <button id="play" class="primary" disabled><span id="playIcon">▶</span> <span id="playText">Run demo</span><kbd>Space</kbd></button>
+  </div>
+  <div id="sequence">
+   <ol aria-label="Demo stages"><li data-phase="flat">Flat</li><li data-phase="edge">Edge</li><li data-phase="vertex">Vertex</li></ol>
+   <span id="phase" role="status">Assisted lifts with free balance</span>
+   <span id="assist"></span>
   </div>
   <div id="viewport">
    <div class="readout">
     <span class="small" id="status">Loading 138 parts</span>
-    <div class="major"><span id="tilt">—</span><span class="unit">°</span></div>
-    <span class="small">Tilt from balance</span>
+    <div class="major"><span id="angleValue">—</span><span class="unit">°</span></div>
+    <span class="small" id="angleLabel">Angle from flat</span>
+    <div id="error" class="small"></div>
     <div class="clock" id="time">0.000 s</div>
    </div>
    <div class="tools">
     <button id="home" class="icon" title="Reset camera (H)" aria-label="Reset camera"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M7 12h10m-5-5v10"/></svg></button>
+    <button id="drives" aria-pressed="false" title="Isolate the three motors and flywheels (W)">Wheels</button>
     <button id="explode" aria-pressed="false" title="Separate components for inspection (E)">Explode</button>
     <button id="covers" aria-pressed="true" title="Show or hide covers">Covers</button>
     <button id="labels" aria-pressed="true" title="Show or hide axis labels and rim marks">Axes</button>
@@ -55,18 +62,56 @@
   <section class="telemetry" aria-label="Live measurements">
    <div class="wheelRow" id="wheels"></div>
    <div class="chartHeader">
-    <div class="tabs" id="chartTabs" role="group" aria-label="Signal"><button aria-pressed="true" data-value="tilt">Tilt</button><button data-value="rpm">Speed</button><button data-value="torque">Torque</button><button data-value="rate">Body rate</button></div>
+    <div class="tabs" id="chartTabs" role="group" aria-label="Signal"><button aria-pressed="true" data-value="inclination">Angle</button><button data-value="tilt">Error</button><button data-value="rpm">Speed</button><button data-value="torque">Torque</button><button data-value="rate">Body rate</button></div>
     <span id="window">Last 8 s</span><button id="csv" class="link" title="Export all samples">Export CSV ↓</button>
    </div>
    <canvas id="chart" aria-label="Rolling eight-second signal trace"></canvas>
   </section>
  </section>
  <aside aria-label="Control settings">
-  <div class="sideTitle"><h2>Controller</h2><label class="toggle"><input type="checkbox" id="enabled" checked><span></span>Closed loop</label></div>
+  <div class="sideTitle"><h2>Drive system</h2><label class="toggle"><input type="checkbox" id="enabled" checked><span></span>Closed loop</label></div>
   <div class="tabs" id="pages" role="group" aria-label="Parameter group">
-   <button data-value="gains" aria-pressed="true">PID</button><button data-value="motor">Drive</button><button data-value="sensor">Sensor</button><button data-value="plant">Plant</button>
+   <button data-value="motor" aria-pressed="true">Hardware</button><button data-value="gains">PID</button><button data-value="sensor">Sensor</button><button data-value="plant">Setup</button>
   </div>
-  <div id="settings"></div>
+  <div id="settings">
+   <section id="motor">
+    <h3>BM50 <span>3 × 24 V · Direct drive</span></h3>
+    <div class="switchset" id="duty" role="group" aria-label="Motor operating point">
+     <button data-value="continuous" aria-pressed="true"></button><button data-value="rated"></button>
+    </div>
+    <dl>
+     <dt>Torque cap per motor</dt><dd id="torqueLimit"></dd>
+     <dt>Power cap per motor</dt><dd id="powerLimit"></dd>
+     <dt>Drive speed ceiling</dt><dd id="speedLimit"></dd>
+    </dl>
+    <button id="ratings" class="link">View BM50 specifications</button>
+    <h3>E626S battery <span id="packSpec"></span></h3>
+    <div id="supply"></div>
+    <div class="load">Estimated motor current <output id="current"></output></div>
+    <meter id="load" aria-label="Shared current budget used" min="0" max="1" value="0"></meter>
+    <h3>Flywheels <span>Ø100 × 9 mm · Aluminium</span></h3>
+    <dl>
+     <dt>Wheel only</dt><dd id="bare"></dd>
+     <dt>Spinning assembly</dt><dd id="stack"></dd>
+     <dt>Axial inertia per drive</dt><dd id="inertia"></dd>
+     <dt>Total spin energy</dt><dd id="energy"></dd>
+    </dl>
+    <details><summary>Drive calibration</summary><div id="calibration"></div></details>
+   </section>
+   <section id="gains" hidden>
+    <h3>Balance gains <button id="restore" class="link">Restore tuned</button></h3>
+    <div id="gainTable"></div>
+    <p id="tuneNote"></p>
+    <div id="feedback"></div>
+   </section>
+   <section id="sensor" hidden>
+    <h3>BM50 encoder <span id="resolution"></span></h3>
+    <dl><dt>Estimated X, Y, Z</dt><dd id="measured"></dd></dl>
+    <p>Feedback uses signed counts over about 40 ms. The wheel display shows simulated shaft speed.</p>
+    <div id="imu"></div>
+   </section>
+   <section id="plant" hidden></section>
+  </div>
   <div class="filebar">
    <button id="defaults" class="link">Defaults</button><span class="spacer"></span>
    <button id="load">Load</button><input id="file" type="file" accept=".json,application/json" hidden>
@@ -79,10 +124,23 @@
  <form method="dialog"><button class="icon" aria-label="Close">✕</button></form>
  <h2>Model assumptions</h2>
  <p>The 150 mm cube uses the fitted CAD mass tensors and three separate spinning stacks. The controller aims the estimated centre of mass above the chosen support.</p>
- <p><b>Floor contact</b> lets a rigid 150 mm box slide, lift and fall on a frictional plane. <b>Fixed pivot</b> constrains a corner or edge until another face touches the floor.</p>
- <p>Torque limits, friction, sensor timing and rotor inertia inside the motor still require calibration. No speed or gain here is a hardware rating. The simulated bearings are rigid and the electrical bus is outside this model.</p>
- <p>The coloured rim marks and axis letters help track rotation. Exploded positions are for inspection. They have no effect on inertia.</p>
+ <p><b>Assist demo</b> applies external torque to tip the cube. It releases the cube 1° short of each balance point. The X wheel catches the edge. All three wheels control the vertex. The motors alone lack the torque to tip this build from flat. <b>Motor only</b> starts flat, spins the X wheel up and applies a bounded electrical stop. It never applies a hand torque or impulse. It is a direct lift-off experiment, not proof against every possible trajectory. Peak-duration data are unavailable, so it uses only the selected continuous or rated limits.</p>
+ <p><b>Table contact</b> lets a rigid 150 mm box slide, lift and fall. <b>Fixed pivot</b> constrains a corner or edge until another face touches the table. Gravity stays at 9.80665 m/s².</p>
+ <p>Motor response, braking, friction, sensor timing and internal rotor inertia still need measurement. Gains were tested in this simulator only. No operating speed has been approved for the custom wheel.</p>
+ <p><b>Wheels</b> isolates the motors and spinning assemblies. Each white stripe tracks the simulated shaft angle. Use signed rpm at high speed because frame sampling can reverse visible motion. View controls never change the physics.</p>
  <h3>Shortcuts</h3>
- <p><kbd>Space</kbd> Run or pause &nbsp; <kbd>R</kbd> Reset &nbsp; <kbd>.</kbd> Step 10 ms<br><kbd>←</kbd> <kbd>→</kbd> Apply impulse &nbsp; <kbd>H</kbd> Home view &nbsp; <kbd>E</kbd> Explode</p>
+ <p><kbd>Space</kbd> Run or pause &nbsp; <kbd>R</kbd> Reset &nbsp; <kbd>.</kbd> Step 10 ms<br><kbd>←</kbd> <kbd>→</kbd> Apply impulse &nbsp; <kbd>H</kbd> Home view &nbsp; <kbd>E</kbd> Explode &nbsp; <kbd>W</kbd> Wheels</p>
+</dialog>
+<dialog id="motorInfo">
+ <form method="dialog"><button class="icon" aria-label="Close">✕</button></form>
+ <h2>BM50 · 24 V direct drive</h2>
+ <p>Manufacturer figures from the supplied 24 V table and performance chart. Each row describes a different operating point.</p>
+ <table>
+  <thead><tr><th>Point</th><th>rpm</th><th>mN·m</th><th>W</th><th>A</th></tr></thead>
+  <tbody id="specRows"></tbody>
+ </table>
+ <p>The motor voltage range is 16–26 V. Rated and unloaded speeds have ±10% tolerance. Peak figures are separate limits. Peak duration is unknown, so the simulation excludes bursts.</p>
+ <p>The model scales unloaded speed with pack voltage. Torque falls near that speed. Each duty caps torque and power. The three drives share a current budget based on estimated demand. Braking gets no energy credit.</p>
+ <p>The E626S supplies 22.2 V nominally. At 18 V the model cuts drive power. Current, heating, bus transients and driver protection need bench measurements.</p>
 </dialog>
 </body></html>

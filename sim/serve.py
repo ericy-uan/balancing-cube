@@ -5,7 +5,7 @@ import json
 from threading import Lock
 import webbrowser
 from controller import Run
-from plant import DEFAULTS, RESET, LIMITS, CAD, HERE, mj, validated
+from plant import DEFAULTS, RESET, LIMITS, CAD, MOTOR, PACK, HERE, mj, validated
 
 WEB=HERE/'web'
 TYPES={'.html':'text/html; charset=utf-8','.css':'text/css','.js':'text/javascript',
@@ -27,9 +27,10 @@ def command(server,body):
     if reset:server.run=Run(settings)
     r=server.run
     if not reset and settings:r.configure(settings)
+    if impulse and r.motor_only:raise ValueError('Motor-only experiments do not allow external impulses')
     if impulse and not r.stop:r.push(r.axis*impulse)
     # Uniform 10 ms data samples survive slow rendering. Always include the newest state.
-    samples=[]
+    samples=[r.state()] if reset else []
     while steps and not r.stop:
         n=min(steps,20-r.tick%20)
         r.step(n)
@@ -55,7 +56,7 @@ class Handler(BaseHTTPRequestHandler):
         if self.headers.get('Host')!=self.server.host:return self.send(403,{})
         if self.path=='/config':
             return self.send(200,dict(defaults=DEFAULTS,limits=LIMITS,reset=sorted(RESET),
-                                    cad=CAD,engine=mj.__version__,dt=self.server.run.dt))
+                                    cad=CAD,motor=MOTOR,pack=PACK,engine=mj.__version__,dt=self.server.run.dt))
         file=ASSETS.get('/index.html' if self.path=='/' else self.path)
         if not file:return self.send(404,{})
         self.send(200,file.read_bytes(),TYPES[file.suffix],file.suffix=='.gz')
