@@ -1,5 +1,6 @@
 """Shared drive cartridge. The local axis is Z. The motor face is at Z = 53."""
 from geometry import *
+from rim import rimmed
 
 motor=evidence('M')
 # Mass of the simple shaft representation is deducted from the nominal 174 g package.
@@ -26,19 +27,15 @@ sl=p.dim('projection','Projection from face',motor['shaft_length'])
 p.solid=cyl(sd/2,53,53+sl)
 p.mc((0,0,53))
 
-p=Part('Rotor',2,'Rotor | six-window CNC wheel','AL','B7C8D1',
-       'Candidate 6061-T6 blank. Concentric relief with six equal windows. Review stress, finish, balance and containment before manufacture.')
-rim=p.dim('pocketDiameter','Rim inner diameter',84)
-hubdiam=p.dim('pilotClear','Hub clearance diameter',24.2)
-spider=p.dim('windowBore','Web window diameter',18.4)
-pitch=p.dim('boltPitch','Interface pitch circle',31)
-windowPitch=p.dim('windowPitch','Web window pitch circle',62)
-p.solid=cut(blank(50,60.5,69.5),cyl(hubdiam/2,59,71),
-    annulus(rim/2,20.5,59.5,62.5),cyl(rim/2,65.5,71),
-    *(cyl(spider/2,59,71,x,y) for x,y in ring(6,windowPitch/2,30)),
-    *(csk(x,y,65.5,60.5) for x,y in ring(6,pitch/2)),
-    cut(cyl(51,68.8,70),cone(50.2,49,68.8,70)),
-    cut(cyl(51,60,61.2),cone(49,50.2,60,61.2)))
+p=Part('Rotor',2,'Rotor | V2 three-spoke 7075-T651','AL7','B7C8D1',
+       'One-piece rim-weighted candidate. Fit, stress, dynamic balance, axial retention and fragment containment remain unqualified.')
+rim=p.dim('rimBore','Rim inner diameter',85.4,bounds=(76,90))
+hubdiam=p.dim('pilotClear','Hub clearance diameter',24.2,bounds=(24,24.3))
+spoke=p.dim('spokeWidth','Spoke width',5,bounds=(5,9))
+gauge=p.dim('spokeGauge','Spoke axial thickness',2.5,bounds=(2.5,3))
+fillet=p.dim('windowRadius','Window tangent radius',3,bounds=(2.5,4))
+pitch=p.dim('boltPitch','Interface pitch circle',31,bounds=(31,31.1))
+p.solid=rimmed(3,spoke,gauge,rim/2,11.,hubdiam,pitch,fillet)
 p.mc((0,0,53))
 
 p=Part('Hub',3,'Split flange | provisional shaft clamp','AL','DE8742',

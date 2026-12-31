@@ -122,7 +122,12 @@ class Part:
         assert self.key not in PARTS
         PARTS[self.key]=self
     initial:dict=field(default_factory=dict)
-    def dim(self,key,name,value,*,installed=None):
+    bounds:dict=field(default_factory=dict)
+    def dim(self,key,name,value,*,installed=None,bounds=None):
+        if bounds:
+            lo,hi=bounds
+            assert lo <= value <= hi
+            self.bounds[key]=bounds
         self.initial[key]=value
         if installed is not None:value=installed
         self.inputs[key]=(name,value)
@@ -203,7 +208,11 @@ class Part:
         pre=[]; defaults=[]
         for key,(label,val) in self.inputs.items():
             pre.append('        annotation { "Name" : '+json.dumps(label,ensure_ascii=False)+' }')
-            pre.append('        isLength(definition.'+key+', NONNEGATIVE_LENGTH_BOUNDS);')
+            spec='NONNEGATIVE_LENGTH_BOUNDS'
+            if key in self.bounds:
+                lo,hi=self.bounds[key]
+                spec='{ (millimeter) : ['+', '.join(n(x) for x in (lo,self.initial[key],hi))+'] } as LengthBoundSpec'
+            pre.append('        isLength(definition.'+key+', '+spec+');')
             defaults.append('"'+key+'" : '+n(self.initial[key])+' * millimeter')
             emit(f'const {key} = definition.{key} / millimeter;')
         target=node(self.solid)
