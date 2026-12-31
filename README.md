@@ -6,6 +6,12 @@ Stage 1 mechanical development for manual edge and vertex balancing. Three stand
 
 **Development model. Do not manufacture, energise or spin from these files.** Fit, containment, attachment integrity, material properties, balance and electrical compatibility need independent verification. The project contains no firmware, jump mechanism, brake, servo or custom PCB.
 
+## Assembled checkpoint
+
+[Open Onshape V1 · Stage 1 assembled · 138 parts](https://cad.onshape.com/documents/c01e48482e4472887532f473/v/c052fb369c80a7398e9f57dc/e/a2084b790cf7301ee7638760) or [edit the current workspace](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760). Main has 51 direct parts and three instances of a shared 29-part drive. The frame is grounded. Each drive includes a revolute shaft and 27 fastened mates. The top assembly has 53 fastened mates.
+
+Onshape detected no interferences at the installed wheel angles with standard content included and nested instances checked. The [Onshape mass and inertia record](cad/native-mass.json) gives 2,208.507 g, 0.002 g above the independent solid calculation. Both give the same centre to three decimal places in millimetres. This agreement checks the digital model. Measure actual components and validate materials before hardware decisions.
+
 ## Interactive simulator
 
 Start [the Windows launcher](Start%20simulator.cmd) from a local checkout, or see the [lab guide](sim/README.md). Adjust PID gains, change the contact model, apply an impulse and export the resulting telemetry. The [mass and inertia file](cad/mass.json) comes from 138 CAD occurrences. Motor and sensor settings still need measurement.
