@@ -343,3 +343,5 @@
 - [assembly: fasten Fused to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 19. Holder | isolator input <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MlaOAIG+MFd9dBHRT.MwFfS8rj6D052KB3J.
 
 - [assembly: fasten Switched to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 20. Isolator output | positive junction <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MlaOAIG+MFd9dBHRT.Mp3CNxE/5bHwnY4nF.
+
+- [assembly: fasten Return to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 21. Pack return | negative junction <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MlaOAIG+MFd9dBHRT.MzNkJvLJcEZae5eCy.
