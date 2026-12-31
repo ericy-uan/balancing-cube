@@ -166,7 +166,16 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/adc284a1de49b75849f69d18",
       "name": "09 | E626S · Kit battery",
       "kind": "PARTSTUDIO",
-      "mid": "1f5d7b9a54e02e6ab0070609"
+      "mid": "cca23d2c9d8f4748a558832e",
+      "parts": [
+        {
+          "id": "JHD",
+          "name": "E626S | pack and assumed port"
+        }
+      ],
+      "features": {
+        "FTWxF36dC5RRA2l_0": "cad: instantiate E626S | pack and assumed port in studio 9"
+      }
     },
     "ee96cb27c3ec67ea12d94771": {
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ee96cb27c3ec67ea12d94771",
