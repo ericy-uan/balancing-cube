@@ -277,3 +277,5 @@
 - [assembly: fasten Lug 4 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 17. M3 × 25 | countersunk <4> connector 0 to Window | recessed drive face <1> connector 8. Feature MIScNB31YT8SJPQE1.
 
 - [assembly: fasten Nut 1 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 18. M3 | hex nut 5.5 AF <1> connector 0 to Window | recessed drive face <1> connector 9. Feature MpNTSSYLrWBv1vR0B.
+
+- [fix: reverse the first nut to the underside of the carrier](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Onshape measured the installed centre at (-42.5, -42.5, 51.8) mm after the flip. The default orientation put it at Z 54.2 mm inside the carrier. Feature MpNTSSYLrWBv1vR0B.
