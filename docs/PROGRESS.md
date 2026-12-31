@@ -335,3 +335,5 @@
 - [assembly: fasten LeadZ to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 15. Z drive | seven-way loom <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MlaOAIG+MFd9dBHRT.Mq8kRwA0YEEJxcOFJ.
 
 - [assembly: fasten LeadX to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 16. X drive | seven-way loom <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MlaOAIG+MFd9dBHRT.MsaOLzE3urNqRinbn.
+
+- [assembly: fasten LeadY to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 17. Y drive | seven-way loom <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MlaOAIG+MFd9dBHRT.MIScNB31YT8SJPQE1.
