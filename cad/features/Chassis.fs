@@ -26,8 +26,8 @@ export const cubeFrame = defineFeature(function(context is Context, id is Id, de
         fCylinder(context, id + "s7", { "bottomCenter" : vector(58.5, -58.5, -65.9) * millimeter, "topCenter" : vector(58.5, -58.5, -72) * millimeter, "radius" : 1.52 * millimeter });
         fCylinder(context, id + "s8", { "bottomCenter" : vector(58.5, 58.5, -65.9) * millimeter, "topCenter" : vector(58.5, 58.5, -72) * millimeter, "radius" : 1.52 * millimeter });
         fCuboid(context, id + "s9", { "corner1" : vector((-((panelPocket) / 2)), (-((panelPocket) / 2)), (75 - (seatDepth))) * millimeter, "corner2" : vector(((panelPocket) / 2), ((panelPocket) / 2), 76) * millimeter });
-        fCuboid(context, id + "s10", { "corner1" : vector((-((aperture) / 2)), -53, -76) * millimeter, "corner2" : vector(((aperture) / 2), 53, 76) * millimeter });
-        fCuboid(context, id + "s11", { "corner1" : vector(-53, (-((aperture) / 2)), -76) * millimeter, "corner2" : vector(53, ((aperture) / 2), 76) * millimeter });
+        fCuboid(context, id + "s10", { "corner1" : vector((-((aperture) / 2)), -54, -76) * millimeter, "corner2" : vector(((aperture) / 2), 54, 76) * millimeter });
+        fCuboid(context, id + "s11", { "corner1" : vector(-54, (-((aperture) / 2)), -76) * millimeter, "corner2" : vector(54, ((aperture) / 2), 76) * millimeter });
         fCylinder(context, id + "s12", { "bottomCenter" : vector(-58.5, -58.5, 65.9) * millimeter, "topCenter" : vector(-58.5, -58.5, 72) * millimeter, "radius" : 1.52 * millimeter });
         fCylinder(context, id + "s13", { "bottomCenter" : vector(-58.5, 58.5, 65.9) * millimeter, "topCenter" : vector(-58.5, 58.5, 72) * millimeter, "radius" : 1.52 * millimeter });
         fCylinder(context, id + "s14", { "bottomCenter" : vector(58.5, -58.5, 65.9) * millimeter, "topCenter" : vector(58.5, -58.5, 72) * millimeter, "radius" : 1.52 * millimeter });
@@ -38,8 +38,8 @@ export const cubeFrame = defineFeature(function(context is Context, id is Id, de
         fCylinder(context, id + "s19", { "bottomCenter" : vector(-65.9, 58.5, -58.5) * millimeter, "topCenter" : vector(-72, 58.5, -58.5) * millimeter, "radius" : 1.52 * millimeter });
         fCylinder(context, id + "s20", { "bottomCenter" : vector(-65.9, 58.5, 58.5) * millimeter, "topCenter" : vector(-72, 58.5, 58.5) * millimeter, "radius" : 1.52 * millimeter });
         fCuboid(context, id + "s21", { "corner1" : vector((75 - (seatDepth)), (-((panelPocket) / 2)), (-((panelPocket) / 2))) * millimeter, "corner2" : vector(76, ((panelPocket) / 2), ((panelPocket) / 2)) * millimeter });
-        fCuboid(context, id + "s22", { "corner1" : vector(-76, (-((aperture) / 2)), -53) * millimeter, "corner2" : vector(76, ((aperture) / 2), 53) * millimeter });
-        fCuboid(context, id + "s23", { "corner1" : vector(-76, -53, (-((aperture) / 2))) * millimeter, "corner2" : vector(76, 53, ((aperture) / 2)) * millimeter });
+        fCuboid(context, id + "s22", { "corner1" : vector(-76, (-((aperture) / 2)), -54) * millimeter, "corner2" : vector(76, ((aperture) / 2), 54) * millimeter });
+        fCuboid(context, id + "s23", { "corner1" : vector(-76, -54, (-((aperture) / 2))) * millimeter, "corner2" : vector(76, 54, ((aperture) / 2)) * millimeter });
         fCylinder(context, id + "s24", { "bottomCenter" : vector(65.9, -58.5, -58.5) * millimeter, "topCenter" : vector(72, -58.5, -58.5) * millimeter, "radius" : 1.52 * millimeter });
         fCylinder(context, id + "s25", { "bottomCenter" : vector(65.9, -58.5, 58.5) * millimeter, "topCenter" : vector(72, -58.5, 58.5) * millimeter, "radius" : 1.52 * millimeter });
         fCylinder(context, id + "s26", { "bottomCenter" : vector(65.9, 58.5, -58.5) * millimeter, "topCenter" : vector(72, 58.5, -58.5) * millimeter, "radius" : 1.52 * millimeter });
@@ -50,8 +50,8 @@ export const cubeFrame = defineFeature(function(context is Context, id is Id, de
         fCylinder(context, id + "s31", { "bottomCenter" : vector(-58.5, -65.9, 58.5) * millimeter, "topCenter" : vector(-58.5, -72, 58.5) * millimeter, "radius" : 1.52 * millimeter });
         fCylinder(context, id + "s32", { "bottomCenter" : vector(58.5, -65.9, 58.5) * millimeter, "topCenter" : vector(58.5, -72, 58.5) * millimeter, "radius" : 1.52 * millimeter });
         fCuboid(context, id + "s33", { "corner1" : vector((-((panelPocket) / 2)), (75 - (seatDepth)), (-((panelPocket) / 2))) * millimeter, "corner2" : vector(((panelPocket) / 2), 76, ((panelPocket) / 2)) * millimeter });
-        fCuboid(context, id + "s34", { "corner1" : vector(-53, -76, (-((aperture) / 2))) * millimeter, "corner2" : vector(53, 76, ((aperture) / 2)) * millimeter });
-        fCuboid(context, id + "s35", { "corner1" : vector((-((aperture) / 2)), -76, -53) * millimeter, "corner2" : vector(((aperture) / 2), 76, 53) * millimeter });
+        fCuboid(context, id + "s34", { "corner1" : vector(-54, -76, (-((aperture) / 2))) * millimeter, "corner2" : vector(54, 76, ((aperture) / 2)) * millimeter });
+        fCuboid(context, id + "s35", { "corner1" : vector((-((aperture) / 2)), -76, -54) * millimeter, "corner2" : vector(((aperture) / 2), 76, 54) * millimeter });
         fCylinder(context, id + "s36", { "bottomCenter" : vector(-58.5, 65.9, -58.5) * millimeter, "topCenter" : vector(-58.5, 72, -58.5) * millimeter, "radius" : 1.52 * millimeter });
         fCylinder(context, id + "s37", { "bottomCenter" : vector(58.5, 65.9, -58.5) * millimeter, "topCenter" : vector(58.5, 72, -58.5) * millimeter, "radius" : 1.52 * millimeter });
         fCylinder(context, id + "s38", { "bottomCenter" : vector(-58.5, 65.9, 58.5) * millimeter, "topCenter" : vector(-58.5, 72, 58.5) * millimeter, "radius" : 1.52 * millimeter });

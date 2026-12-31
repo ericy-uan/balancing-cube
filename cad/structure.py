@@ -16,7 +16,7 @@ for axis in range(3):
         lower,upper=(75-seat,76) if side>0 else (-76,-75+seat)
         def window(a,b,c,d):
             return ('B',cycle((-a,-b,c),axis),cycle((a,b,d),axis))
-        cuts.extend([window(half,half,lower,upper),window(lip/2,53,-76,76),window(53,lip/2,-76,76)] if side==1 else [window(half,half,lower,upper)])
+        cuts.extend([window(half,half,lower,upper),window(lip/2,54,-76,76),window(54,lip/2,-76,76)] if side==1 else [window(half,half,lower,upper)])
         for x,y in corners:
             cuts.append(cylinder(cycle((x,y,side*65.9),axis),cycle((x,y,side*72),axis),1.52))
 p.solid=cut(native_block(150,150,150),*cuts)
