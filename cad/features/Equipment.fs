@@ -23,7 +23,7 @@ export const cubeBoard = defineFeature(function(context is Context, id is Id, de
         const pcbT = definition.pcbT / millimeter;
         const plug = definition.plug / millimeter;
         const pitch = definition.pitch / millimeter;
-        fCuboid(context, id + "s2", { "corner1" : vector(-54, ((-(pcbY)) / 2), (24 - ((pcbZ) / 2))) * millimeter, "corner2" : vector(((pcbT) + -54), ((pcbY) / 2), (((pcbZ) / 2) + 24)) * millimeter });
+        fCuboid(context, id + "s2", { "corner1" : vector(-54, ((-(pcbY)) / 2), (20 - ((pcbZ) / 2))) * millimeter, "corner2" : vector(((pcbT) + -54), ((pcbY) / 2), (((pcbZ) / 2) + 20)) * millimeter });
         fCuboid(context, id + "s3", { "corner1" : vector((((pcbT) + -54) - 0.1), (((pitch) * -1.5) - 9.5), 36) * millimeter, "corner2" : vector((((pcbT) + -54) + (plug)), (((pitch) * -1.5) + 9.5), 44) * millimeter });
         fCuboid(context, id + "s4", { "corner1" : vector((((pcbT) + -54) - 0.1), (((pitch) * -0.5) - 9.5), 36) * millimeter, "corner2" : vector((((pcbT) + -54) + (plug)), (((pitch) * -0.5) + 9.5), 44) * millimeter });
         fCuboid(context, id + "s5", { "corner1" : vector((((pcbT) + -54) - 0.1), (((pitch) * 0.5) - 9.5), 36) * millimeter, "corner2" : vector((((pcbT) + -54) + (plug)), (((pitch) * 0.5) + 9.5), 44) * millimeter });
@@ -41,7 +41,7 @@ export const cubeBoard = defineFeature(function(context is Context, id is Id, de
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.APPEARANCE, "value" : color(0.078431373, 0.411764706, 0.341176471) });
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.MASS_OVERRIDE, "value" : 56 * gram });
         opMateConnector(context, id + "mc0", { "owner" : finished, "coordSystem" : coordSystem(vector(0, 0, 0) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
-        opMateConnector(context, id + "mc1", { "owner" : finished, "coordSystem" : coordSystem(vector(-54, 0, 24) * millimeter, vector(0, 1, 0), vector(1, 0, 0)) });
+        opMateConnector(context, id + "mc1", { "owner" : finished, "coordSystem" : coordSystem(vector(-54, 0, 20) * millimeter, vector(0, 1, 0), vector(1, 0, 0)) });
         opMateConnector(context, id + "mc2", { "owner" : finished, "coordSystem" : coordSystem(vector((((pcbT) + -54) + (plug)), ((pitch) * -1.5), 40) * millimeter, vector(0, 1, 0), vector(1, 0, 0)) });
         opMateConnector(context, id + "mc3", { "owner" : finished, "coordSystem" : coordSystem(vector((((pcbT) + -54) + (plug)), ((pitch) * -0.5), 40) * millimeter, vector(0, 1, 0), vector(1, 0, 0)) });
         opMateConnector(context, id + "mc4", { "owner" : finished, "coordSystem" : coordSystem(vector((((pcbT) + -54) + (plug)), ((pitch) * 0.5), 40) * millimeter, vector(0, 1, 0), vector(1, 0, 0)) });
@@ -168,11 +168,11 @@ export const cubeSwitch = defineFeature(function(context is Context, id is Id, d
         const bushing = definition.bushing / millimeter;
         const arm = definition.arm / millimeter;
         const lug = definition.lug / millimeter;
-        fCuboid(context, id + "s2", { "corner1" : vector((-38 - ((bodyWidth) / 2)), (37 - ((bodyLength) / 2)), -43) * millimeter, "corner2" : vector((((bodyWidth) / 2) + -38), (((bodyLength) / 2) + 37), ((bodyHeight) + -43)) * millimeter });
-        fCylinder(context, id + "s3", { "bottomCenter" : vector(-38, 37, (-43 - (bushing))) * millimeter, "topCenter" : vector(-38, 37, -42.75) * millimeter, "radius" : 6 * millimeter });
-        fCylinder(context, id + "s4", { "bottomCenter" : vector(-38, 37, ((-43 - (bushing)) - (arm))) * millimeter, "topCenter" : vector(-38, 37, ((-43 - (bushing)) + 0.1)) * millimeter, "radius" : 2.5 * millimeter });
-        fCuboid(context, id + "s5", { "corner1" : vector(-41, 28.4, (((bodyHeight) + -43) - 0.1)) * millimeter, "corner2" : vector(-35, 29.6, ((((bodyHeight) + -43) - 0.1) + ((lug) + 0.1))) * millimeter });
-        fCuboid(context, id + "s6", { "corner1" : vector(-41, 44.4, (((bodyHeight) + -43) - 0.1)) * millimeter, "corner2" : vector(-35, 45.6, ((((bodyHeight) + -43) - 0.1) + ((lug) + 0.1))) * millimeter });
+        fCuboid(context, id + "s2", { "corner1" : vector((-38 - ((bodyWidth) / 2)), (30.5 - ((bodyLength) / 2)), -43) * millimeter, "corner2" : vector((((bodyWidth) / 2) + -38), (((bodyLength) / 2) + 30.5), ((bodyHeight) + -43)) * millimeter });
+        fCylinder(context, id + "s3", { "bottomCenter" : vector(-38, 30.5, (-43 - (bushing))) * millimeter, "topCenter" : vector(-38, 30.5, -42.75) * millimeter, "radius" : 6 * millimeter });
+        fCylinder(context, id + "s4", { "bottomCenter" : vector(-38, 30.5, ((-43 - (bushing)) - (arm))) * millimeter, "topCenter" : vector(-38, 30.5, ((-43 - (bushing)) + 0.1)) * millimeter, "radius" : 2.5 * millimeter });
+        fCuboid(context, id + "s5", { "corner1" : vector(-41, 21.9, (((bodyHeight) + -43) - 0.1)) * millimeter, "corner2" : vector(-35, 23.1, ((((bodyHeight) + -43) - 0.1) + ((lug) + 0.1))) * millimeter });
+        fCuboid(context, id + "s6", { "corner1" : vector(-41, 37.9, (((bodyHeight) + -43) - 0.1)) * millimeter, "corner2" : vector(-35, 39.1, ((((bodyHeight) + -43) - 0.1) + ((lug) + 0.1))) * millimeter });
         opBoolean(context, id + "s1", { "tools" : qUnion([qCreatedBy(id + "s2", EntityType.BODY), qCreatedBy(id + "s3", EntityType.BODY), qCreatedBy(id + "s4", EntityType.BODY), qCreatedBy(id + "s5", EntityType.BODY), qCreatedBy(id + "s6", EntityType.BODY)]), "operationType" : BooleanOperationType.UNION });
         const finished = qCreatedBy(id + "s2", EntityType.BODY);
         if (size(evaluateQuery(context, finished)) != 1) throw regenError("Expected one finished body");
@@ -182,9 +182,9 @@ export const cubeSwitch = defineFeature(function(context is Context, id is Id, d
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.MATERIAL, "value" : material("ABS | housing proxy", 1.05 * gram / centimeter ^ 3) });
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.APPEARANCE, "value" : color(0.329411765, 0.37254902, 0.392156863) });
         opMateConnector(context, id + "mc0", { "owner" : finished, "coordSystem" : coordSystem(vector(0, 0, 0) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
-        opMateConnector(context, id + "mc1", { "owner" : finished, "coordSystem" : coordSystem(vector(-38, 37, -46) * millimeter, vector(1, 0, 0), vector(0, 0, -1)) });
-        opMateConnector(context, id + "mc2", { "owner" : finished, "coordSystem" : coordSystem(vector(-38, 29, (((bodyHeight) + -43) + (lug))) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
-        opMateConnector(context, id + "mc3", { "owner" : finished, "coordSystem" : coordSystem(vector(-38, 45, (((bodyHeight) + -43) + (lug))) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc1", { "owner" : finished, "coordSystem" : coordSystem(vector(-38, 30.5, -46) * millimeter, vector(1, 0, 0), vector(0, 0, -1)) });
+        opMateConnector(context, id + "mc2", { "owner" : finished, "coordSystem" : coordSystem(vector(-38, 22.5, (((bodyHeight) + -43) + (lug))) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
+        opMateConnector(context, id + "mc3", { "owner" : finished, "coordSystem" : coordSystem(vector(-38, 38.5, (((bodyHeight) + -43) + (lug))) * millimeter, vector(1, 0, 0), vector(0, 0, 1)) });
     }, { "bodyWidth" : 18 * millimeter, "bodyLength" : 30 * millimeter, "bodyHeight" : 23.7 * millimeter, "bushing" : 10 * millimeter, "arm" : 17.5 * millimeter, "lug" : 5.7 * millimeter });
 
 // Provisional plated brass nut space. Check supplied hardware, thread projection and anti-rotation.
@@ -201,11 +201,11 @@ export const cubeSwitchNut = defineFeature(function(context is Context, id is Id
         const flats = definition.flats / millimeter;
         const height = definition.height / millimeter;
         var profile2 = newSketchOnPlane(context, id + "p2", { "sketchPlane" : plane(vector(0, 0, (-46 - (height))) * millimeter, vector(0, 0, 1), vector(1, 0, 0)) });
-        skPolyline(profile2, "boundary", { "points" : [vector(((((flats) / 1.732050808) * 1) + -38), ((((flats) / 1.732050808) * 0) + 37)) * millimeter, vector(((((flats) / 1.732050808) * 0.5) + -38), ((((flats) / 1.732050808) * 0.866025404) + 37)) * millimeter, vector(((((flats) / 1.732050808) * -0.5) + -38), ((((flats) / 1.732050808) * 0.866025404) + 37)) * millimeter, vector(((((flats) / 1.732050808) * -1) + -38), ((((flats) / 1.732050808) * 0) + 37)) * millimeter, vector(((((flats) / 1.732050808) * -0.5) + -38), ((((flats) / 1.732050808) * -0.866025404) + 37)) * millimeter, vector(((((flats) / 1.732050808) * 0.5) + -38), ((((flats) / 1.732050808) * -0.866025404) + 37)) * millimeter, vector(((((flats) / 1.732050808) * 1) + -38), ((((flats) / 1.732050808) * 0) + 37)) * millimeter] });
+        skPolyline(profile2, "boundary", { "points" : [vector(((((flats) / 1.732050808) * 1) + -38), ((((flats) / 1.732050808) * 0) + 30.5)) * millimeter, vector(((((flats) / 1.732050808) * 0.5) + -38), ((((flats) / 1.732050808) * 0.866025404) + 30.5)) * millimeter, vector(((((flats) / 1.732050808) * -0.5) + -38), ((((flats) / 1.732050808) * 0.866025404) + 30.5)) * millimeter, vector(((((flats) / 1.732050808) * -1) + -38), ((((flats) / 1.732050808) * 0) + 30.5)) * millimeter, vector(((((flats) / 1.732050808) * -0.5) + -38), ((((flats) / 1.732050808) * -0.866025404) + 30.5)) * millimeter, vector(((((flats) / 1.732050808) * 0.5) + -38), ((((flats) / 1.732050808) * -0.866025404) + 30.5)) * millimeter, vector(((((flats) / 1.732050808) * 1) + -38), ((((flats) / 1.732050808) * 0) + 30.5)) * millimeter] });
         skSolve(profile2);
         opExtrude(context, id + "s2", { "entities" : qSketchRegion(id + "p2"), "direction" : vector(0, 0, 1), "endBound" : BoundingType.BLIND, "endDepth" : (-46 - (-46 - (height))) * millimeter });
         opDeleteBodies(context, id + "clean2", { "entities" : qCreatedBy(id + "p2", EntityType.BODY) });
-        fCylinder(context, id + "s3", { "bottomCenter" : vector(-38, 37, (-47 - (height))) * millimeter, "topCenter" : vector(-38, 37, -45) * millimeter, "radius" : 6.1 * millimeter });
+        fCylinder(context, id + "s3", { "bottomCenter" : vector(-38, 30.5, (-47 - (height))) * millimeter, "topCenter" : vector(-38, 30.5, -45) * millimeter, "radius" : 6.1 * millimeter });
         opBoolean(context, id + "s1", { "targets" : qCreatedBy(id + "s2", EntityType.BODY), "tools" : qUnion([qCreatedBy(id + "s3", EntityType.BODY)]), "operationType" : BooleanOperationType.SUBTRACTION });
         const finished = qCreatedBy(id + "s2", EntityType.BODY);
         if (size(evaluateQuery(context, finished)) != 1) throw regenError("Expected one finished body");
@@ -214,7 +214,7 @@ export const cubeSwitchNut = defineFeature(function(context is Context, id is Id
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.DESCRIPTION, "value" : "Provisional plated brass nut space. Check supplied hardware, thread projection and anti-rotation." });
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.MATERIAL, "value" : material("Brass | nominal", 8.5 * gram / centimeter ^ 3) });
         setProperty(context, { "entities" : finished, "propertyType" : PropertyType.APPEARANCE, "value" : color(0.77254902, 0.596078431, 0.333333333) });
-        opMateConnector(context, id + "mc0", { "owner" : finished, "coordSystem" : coordSystem(vector(-38, 37, -46) * millimeter, vector(1, 0, 0), vector(0, 0, -1)) });
+        opMateConnector(context, id + "mc0", { "owner" : finished, "coordSystem" : coordSystem(vector(-38, 30.5, -46) * millimeter, vector(1, 0, 0), vector(0, 0, -1)) });
     }, { "flats" : 17 * millimeter, "height" : 3 * millimeter });
 
 // Rev D outer dimensions. Boot, insertion cavity and lead relief profiles are approximate. Verify installed sealing and cooling.

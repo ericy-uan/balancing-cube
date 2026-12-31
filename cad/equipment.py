@@ -10,10 +10,10 @@ h=p.dim('pcbZ','Assumed board height along Z',62)
 t=p.dim('pcbT','Assumed board thickness',1.6)
 pl=p.dim('plug','Assumed mated plug projection',12.4)
 pitch=p.dim('pitch','Assumed motor connector spacing',21)
-zmid=24
+zmid=20
 inner=-54+t
 ports=[(i-1.5)*pitch for i in range(4)]
-# Blank, four mated headings, DC input, display and central component keep-out.
+# Blank, four mated connectors, DC input, display and central component keep-out.
 p.solid=union(box(-54,inner,-w/2,w/2,zmid-h/2,zmid+h/2),
               *(box(inner-.1,inner+pl,y-9.5,y+9.5,36,44) for y in ports),
               box(inner-.1,inner+pl,-39,-25,0,10),
