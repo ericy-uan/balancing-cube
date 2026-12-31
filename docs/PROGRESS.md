@@ -263,3 +263,5 @@
 - [assembly: fasten Corner 2 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 11. M3 × 8 | countersunk <8> connector 0 to Window | recessed drive face <1> connector 2. Feature M/Wa4xrvd3cyD9RGo.
 
 - [assembly: fasten Corner 3 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 12. M3 × 8 | countersunk <9> connector 0 to Window | recessed drive face <1> connector 3. Feature MuLG3tEpmnC4lWX75.
+
+- [assembly: fasten Corner 4 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 13. M3 × 8 | countersunk <10> connector 0 to Window | recessed drive face <1> connector 4. Feature Mbrda2+H+LmdcHBHN.
