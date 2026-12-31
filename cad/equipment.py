@@ -29,8 +29,8 @@ p=Part('Battery',9,'E626S | pack and assumed port','ABS','243043',
        b['mass_g'])
 a,l,h=[p.dim(k,s,u) for k,s,u in zip(('lengthX','widthY','heightZ'),('Case length','Case width','Case height'),b['case'])]
 r=p.dim('corner','Assumed corner radius',2)
-dx=p.dim('jackX','Assumed port X from left',24)
-dz=p.dim('jackZ','Assumed port Z above base',21)
+dx=p.dim('jackX','Assumed port X from left',24,installed=64.9)
+dz=p.dim('jackZ','Assumed port Z above base',21,installed=25)
 x=-64+dx
 y=-60+l
 z=-62+dz

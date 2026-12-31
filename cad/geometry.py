@@ -112,7 +112,10 @@ class Part:
     def __post_init__(self):
         assert self.key not in PARTS
         PARTS[self.key]=self
-    def dim(self,key,name,value):
+    initial:dict=field(default_factory=dict)
+    def dim(self,key,name,value,*,installed=None):
+        self.initial[key]=value
+        if installed is not None:value=installed
         self.inputs[key]=(name,value)
         return Length(value,'('+key+')')
     def mc(self,pos=O,axis=Z,ref=X):
@@ -182,7 +185,7 @@ class Part:
         for key,(label,val) in self.inputs.items():
             pre.append('        annotation { "Name" : '+json.dumps(label,ensure_ascii=False)+' }')
             pre.append('        isLength(definition.'+key+', NONNEGATIVE_LENGTH_BOUNDS);')
-            defaults.append('"'+key+'" : '+n(val)+' * millimeter')
+            defaults.append('"'+key+'" : '+n(self.initial[key])+' * millimeter')
             emit(f'const {key} = definition.{key} / millimeter;')
         target=node(self.solid)
         emit('const finished = '+target+';')
