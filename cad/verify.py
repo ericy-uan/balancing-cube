@@ -8,7 +8,8 @@ from harness import ROUTES
 def sweeps(parts):
     # Shank and head envelopes fit the same axial bands as the hub and rim.
     # Extend the sleeve to the front of the rim. Ignoring holes is conservative.
-    bands=[(3,53,57),(18.5,57,60.5),(50,60.5,69.5)]
+    # The conservative third cylinder includes the V2 rear rim extension.
+    bands=[(3,53,57),(18.5,57,60.5),(50,58.5,69.5)]
     result={}
     other={}
     shapes={p.ref:p.shape() for p in parts}
@@ -36,6 +37,12 @@ def sweeps(parts):
             return round(stack[b].distance(shapes[axis+' / '+name]),6)
         result[axis]=dict(interferences=hits,radial_mm=dist(2,'Shield'),outer_mm=dist(2,'Window'),
                           back_mm=dist(1,'Carrier'),head_mm=min(dist(1,'Motor bolt '+str(k)) for k in (1,2,3)))
+        result[axis]['rim_rear_mm']=dist(2,'Carrier')
+        route_gaps={p.ref:min(c.distance(shapes[p.ref]) for c in stack)
+                    for p in parts if p.key in ROUTES or p.key=='Plug'}
+        route=min(route_gaps,key=route_gaps.get)
+        result[axis].update(nearest_wire=route,wire_mm=round(route_gaps[route],5))
+        assert result[axis]['rim_rear_mm']>=2. and result[axis]['radial_mm']>=3.5
         print(axis,result[axis],flush=True)
         assert not hits
     return result
