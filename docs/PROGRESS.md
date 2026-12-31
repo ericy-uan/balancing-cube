@@ -247,3 +247,5 @@
 - [assembly: fasten Rim bolt 2 to Rotor](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 4. M3 × 8 | countersunk <2> connector 0 to Rotor | six-window CNC wheel <1> connector 2. Feature Me4wZgCCZwMYpJ2fv.
 
 - [assembly: fasten Rim bolt 3 to Rotor](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 5. M3 × 8 | countersunk <3> connector 0 to Rotor | six-window CNC wheel <1> connector 3. Feature MvRz2BPLu5qkzXgTN.
+
+- [assembly: fasten Rim bolt 4 to Rotor](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 6. M3 × 8 | countersunk <4> connector 0 to Rotor | six-window CNC wheel <1> connector 4. Feature MhJYqZKAZReNB//ya.
