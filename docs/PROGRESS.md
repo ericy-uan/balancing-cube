@@ -253,3 +253,5 @@
 - [assembly: fasten Rim bolt 5 to Rotor](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 7. M3 × 8 | countersunk <5> connector 0 to Rotor | six-window CNC wheel <1> connector 5. Feature MGPofIrYD3Soj+QVX.
 
 - [assembly: fasten Rim bolt 6 to Rotor](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 8. M3 × 8 | countersunk <6> connector 0 to Rotor | six-window CNC wheel <1> connector 6. Feature MwR/TjSlkai5tvDm1.
+
+- [assembly: fasten Clamp bolt to Hub](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 9. M3 × 10 | clamp cap screw <1> connector 0 to Split flange | provisional shaft clamp <1> connector 1. Feature M7wJA3jkKC25bBFeW.
