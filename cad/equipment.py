@@ -94,3 +94,15 @@ p.solid=cut(union(rounded(x,y,z,w,d,h,1.5),
               slab(x,y,z+h-17,11.4,4.4,18))
 p.mc(O).mc((x,y,z+h))
 p.mc((x-span/2,y,z+6),NEG_X,Z).mc((x+span/2,y,z+6),X,Y)
+
+f=evidence('F')
+p=Part('Fuse',10,'0297005.H | MINI size candidate','PA','D3AF82',
+       'Candidate envelope only. Coordination with pack, wire and motor load unresolved. Assumed dielectric and blade distribution.')
+w=p.dim('width','Width',f['width'])
+d=p.dim('thickness','Thickness',f['depth'])
+h=p.dim('height','Body height',f['body'])
+l=p.dim('blades','Blade length',f['blades'])
+bottom=-33-h
+p.solid=union(slab(x,y,bottom,w,d,h),
+              *(slab(x+dx,y,bottom-l,2.8,.8,l+.2) for dx in (-3.9,3.9)))
+p.mc((x,y,-33))
