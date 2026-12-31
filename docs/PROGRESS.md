@@ -229,3 +229,5 @@
 - [cad: instantiate Pack return | negative junction in studio 11](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277) — Regenerated BC-Return with a physical material and explicit mate connectors. The source part and feature IDs are indexed in cad/onshape.json. Feature FeGwRBQ1Fo4ZCE8_7. [Snapshot](https://cad.onshape.com/documents/c01e48482e4472887532f473/m/90fb169ecd376ffd5bc6f78e/e/19023d192c35509be14f3277).
 
 - [cad: instantiate Positive junction | board supply in studio 11](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277) — Regenerated the editable 2.8 mm diameter envelope in the native Part Studio. Confirmed 9 parts in the feature tree.
+
+- [cad: instantiate Return junction | board return in studio 11](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277) — Regenerated the editable 2.8 mm diameter envelope in the native Part Studio. Confirmed 10 parts in the feature tree.
