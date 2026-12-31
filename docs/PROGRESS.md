@@ -314,3 +314,5 @@
 - [assembly: insert the recessed cutoff and protected distribution components](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Shared source definitions. Switch, SwitchNut, Deck, Positive junction, Return junction, Holder, Fuse. Position with explicit fastened mates in the next checkpoints.
 
 - [assembly: fasten Switch to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 7. S1A | recessed cutoff candidate <1> connector 0 to Base | recessed isolator well <1> connector 13. Feature Myb2NA0g+WcpUwf42.
+
+- [assembly: fasten SwitchNut to Switch](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 8. S1A | panel nut allowance <1> connector 0 to S1A | recessed cutoff candidate <1> connector 1. Feature MySQ2uDxeA/z8kwP8.
