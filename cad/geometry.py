@@ -239,7 +239,8 @@ def brep(g):
         b=shapes[0]
         if k=='D':b=b.cut(*shapes[1:])
         else:b=b.fuse(*shapes[1:])
-        return b.clean()
+        # Keep tangent window and pocket faces separate. Unification can create invalid edges.
+        return b if any(t[0]=='A' for t in a) else b.clean()
     if k=='NB':
         x,y,z=a
         return brep(slab(0,0,-z/2,x,y,z))
