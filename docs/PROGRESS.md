@@ -289,3 +289,5 @@
 - [materials: verify the 29-part drive mass in Onshape](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Selected the entire 80 assembly. Onshape reports 423.391 g and 196259.112 mm³. The source calculation gives 423.39055 g. Displayed centre (0.893, 0.940, 54.388) mm in module coordinates. One revolute and 27 fastened mates.
 
 - [assembly: insert the removable controller tray and C58A board](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Shared source definitions. Tray, Board. Position with explicit fastened mates in the next checkpoints.
+
+- [assembly: fasten Tray to LogicCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 1. Instrument tray | edge clips <1> connector 0 to Port | instrument service panel <1> connector 9. Feature MpG3lbGmOOUKxoDkd.
