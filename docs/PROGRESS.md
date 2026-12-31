@@ -239,3 +239,5 @@
 - [assembly: fasten Motor bolt 2 to Carrier](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 1. M3 × 6 | countersunk <2> connector 0 to Stationary carrier | M3 × 3 <1> connector 2. Feature Mf0NZmfuux54RCXy7.
 
 - [assembly: fasten Motor bolt 3 to Carrier](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 2. M3 × 6 | countersunk <3> connector 0 to Stationary carrier | M3 × 3 <1> connector 3. Feature Mhx0dPbwUs5HxyEPg.
+
+- [assembly: insert the seven rotating fasteners](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Shared source definitions. Rim bolt 1, Rim bolt 2, Rim bolt 3, Rim bolt 4, Rim bolt 5, Rim bolt 6, Clamp bolt. Position with explicit fastened mates in the next checkpoints.
