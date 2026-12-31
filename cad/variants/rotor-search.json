@@ -1,0 +1,151 @@
+{
+  "total": 29483,
+  "feasible": 1131,
+  "groups": {
+    "6061-T6 circular 6": {
+      "tried": 64,
+      "passed": 2
+    },
+    "6061-T6 spoke 3": {
+      "tried": 1818,
+      "passed": 160
+    },
+    "6061-T6 spoke 4": {
+      "tried": 1818,
+      "passed": 144
+    },
+    "6061-T6 spoke 6": {
+      "tried": 1818,
+      "passed": 112
+    },
+    "6061-T6 spoke 8": {
+      "tried": 1818,
+      "passed": 80
+    },
+    "7075 circular 6": {
+      "tried": 63,
+      "passed": 0
+    },
+    "7075 spoke 3": {
+      "tried": 1818,
+      "passed": 158
+    },
+    "7075 spoke 4": {
+      "tried": 1818,
+      "passed": 143
+    },
+    "7075 spoke 6": {
+      "tried": 1818,
+      "passed": 115
+    },
+    "7075 spoke 8": {
+      "tried": 1818,
+      "passed": 81
+    },
+    "Ti-6Al-4V circular 6": {
+      "tried": 63,
+      "passed": 0
+    },
+    "Ti-6Al-4V spoke 3": {
+      "tried": 1818,
+      "passed": 66
+    },
+    "Ti-6Al-4V spoke 4": {
+      "tried": 1818,
+      "passed": 49
+    },
+    "Ti-6Al-4V spoke 6": {
+      "tried": 1818,
+      "passed": 17
+    },
+    "Ti-6Al-4V spoke 8": {
+      "tried": 1818,
+      "passed": 4
+    },
+    "steel circular 6": {
+      "tried": 63,
+      "passed": 0
+    },
+    "steel spoke 3": {
+      "tried": 1818,
+      "passed": 0
+    },
+    "steel spoke 4": {
+      "tried": 1818,
+      "passed": 0
+    },
+    "steel spoke 6": {
+      "tried": 1818,
+      "passed": 0
+    },
+    "steel spoke 8": {
+      "tried": 1818,
+      "passed": 0
+    }
+  },
+  "winner": {
+    "profile": "spoke",
+    "material": "Ti-6Al-4V",
+    "rim_kg_m3": 4430.0,
+    "count": 3,
+    "width_mm": 5.0,
+    "web_mm": 2.5,
+    "rim_inner_mm": 44.4,
+    "wheel_g": 87.4904377602883,
+    "wheel_J_kgm2": 0.00015689416714481349,
+    "wheel_J_per_m_mm2": 1793.2721696362041,
+    "stack_g": 113.51665445929211,
+    "stack_J_kgm2": 0.00016011910105750458,
+    "stack_J_per_m_mm2": 1410.5340033160019,
+    "stack_com_overhang_mm": 10.496368897332454,
+    "face_gravity_Nm": 0.011684747835048293,
+    "gravity_N": 1.113218099453217,
+    "modeled_unbalance_N": 0.16967573850409745,
+    "H_Nms": 0.08803007352679015,
+    "stored_J": 24.19853032508916,
+    "sensitivity_J": 32.28144441692709,
+    "sensitivity_unbalance_N": 0.22635167705792877,
+    "rim_speed_m_s": 27.48893571891069,
+    "ideal_accel_time_to_2983_s": 0.532104780811378,
+    "H_at_V1_energy_Nms": 0.08517892176640986,
+    "rpm_at_V1_energy": 5079.960987849894,
+    "hoop_scale_MPa": 4.465638322426882,
+    "mass_ok": true,
+    "overhang_ok": true,
+    "momentum_ok": true,
+    "screened": true
+  },
+  "version_one": {
+    "profile": "circular",
+    "material": "6061-T6",
+    "rim_kg_m3": 2700.0,
+    "count": 6,
+    "width_mm": 18.4,
+    "web_mm": 3.0,
+    "rim_inner_mm": 42.0,
+    "wheel_g": 87.85423714063725,
+    "wheel_J_kgm2": 0.0001466901356352658,
+    "wheel_J_per_m_mm2": 1669.69904252249,
+    "stack_g": 113.88045383964108,
+    "stack_J_kgm2": 0.0001499150695479569,
+    "stack_J_per_m_mm2": 1316.424939428652,
+    "stack_com_overhang_mm": 10.881294739417326,
+    "face_gravity_Nm": 0.012152074935328754,
+    "gravity_N": 1.1167857526465161,
+    "modeled_unbalance_N": 0.16967573850409745,
+    "H_Nms": 0.08242011420199624,
+    "stored_J": 22.656412212439523,
+    "sensitivity_J": 30.224220301699656,
+    "sensitivity_unbalance_N": 0.22635167705792877,
+    "rim_speed_m_s": 27.48893571891069,
+    "ideal_accel_time_to_2983_s": 0.4981949354904859,
+    "H_at_V1_energy_Nms": 0.08242011420199624,
+    "rpm_at_V1_energy": 5250.0,
+    "hoop_scale_MPa": 2.7217208737139007,
+    "mass_ok": true,
+    "overhang_ok": true,
+    "momentum_ok": true,
+    "screened": true
+  },
+  "spoke_root_radius_mm": 3.0
+}
