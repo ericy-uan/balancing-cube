@@ -29,3 +29,13 @@ lead('LeadX','X drive | seven-way loom',[
 lead('LeadY','Y drive | seven-way loom',[
     (-6,49,22),(-6,49,28),(-13,47,35),(-26,39,40),
     (-34,31.5,40),(-40,31.5,40)],'AE70D9',4,2)
+
+p=Part('Plug',11,'Battery | barrel plug allowance','ABS','394651',
+       'DC 5.5 x 2.1 system. Assumed right-angle overmould and strain relief. Verify insertion depth, taper, polarity and current.')
+d=p.dim('barrelOD','Assumed barrel diameter',5.4)
+l=p.dim('insertion','Assumed insertion depth',8)
+w=p.dim('jacket','Assumed overmould width',10)
+p.solid=union(box(4-w/2,4+w/2,9.1,25,-42,-32),
+            cut(cylinder((4,9.1-l,-37),(4,10,-37),d/2),
+                cylinder((4,9-l,-37),(4,10.1,-37),1.05)))
+p.mc().mc((4,9.1,-37),Y,Z)
