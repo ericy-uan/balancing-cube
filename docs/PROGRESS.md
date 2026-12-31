@@ -350,3 +350,5 @@
 
 - [assembly: fasten Minus to Frame](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 23. Return junction | board return <1> connector 0 to Frame | twelve contact rails <1> connector 6. Feature MuklXbukLWXKUAyG3.
 - [test: verify wired assembly before installing panel screws](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — 114 leaves. Native mass 2194.230 g against 2194.228 g calculated. Native centre (1.484, 3.982, −0.751) mm agrees to three decimals. All nine routes and the provisional pack connector are fastened.
+
+- [assembly: insert eight instrument cover and tray screws](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Shared source definitions. LogicCover bolt 01, LogicCover bolt 02, LogicCover bolt 03, LogicCover bolt 04, LogicCover bolt 05, LogicCover bolt 06, LogicCover bolt 07, LogicCover bolt 08. Position with explicit fastened mates in the next checkpoints.
