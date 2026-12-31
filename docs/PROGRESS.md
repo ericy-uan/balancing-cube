@@ -273,3 +273,5 @@
 - [assembly: fasten Lug 2 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 15. M3 × 25 | countersunk <2> connector 0 to Window | recessed drive face <1> connector 6. Feature Mq8kRwA0YEEJxcOFJ.
 
 - [assembly: fasten Lug 3 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 16. M3 × 25 | countersunk <3> connector 0 to Window | recessed drive face <1> connector 7. Feature MsaOLzE3urNqRinbn.
+
+- [assembly: fasten Lug 4 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 17. M3 × 25 | countersunk <4> connector 0 to Window | recessed drive face <1> connector 8. Feature MIScNB31YT8SJPQE1.
