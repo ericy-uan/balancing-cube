@@ -12,3 +12,4 @@ All results are computational screening. No powered hardware testing, purchase, 
 ## Checkpoints
 - [docs: freeze V1 mass properties and define brake-free validation order](https://cad.onshape.com/documents/c01e48482e4472887532f473/v/c052fb369c80a7398e9f57dc/e/a2084b790cf7301ee7638760) — No change to Main. Candidate data must stay separate from the baseline.
 - [research: separate BM50 speed assumptions from shaft and guard requirements](https://cad.onshape.com/documents/c01e48482e4472887532f473/v/c052fb369c80a7398e9f57dc/e/a2084b790cf7301ee7638760) — Pinned the input data, fixed shaft and guard envelope, speed sensitivity case and missing mechanical limits.
+- [research: bound wheel material and containment comparisons](https://cad.onshape.com/documents/c01e48482e4472887532f473/v/c052fb369c80a7398e9f57dc/e/a2084b790cf7301ee7638760) — 6061, 7075, Ti-6Al-4V and nominal steel density cases. No strength credit from density or a nominal shell.
