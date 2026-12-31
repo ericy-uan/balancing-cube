@@ -327,3 +327,5 @@
 
 - [assembly: fasten Fuse to Holder](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 13. 0297005.H | MINI size candidate <1> connector 0 to 0FHM0001ZXJ-RED | MINI holder <1> connector 1. Feature M+TPurBOVW9VfWbow.
 - [test: check native mass after installing the power group](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — 104 leaves. Onshape reports 2174.576 g versus 2174.575 g locally, a difference of 0.001 g at displayed precision. Both centres read (1.467, 3.907, −0.791) mm. No credit for electrical suitability.
+
+- [assembly: insert the plug and nine routed cable references](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Shared source definitions. Plug, LeadZ, LeadX, LeadY, Feed, Fused, Switched, Return, Plus, Minus. Position with explicit fastened mates in the next checkpoints.
