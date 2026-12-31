@@ -15,7 +15,7 @@ for i in (-1,1):
     y0,y1=sorted([i*40,i*45.5])
     s0,s1=sorted([i*(43+gap),i*45.5])
     tray.append(box(x+thick-.2,-54,y0,y1,-11,51))
-    for z in (-5,39):
+    for z in (-5,23):
         tray.append(box(-55,-50.5,s0,s1,z,z+9))
         tray.append(box(-52.15,-50.5,y0,y1,z,z+9))
 tray.extend([box(-58,-52,-39,39,-13,-11.2),box(-58,-52,-39,39,51.2,52.5)])
