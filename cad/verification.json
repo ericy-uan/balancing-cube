@@ -1,0 +1,51 @@
+{
+  "count": 138,
+  "box": [
+    [
+      -75.0,
+      -75.0,
+      -75.0
+    ],
+    [
+      75.0,
+      75.0,
+      75.0
+    ]
+  ],
+  "candidates": 473,
+  "interferences": [],
+  "sweeps": {
+    "Z": {
+      "interferences": [],
+      "radial_mm": 3.5,
+      "outer_mm": 2.0,
+      "back_mm": 0.5,
+      "head_mm": 0.39
+    },
+    "X": {
+      "interferences": [],
+      "radial_mm": 3.5,
+      "outer_mm": 2.0,
+      "back_mm": 0.5,
+      "head_mm": 0.39
+    },
+    "Y": {
+      "interferences": [],
+      "radial_mm": 3.5,
+      "outer_mm": 2.0,
+      "back_mm": 0.5,
+      "head_mm": 0.39
+    }
+  },
+  "routes_mm": {
+    "LeadZ": 105.246,
+    "LeadX": 131.095,
+    "LeadY": 49.128,
+    "Feed": 59.839,
+    "Fused": 65.714,
+    "Switched": 76.059,
+    "Return": 45.855,
+    "Plus": 106.02,
+    "Minus": 120.459
+  }
+}
