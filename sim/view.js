@@ -10,9 +10,10 @@ export async function createView(host, cad, onRender) {
   const camera = new T.OrthographicCamera(-200,200,200,-200,1,4000)
   camera.up.set(0,0,1)
   const renderer = new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:false})
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio,2))
+  let moving=false
   renderer.shadowMap.enabled=true
   renderer.shadowMap.type=T.PCFShadowMap
+  renderer.shadowMap.autoUpdate=false
   const canvas=renderer.domElement
   canvas.setAttribute('aria-label','CAD cube in the simulated pose. Drag to orbit and scroll to zoom.')
   host.prepend(canvas)
@@ -34,7 +35,7 @@ export async function createView(host, cad, onRender) {
   }
   const key=lights[1][0]
   key.castShadow=true
-  key.shadow.mapSize.set(1536,1536)
+  key.shadow.mapSize.set(1024,1024)
   Object.assign(key.shadow.camera,{left:-360,right:360,top:360,bottom:-360,far:1800})
   key.shadow.normalBias=.65
   key.shadow.bias=-.0002
@@ -121,6 +122,7 @@ export async function createView(host, cad, onRender) {
         labelEls[i].style.top=((1-pt.y)*50)+'%'
       }
     }
+    if(!moving||!renderer.info.render.frame||renderer.info.render.frame%12===0)renderer.shadowMap.needsUpdate=true
     renderer.render(world,camera)
     onRender?.(renderer.info.render.triangles)
   }
@@ -130,6 +132,9 @@ export async function createView(host, cad, onRender) {
     const half=(exploded?382:165)*Math.max(1,h/w)
     Object.assign(camera,{left:-half*w/h,right:half*w/h,top:half,bottom:-half})
     camera.updateProjectionMatrix()
+    // Cap fill cost during motion on large displays, restore detail when paused.
+    const scale=Math.min(devicePixelRatio,Math.sqrt((moving?850000:3200000)/(w*h)))
+    if(Math.abs(renderer.getPixelRatio()-scale)>.0001)renderer.setPixelRatio(scale)
     renderer.setSize(w,h)
     draw()
   }
@@ -158,6 +163,7 @@ export async function createView(host, cad, onRender) {
       else draw()
     },
     home, setExploded,
+    motion(value){if(moving!==value){moving=value;resize()}},
     covers(value){shells=value;for(const p of parts)if(['LogicCover','PowerCover','RearCover','Window','Shield','Carrier'].includes(p.key))p.mesh.visible=shells;draw()},
     labels(value){labels=value;markers.forEach(m=>m.visible=value);draw()},
     mass(value){com.visible=value;draw()}

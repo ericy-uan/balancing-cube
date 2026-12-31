@@ -31,6 +31,7 @@ async function openLab(){
   }
   function run(flag){
     running=flag
+    view.motion(flag)
     previous=performance.now()
     pending=0
     status()
