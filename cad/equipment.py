@@ -72,3 +72,10 @@ p.solid=union(slab(x,y,face,w,d,h),cyl(6,face-bush,face+.25,x,y),
               *(slab(x,yy,face+h-.1,6,1.2,lug+.1) for yy in (y-8,y+8)))
 p.mc(O).mc((x,y,-46),NEG_Z,X)
 for yy in (y-8,y+8):p.mc((x,yy,face+h+lug))
+
+p=Part('SwitchNut',10,'S1A | panel nut allowance','BR','C59855',
+       'Provisional plated brass nut space. Check supplied hardware, thread projection and anti-rotation.')
+af=p.dim('flats','Assumed nut width',17)
+t=p.dim('height','Assumed nut thickness',3)
+p.solid=cut(prism([(x+i,y+j) for i,j in ring(6,af/sqrt(3))],-46-t,-46),cyl(6.1,-47-t,-45,x,y))
+p.mc((x,y,-46),NEG_Z,X)
