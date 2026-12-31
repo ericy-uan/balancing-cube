@@ -22,3 +22,18 @@ p.solid=union(box(-54,inner,-w/2,w/2,zmid-h/2,zmid+h/2),
 p.mc(O).mc((-54,0,zmid),X,Y)
 for y in ports:p.mc((inner+pl,y,40),X,Y)
 p.mc((inner+pl,-32,5),X,Y)
+
+b=evidence('BT')
+p=Part('Battery',9,'E626S | pack and assumed port','ABS','243043',
+       'WHEELTEC 24-DC pack. Model the case as plastic with published assembly mass. Verify jack position, orientation and plug body.',
+       b['mass_g'])
+a,l,h=[p.dim(k,s,u) for k,s,u in zip(('lengthX','widthY','heightZ'),('Case length','Case width','Case height'),b['case'])]
+r=p.dim('corner','Assumed corner radius',2)
+dx=p.dim('jackX','Assumed port X from left',24)
+dz=p.dim('jackZ','Assumed port Z above base',21)
+x=-64+dx
+y=-60+l
+z=-62+dz
+p.solid=cut(rounded(-64+a/2,-60+l/2,-62,a,l,h,r),
+            cylinder((x,y-10,z),(x,y+.1,z),2.75))
+p.mc(O).mc((x,y,z),Y,Z)
