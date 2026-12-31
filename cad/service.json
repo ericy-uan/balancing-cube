@@ -1,0 +1,67 @@
+{
+  "external_driver_paths": 48,
+  "driver_diameter_mm": 4,
+  "driver_reach_mm": 25,
+  "assumptions": [
+    "Nominal rigid geometry. No position or manufacturing allowances.",
+    "Remove four corner screws before withdrawing each panel in listed order.",
+    "After rear access, assume all three motor looms and both board leads stowed clear.",
+    "Wire disconnection, human access and tool handle clearance remain unverified."
+  ],
+  "panel_paths": {
+    "RearCover": {
+      "direction": "-Y",
+      "travel_mm": 8.5,
+      "moving": [
+        "RearCover"
+      ],
+      "swept_boxes": 1
+    },
+    "LogicCover": {
+      "direction": "-X",
+      "travel_mm": 40.0,
+      "moving": [
+        "LogicCover",
+        "LogicCover bolt 05",
+        "LogicCover bolt 06",
+        "LogicCover bolt 07",
+        "LogicCover bolt 08",
+        "Tray",
+        "Board"
+      ],
+      "swept_boxes": 30
+    },
+    "PowerCover": {
+      "direction": "-Z",
+      "travel_mm": 74.4,
+      "moving": [
+        "PowerCover",
+        "PowerCover bolt 05",
+        "PowerCover bolt 06",
+        "PowerCover bolt 07",
+        "PowerCover bolt 08",
+        "PowerCover bolt 09",
+        "PowerCover bolt 10",
+        "PowerCover bolt 11",
+        "PowerCover bolt 12",
+        "Cradle",
+        "Battery",
+        "Webbing 1",
+        "Webbing 2",
+        "Switch",
+        "SwitchNut",
+        "Deck",
+        "Positive junction",
+        "Return junction",
+        "Holder",
+        "Fuse",
+        "Plug",
+        "Feed",
+        "Fused",
+        "Switched",
+        "Return"
+      ],
+      "swept_boxes": 82
+    }
+  }
+}
