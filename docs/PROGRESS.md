@@ -301,3 +301,5 @@
 - [test: verify corrected drive centre and mass in Onshape](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — The full native drive root now reports 29 parts, 28 mates, 423.391 g and centre (0.928, 0.920, 54.388) mm. Independent solid integration agrees to displayed precision. This verifies the modeled configuration only.
 
 - [assembly: insert the E626S, cradle and two straps](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Shared source definitions. Cradle, Battery, Webbing 1, Webbing 2. Position with explicit fastened mates in the next checkpoints.
+
+- [assembly: fasten Cradle to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 3. Battery cradle | twin strap channels <1> connector 0 to Base | recessed isolator well <1> connector 13. Feature MGxi50F44VhvRdaa2.
