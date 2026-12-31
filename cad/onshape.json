@@ -262,15 +262,20 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5917add5532dec0af65f12c5",
       "name": "14 | Electronics · Tray and supports",
       "kind": "PARTSTUDIO",
-      "mid": "0fcba3d6aaf87ce4fc28c8ed",
+      "mid": "07a8397b75e080a8a9edcec2",
       "parts": [
         {
           "id": "JHD",
           "name": "Instrument tray | edge clips"
+        },
+        {
+          "id": "RrBD",
+          "name": "Power tray | terminal and fuse seats"
         }
       ],
       "features": {
-        "Fy4EUiY020XiiGh_0": "cad: instantiate Instrument tray | edge clips in studio 14"
+        "Fy4EUiY020XiiGh_0": "cad: instantiate Instrument tray | edge clips in studio 14",
+        "FkdC7cIyuW1I867_1": "cad: instantiate Power tray | terminal and fuse seats in studio 14"
       }
     },
     "a91594b41908d80c6858b48f": {
