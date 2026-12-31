@@ -383,3 +383,5 @@
 
 - [assembly: fasten PowerCover bolt 01 to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 36. M3 × 8 | countersunk <13> connector 0 to Base | recessed isolator well <1> connector 1. Feature MiClGDYAncO3eP+m0.
 - [test: check each service face screw against its independent target](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — The first M3 × 8 screw on each negative face measures 0.595 g. Its centre along the outward axis is −71.478 mm, with both remaining coordinates −58.5 mm. The base screw required a reversed mate direction.
+
+- [assembly: fasten PowerCover bolt 02 to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 37. M3 × 8 | countersunk <14> connector 0 to Base | recessed isolator well <1> connector 2. Feature MGwA+SG1A1/TN7IIS.
