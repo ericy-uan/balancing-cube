@@ -50,3 +50,24 @@ x=strap_x[0]
 p.solid=cut(box(x-w/2,x+w/2,-52.5-t,9.1+t,-64-t,-20+t),
             box(x-w,x+w,-52.5,9.1,-64,-20))
 p.mc((x,0,0))
+
+p=Part('Deck',14,'Power tray | terminal and fuse seats','PLA','168488',
+       'Two closed lever seats and inline fuse cradle. Confirm clip retention, cable route and access with the panel out.')
+t=p.dim('floorThickness','Shelf thickness',2.4)
+rc=p.dim('clipDepth','Clip height',5)
+plate=[box(-20,52,11,60,-55-t,-55),
+       *(cyl(3.4,-71.5,-56,x,y) for x,y in power_locs)]
+for x in (-15,19):
+    plate.extend([box(x-1.8,x+31.6,34.05,35.5,-56,-55+rc),
+                  *(box(u,u+1.55,16,34.4,-56,-55+rc) for u in (x-1.8,x+30.05)),
+                  *(box(u,u+1.35,13.9,15.25,-56,-55+rc) for u in (x,x+28.45))])
+    for u,v in [(x-1.8,x+1),(x+28.8,x+31.6)]:
+        plate.extend([box(u,u+1.55,21,27,-56,-45.5) if u<x else box(v-1.55,v,21,27,-56,-45.5),
+                      box(u,v,21,27,-46.6,-45.5)])
+for y in (35.6,53.0):
+    plate.append(box(3,21,y,y+1.4,-56,-41))
+for x in (1.8,20.8):
+    for y in (37.6,49.2):plate.append(box(x,x+1.4,y,y+3,-56,-45))
+p.solid=cut(union(*plate),*(cyl(1.52,-72,-65.6,x,y) for x,y in power_locs),
+            box(-12,45,56,59,-62,-54),box(28,43,40,51,-62,-54))
+p.mc().mc((-15,15.5,-55)).mc((19,15.5,-55)).mc()
