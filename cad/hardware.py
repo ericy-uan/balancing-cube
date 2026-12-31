@@ -15,3 +15,4 @@ def flush(length,x):
     p.mc((x,0,0))
 
 flush(6,0)
+flush(8,10)
