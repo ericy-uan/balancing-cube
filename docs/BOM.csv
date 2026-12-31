@@ -1,20 +1,41 @@
-ref,qty,item,basis,status
-M,3,WHEELTEC BM50 standard 24 V with driver and encoder,user selection,verify mounting and 24 V geometry
-W,3,CNC reaction wheel,6061-T6 candidate,design required
-H,3,Shaft interface,custom,confirm shaft and positive retention
-MT,3,Motor carrier,printed PLA candidate,confirm bolts
-FR,1,Frame set,printed PLA candidate,design required
-G,3,Rotor guard set,custom,containment unqualified
-PA,TBD,Removable panels,custom,design required
-C,1,WHEELTEC C58A with IMU and OLED,user selection,verify board and plugs
-BT,1,WHEELTEC 24 V 2550 mAh kit battery,user selection,verify case jack and mass
-TR,1,Electronics tray and battery restraint set,custom,design required
-SW,1,DC isolator,candidate pending,verify ratings and outline
-F,1,DC fuse and holder,candidate pending,verify coordination
-J,TBD,WAGO 221-415,distribution as required,verify wiring
-WH,3,Motor lead set,supplied,verify ends and length
-PW,1,Battery and power lead set,supplied plus distribution,verify topology and gauge
-HW,TBD,Fasteners and inserts,steel or brass as applicable,design required
-CH,0,External charger,kit accessory,offboard
-AUX,0,ESP32-WROOM board,wireless optional,no Stage 1 requirement
-DC,0,DearRoad 5 V converter,optional,no confirmed auxiliary load
+ref,key,qty,item,material_basis,density_g_cm3,mass_basis,each_g,subtotal_g,route_mm,status,source_studio
+M,Motor,3,BM50 | housing · 24 V provisional,Aluminium 6061-T6 | candidate,2.7,mass override,170.78167,512.34502,,Driver and encoder included. 174 g family estimate less the modeled shaft. Check 24 V unit.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/edca9e7fc8a3cd087f59bcbb
+M,Shaft,3,BM50 | output shaft · verify flat,Steel | nominal,7.85,solid × density,3.21833,9.65498,,"Included in motor. Check flat, runout, projection and retention.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/edca9e7fc8a3cd087f59bcbb
+W,Rotor,3,Rotor | six-window CNC wheel,Aluminium 6061-T6 | candidate,2.7,solid × density,87.85424,263.56271,,"CNC candidate. Require stress, balance, speed and containment qualification.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/18bad0e519749e0b5fe12325
+H,Hub,3,Split flange | provisional shaft clamp,Aluminium 6061-T6 | candidate,2.7,solid × density,18.18801,54.56403,,"Check fit, retention, torque transmission and clamp imbalance.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/66f43b852f4d14599391370b
+MT,Carrier,3,Stationary carrier | M3 × 3,PLA | bulk reference,1.24,solid × density,38.83708,116.51125,,"Check tapped depth, plug clocking and drive access.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/216659202a37ceb94d32c2f3
+FR,Frame,1,Frame | twelve contact rails,PLA | bulk reference,1.24,solid × density,230.7082,230.7082,,"One frame. Verify build process, joint strength and contact geometry.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/0c3d5ea5eae29eee067fc549
+G,Shield,3,Shroud | continuous radial guard,Polycarbonate | guard candidate,1.2,solid × density,26.22538,78.67614,,Guard concept. No containment rating.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ec41be33a7578d51c1491bc5
+PA,LogicCover,1,Port | instrument service panel,PLA | bulk reference,1.24,solid × density,61.53054,61.53054,,Removable. Check attachment and service paths.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1
+PA,PowerCover,1,Base | recessed isolator well,PLA | bulk reference,1.24,solid × density,72.41975,72.41975,,Removable. Check attachment and service paths.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1
+PA,RearCover,1,Rear | slotted service panel,PLA | bulk reference,1.24,solid × density,58.05634,58.05634,,Removable. Check attachment and service paths.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1
+G,Window,3,Window | recessed drive face,Polycarbonate | guard candidate,1.2,solid × density,62.25486,186.76458,,Removable guard face. No containment rating.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/e9940414f36c759a1e11f5d1
+C,Board,1,C58A | UNMEASURED board and plugs,FR-4 | board reference,1.85,mass override,56.0,56.0,,"Includes assumed plug space. Advertised mass. Measure outline, sockets, IMU axes and holes.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/dcf38075ff7e2fb8df1f3906
+BT,Battery,1,E626S | pack and assumed port,ABS | housing proxy,1.05,mass override,337.0,337.0,,"Kit candidate. Verify case, port, polarity and pack label.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/adc284a1de49b75849f69d18
+F,Fuse,1,0297005.H | MINI size candidate,Polyamide | insulation proxy,1.14,solid × density,0.45383,0.45383,,5 A candidate only. Fault interruption and coordination unresolved.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ee96cb27c3ec67ea12d94771
+F,Holder,1,0FHM0001ZXJ-RED | MINI holder,TPV | holder proxy,1.0,solid × density,6.36528,6.36528,,Includes two leads represented separately by Feed and Fused.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ee96cb27c3ec67ea12d94771
+SW,Switch,1,S1A | recessed cutoff candidate,ABS | housing proxy,1.05,solid × density,15.0724,15.0724,,"Provisional. Verify DC load type, interruption and fault conditions.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ee96cb27c3ec67ea12d94771
+SW,SwitchNut,1,S1A | panel nut allowance,Brass | nominal,8.5,solid × density,3.40126,3.40126,,Panel hardware allowance. Check supply with switch.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ee96cb27c3ec67ea12d94771
+J,Wago,2,221-415 | five-way envelope,Polyamide | insulation proxy,1.14,mass override,4.048,8.096,,One positive and one return. Verify lever access and termination.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/ee96cb27c3ec67ea12d94771
+PW,Feed,1,Pack feed | holder input,Insulated harness | effective estimate,2.35,solid × density,1.12996,1.12996,59.839,Holder lead path. Allow for termination and excess cable.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+PW,Fused,1,Holder | isolator input,Insulated harness | effective estimate,2.35,solid × density,1.23685,1.23685,65.714,Holder lead path. Allow for termination and excess cable.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+WH,LeadX,1,X drive | seven-way loom,Insulated harness | effective estimate,2.35,solid × density,4.53303,4.53303,131.095,"Supplied lead reference. Check end fittings, slack, gauge and bend radius.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+WH,LeadY,1,Y drive | seven-way loom,Insulated harness | effective estimate,2.35,solid × density,2.11464,2.11464,49.128,"Supplied lead reference. Check end fittings, slack, gauge and bend radius.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+WH,LeadZ,1,Z drive | seven-way loom,Insulated harness | effective estimate,2.35,solid × density,3.77066,3.77066,105.246,"Supplied lead reference. Check end fittings, slack, gauge and bend radius.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+PW,Minus,1,Return junction | board return,Insulated harness | effective estimate,2.35,solid × density,1.74115,1.74115,120.459,"Routing allowance. Verify gauge, insulation, termination and slack.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+PW,Plug,1,Battery | barrel plug allowance,ABS | housing proxy,1.05,solid × density,1.83278,1.83278,,Right-angle allowance. Verify mating and strain relief.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+PW,Plus,1,Positive junction | board supply,Insulated harness | effective estimate,2.35,solid × density,1.53275,1.53275,106.02,"Routing allowance. Verify gauge, insulation, termination and slack.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+PW,Return,1,Pack return | negative junction,Insulated harness | effective estimate,2.35,solid × density,0.66225,0.66225,45.855,"Routing allowance. Verify gauge, insulation, termination and slack.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+PW,Switched,1,Isolator output | positive junction,Insulated harness | effective estimate,2.35,solid × density,1.09859,1.09859,76.059,"Routing allowance. Verify gauge, insulation, termination and slack.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277
+HW,CS25,12,M3 × 25 | countersunk,Steel | nominal,7.85,solid × density,1.53817,18.45808,,Drive lugs. Verify thread engagement and locking.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba
+HW,CS6,9,M3 × 6 | countersunk,Steel | nominal,7.85,solid × density,0.48389,4.35505,,Motor seats. Verify permitted intrusion into case.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba
+HW,CS8,54,M3 × 8 | countersunk,Steel | nominal,7.85,solid × density,0.59487,32.12302,,"18 rotor, 12 drive corner and 24 service panel screws. Joint specifications open.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba
+HW,Cap,3,M3 × 10 | clamp cap screw,Steel | nominal,7.85,solid × density,1.05066,3.15197,,Rotating hub clamp. Check preload and balance.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba
+HW,Nut,12,M3 | hex nut 5.5 AF,Steel | nominal,7.85,solid × density,0.35681,4.28171,,Drive lugs. Verify thread engagement and locking.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba
+TR,Cradle,1,Battery cradle | twin strap channels,PLA | bulk reference,1.24,solid × density,17.71715,17.71715,,Check clearance and non-crushing retention with actual pack.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/3ae28e434e18419be4f20178
+TR,Strap,2,Pack strap | removable loop,Woven strap | effective estimate,0.8,solid × density,1.23725,2.4745,,Check clearance and non-crushing retention with actual pack.,https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/3ae28e434e18419be4f20178
+TR,Deck,1,Power tray | terminal and fuse seats,PLA | bulk reference,1.24,solid × density,14.31199,14.31199,,"Check attachment, electrical separation and component retention.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5917add5532dec0af65f12c5
+TR,Tray,1,Instrument tray | edge clips,PLA | bulk reference,1.24,solid × density,20.79662,20.79662,,"Check attachment, electrical separation and component retention.",https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5917add5532dec0af65f12c5
+CH,,0,External charger,,,,,,,Offboard kit accessory,
+AUX,,0,ESP32-WROOM board,,,,,,,Optional wireless board excluded,
+DC,,0,DearRoad 5 V converter,,,,,,,No confirmed auxiliary load,
