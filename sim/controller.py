@@ -72,15 +72,19 @@ class Run(Plant):
         if type(n) is not int or not 0<=n<=200000:raise ValueError('Step count outside bounds')
         p=self.p
         lag=1-math.exp(-self.dt*1000/p['lag']) if p['lag'] else 1.
+        mean=lag*p['lag']*.001/self.dt
         for _ in range(n):
             if self.stop:break
             if self.tick>=self.next_sample:
                 mj.mj_forward(self.m,self.d)
                 self.sample()
-            self.d.ctrl[:]+=lag*(self.setpoint-self.d.ctrl)
+            # Apply the integrated torque of a first-order hold, preserving the endpoint for the next tick.
             lo,hi=self.limits()
-            self.d.ctrl[:]=np.clip(self.d.ctrl,lo,hi)
+            cmd=np.clip(self.setpoint,lo,hi)
+            old=np.clip(self.d.ctrl,lo,hi)
+            self.d.ctrl[:]=cmd+(old-cmd)*mean
             mj.mj_step(self.m,self.d)
+            self.d.ctrl[:]=old+(cmd-old)*lag
             self.tick+=1
             # An ideal pivot is valid only while the other vertices remain above the floor.
             if not self.free and self.R[2,int(self.edge):].min() < -1e-7:
