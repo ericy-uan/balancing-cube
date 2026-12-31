@@ -15,3 +15,7 @@ Keep every installed item, including guards, screw heads and contacts, inside th
 Stage 1 starts with manual placement. All structural PLA is provisional for load and temperature. No physical part is qualified here. Establish actual speed, loads, hub and bearing capacity, balance tolerance, fatigue margins, impact behaviour and containment by independent review before manufacture or operation. Do not infer a safe speed or a fuse rating from a model.
 
 Use the supplied kit battery and harness, with the charger external. The C58A provides attitude sensing. Wireless and auxiliary 5 V equipment require a demonstrated need. Keep brakes, servos, automatic jump-up, firmware and custom boards out of the design.
+
+## Simulation extension
+
+Generate motion geometry and mass properties from the same part definitions used for CAD. Simulate manual placement on a corner or edge with three independently driven rotors. Expose the controller gains, sensor timing, torque and speed limits. Compare passive motion, angular momentum exchange, closed-loop disturbance recovery and simulation step convergence. Identify every unmeasured parameter and make calibration possible. Simulation is offboard only. Do not treat simulated set points or speeds as hardware ratings.
