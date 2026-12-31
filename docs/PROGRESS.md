@@ -380,3 +380,5 @@
 - [assembly: fasten RearCover bolt 04 to RearCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 35. M3 × 8 | countersunk <12> connector 0 to Rear | slotted service panel <1> connector 4. Feature MHVgzMfMoA01Cqsef.
 
 - [assembly: insert twelve power panel, battery and distribution tray screws](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Shared source definitions. PowerCover bolt 01, PowerCover bolt 02, PowerCover bolt 03, PowerCover bolt 04, PowerCover bolt 05, PowerCover bolt 06, PowerCover bolt 07, PowerCover bolt 08, PowerCover bolt 09, PowerCover bolt 10, PowerCover bolt 11, PowerCover bolt 12. Position with explicit fastened mates in the next checkpoints.
+
+- [assembly: fasten PowerCover bolt 01 to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 36. M3 × 8 | countersunk <13> connector 0 to Base | recessed isolator well <1> connector 1. Feature MiClGDYAncO3eP+m0.
