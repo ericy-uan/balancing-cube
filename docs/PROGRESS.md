@@ -320,3 +320,5 @@
 - [assembly: fasten Deck to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 9. Power tray | terminal and fuse seats <1> connector 0 to Base | recessed isolator well <1> connector 13. Feature MlaOAIG+MFd9dBHRT.M7wJA3jkKC25bBFeW.
 
 - [assembly: fasten Positive junction to Deck](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 10. 221-415 | five-way envelope <1> connector 0 to Power tray | terminal and fuse seats <1> connector 1. Feature MhQneF9mmzJS+poDW.
+
+- [assembly: fasten Return junction to Deck](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 11. 221-415 | five-way envelope <2> connector 0 to Power tray | terminal and fuse seats <1> connector 2. Feature MjQsjPKwkCXOCvg0F.
