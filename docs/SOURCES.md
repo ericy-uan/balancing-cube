@@ -67,3 +67,7 @@ The drawing lists 20 A maximum at 58 V DC and red 14 AWG GXL leads of 94 ± 5 mm
 ## HW · M3 countersunk head
 
 [ISO 10642:2013 dimensions, secondary table](https://www.globalfastener.com/standards/detail.php?sid=NTQ0MQ%3D%3D). M3 × 0.5, theoretical maximum head Ø6.72, height 1.86 maximum, 2 mm hex drive. Use the ideal maximum cone, 90° included, and an unthreaded Ø3 envelope for steel screws. Length includes the head. A Ø6.50 nominal mouth leaves the theoretical cone 0.11 mm proud. The installed faces remain recessed relative to the 150 mm frame. Confirm head form, thread class, contact pressure and drive access before selecting 6, 8 or 25 mm lengths.
+
+## HW · M3 clamp screw
+
+[Würth ISO 4762 M3 × 10](https://eshop.wuerth.com.mt/hexagon-socket-head-cap-screw-122) lists Ø5.5 head, 0.5 pitch, 2.5 drive. Model the 10 mm length from the head shoulder and reserve 3 mm head height. Thread engagement, clamp force and imbalance remain open.
