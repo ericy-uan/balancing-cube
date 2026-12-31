@@ -175,7 +175,7 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba",
       "name": "12 | Hardware · Fasteners",
       "kind": "PARTSTUDIO",
-      "mid": "295eb54ef9e6db24cc95272f",
+      "mid": "52aa0aac5da0b3fb3dbe1f19",
       "parts": [
         {
           "id": "JHD",
@@ -192,13 +192,18 @@
         {
           "id": "J0D",
           "name": "M3 × 25 | countersunk"
+        },
+        {
+          "id": "RDBD",
+          "name": "M3 | hex nut 5.5 AF"
         }
       ],
       "features": {
         "FhZ54eTWfX6YaEA_0": "cad: instantiate M3 × 6 | countersunk in studio 12",
         "FBP893EWQkMp6iX_1": "cad: instantiate M3 × 8 | countersunk in studio 12",
         "FYasNWYSqX9FvDT_2": "cad: instantiate M3 × 10 | clamp cap screw in studio 12",
-        "FaBrVhKDGLm8uTF_3": "cad: instantiate M3 × 25 | countersunk in studio 12"
+        "FaBrVhKDGLm8uTF_3": "cad: instantiate M3 × 25 | countersunk in studio 12",
+        "FfG1yuo8jP7bRAF_4": "cad: instantiate M3 | hex nut 5.5 AF in studio 12"
       }
     },
     "3ae28e434e18419be4f20178": {
