@@ -360,3 +360,5 @@
 - [assembly: fasten LogicCover bolt 03 to LogicCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 26. M3 × 8 | countersunk <3> connector 0 to Port | instrument service panel <1> connector 3. Feature MNLcN8/hIXJgG/1Kx.
 
 - [assembly: fasten LogicCover bolt 04 to LogicCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 27. M3 × 8 | countersunk <4> connector 0 to Port | instrument service panel <1> connector 4. Feature MgUprBdmYLdX2cY+E.
+
+- [assembly: fasten LogicCover bolt 05 to LogicCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 28. M3 × 8 | countersunk <5> connector 0 to Port | instrument service panel <1> connector 5. Feature MbItr6HhMHXRRLwsM.
