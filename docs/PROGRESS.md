@@ -267,3 +267,5 @@
 - [assembly: fasten Corner 4 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 13. M3 × 8 | countersunk <10> connector 0 to Window | recessed drive face <1> connector 4. Feature Mbrda2+H+LmdcHBHN.
 
 - [assembly: insert the four lug bolt and nut pairs](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Shared source definitions. Lug 1, Lug 2, Lug 3, Lug 4, Nut 1, Nut 2, Nut 3, Nut 4. Position with explicit fastened mates in the next checkpoints.
+
+- [assembly: fasten Lug 1 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 14. M3 × 25 | countersunk <1> connector 0 to Window | recessed drive face <1> connector 5. Feature M1h8mBxqmtOsTXpPU.
