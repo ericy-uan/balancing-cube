@@ -37,3 +37,21 @@ z=-62+dz
 p.solid=cut(rounded(-64+a/2,-60+l/2,-62,a,l,h,r),
             cylinder((x,y-10,z),(x,y+.1,z),2.75))
 p.mc(O).mc((x,y,z),Y,Z)
+
+j=evidence('J')
+p=Part('Wago',10,'221-415 | five-way envelope','PA','F89536',
+       'Original closed-lever proxy with five wire openings. Verify terminal position and lever sweep from the supplied connector.',j['mass_g'])
+w=p.dim('width','Width',j['width'])
+d=p.dim('depth','Depth',j['depth'])
+t=p.dim('height','Closed height',j['height'])
+pitch=p.dim('spacing','Assumed terminal pitch',5.8)
+# Local origin at the left front bottom, offset for a clear Part Studio layout.
+left=-15
+front=15.5
+base=-55
+xs=[left+w/2+i*pitch for i in range(-2,3)]
+p.solid=cut(union(box(left,left+w,front,front+d,base,base+t-1.6),
+              *(box(x-2.35,x+2.35,front+4,front+d-1,base+t-2,base+t) for x in xs)),
+              *(cylinder((x,front-1,base+3.4),(x,front+11,base+3.4),1.65) for x in xs))
+p.mc((left,front,base))
+for x in xs:p.mc((x,front,base+3.4),NEG_Y,X)
