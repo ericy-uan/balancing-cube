@@ -55,3 +55,20 @@ p.solid=cut(union(box(left,left+w,front,front+d,base,base+t-1.6),
               *(cylinder((x,front-1,base+3.4),(x,front+11,base+3.4),1.65) for x in xs))
 p.mc((left,front,base))
 for x in xs:p.mc((x,front,base+3.4),NEG_Y,X)
+
+sw=evidence('SW')
+p=Part('Switch',10,'S1A | recessed cutoff candidate','ABS','545F64',
+       'NKK S1A dimensional model. Lever shown upright at mid-travel. Verify load type, isolation, nut, anti-rotation and insulated lugs.')
+w=p.dim('bodyWidth','Case width',sw['footprint'][0])
+d=p.dim('bodyLength','Case length',sw['footprint'][1])
+h=p.dim('bodyHeight','Case height',sw['body'])
+bush=p.dim('bushing','Threaded bush length',sw['bushing'])
+arm=p.dim('arm','Lever projection',sw['lever'])
+lug=p.dim('lug','Tab height',sw['lugs'])
+x,y=switch_xy
+face=-43
+p.solid=union(slab(x,y,face,w,d,h),cyl(6,face-bush,face+.25,x,y),
+              cyl(2.5,face-bush-arm,face-bush+.1,x,y),
+              *(slab(x,yy,face+h-.1,6,1.2,lug+.1) for yy in (y-8,y+8)))
+p.mc(O).mc((x,y,-46),NEG_Z,X)
+for yy in (y-8,y+8):p.mc((x,yy,face+h+lug))
