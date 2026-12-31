@@ -20,6 +20,9 @@ NEG_X,NEG_Y,NEG_Z = (-1,0,0),(0,-1,0),(0,0,-1)
 def evidence(key):
     return json.loads((HERE/'data'/f'{key}.json').read_text(encoding='utf8'))
 
+def root(x):
+    return Length(sqrt(x), 'sqrt('+n(x)+')') if isinstance(x,Length) else sqrt(x)
+
 def n(x):
     if isinstance(x, Length):return x.expr
     return f'{float(x):.9f}'.rstrip('0').rstrip('.') or '0'
@@ -74,6 +77,11 @@ def native_block(x,y,z):
     return ('NB',x,y,z)
 def prism(points,lo,hi):
     return ('P',points,lo,hi)
+def arc_profile(start,segments,lo,hi):
+    """Closed wire of (end,) lines and (mid, end) three-point arcs."""
+    assert hi>lo and all(len(s) in (1,2) for s in segments)
+    assert start==segments[-1][-1]
+    return ('A',start,segments,lo,hi)
 def hexagon(across,lo,hi):
     return prism(ring(6,across/sqrt(3)),lo,hi)
 def cycle(pt,k):
@@ -84,6 +92,7 @@ def cycle(pt,k):
 MATERIALS={
  'PLA':('PLA | bulk reference',1.24),
  'AL':('Aluminium 6061-T6 | candidate',2.70),
+ 'AL7':('Aluminium 7075-T651 | candidate',2.80),
  'ST':('Steel | nominal',7.85),
  'PC':('Polycarbonate | guard candidate',1.20),
  'FR':('FR-4 | board reference',1.85),
@@ -155,12 +164,22 @@ class Part:
                     return 'stock'
                 k='B'
                 a=[(-x/2,-y/2,-z/2),(x/2,y/2,z/2)]
-            if k=='P':
-                points,lo,hi=a
-                args=', '.join(v(pt)+' * millimeter' for pt in points+[points[0]])
+            if k in ('A','P'):
+                lo,hi=a[-2:]
                 sk=f'id + "p{seq}"'
                 emit(f'var profile{seq} = newSketchOnPlane(context, {sk}, {{ "sketchPlane" : plane(vector(0, 0, {n(lo)}) * millimeter, vector(0, 0, 1), vector(1, 0, 0)) }});')
-                emit(f'skPolyline(profile{seq}, "boundary", {{ "points" : [{args}] }});')
+                if k=='P':
+                    points=a[0]
+                    args=', '.join(v(pt)+' * millimeter' for pt in points+[points[0]])
+                    emit(f'skPolyline(profile{seq}, "boundary", {{ "points" : [{args}] }});')
+                else:
+                    cur,segments=a[:2]
+                    for j,seg in enumerate(segments):
+                        op='skArc' if len(seg)==2 else 'skLineSegment'
+                        fields=['start','mid','end'] if len(seg)==2 else ['start','end']
+                        args=', '.join('"'+key+'" : '+v(pt)+' * millimeter' for key,pt in zip(fields,(cur,*seg)))
+                        emit(f'{op}(profile{seq}, "e{j}", {{ {args} }});')
+                        cur=seg[-1]
                 emit(f'skSolve(profile{seq});')
                 emit(f'opExtrude(context, {idv}, {{ "entities" : qSketchRegion({sk}), "direction" : vector(0, 0, 1), "endBound" : BoundingType.BLIND, "endDepth" : {n(hi-lo)} * millimeter }});')
                 emit(f'opDeleteBodies(context, id + "clean{seq}", {{ "entities" : qCreatedBy({sk}, EntityType.BODY) }});')
@@ -224,6 +243,12 @@ def brep(g):
     if k=='NB':
         x,y,z=a
         return brep(slab(0,0,-z/2,x,y,z))
+    if k=='A':
+        start,segments,lo,hi=a
+        wire=cq.Workplane('XY').workplane(offset=float(lo)).moveTo(*xyz(start))
+        for seg in segments:
+            wire=wire.lineTo(*xyz(seg[0])) if len(seg)==1 else wire.threePointArc(*map(xyz,seg))
+        return wire.close().extrude(float(hi-lo)).val()
     if k=='P':
         pts,lo,hi=a
         return cq.Workplane('XY').workplane(offset=float(lo)).polyline([xyz(pt) for pt in pts]).close().extrude(float(hi-lo)).val()
