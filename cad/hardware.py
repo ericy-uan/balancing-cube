@@ -24,3 +24,10 @@ af=p.dim('across','Width across flats',5.5)
 t=p.dim('height','Height',2.4)
 p.solid=cut(socket(af,0,t,30),cyl(1.52,-1,t+1,30))
 p.mc((30,0,0))
+
+p=Part('Cap',12,'M3 × 10 | clamp cap screw','ST','415462',
+       'ISO 4762 socket cap envelope. Confirm the split hub can close and be balanced before use.')
+length=p.dim('reach','Length below head',10)
+head=p.dim('headDia','Head diameter',5.5)
+p.solid=cut(union(cyl(1.5,-length,0.2,40),cyl(head/2,0,3,40)),socket(2.5,1.5,4,40))
+p.mc((40,0,0))

@@ -137,3 +137,4 @@
 - [cad: reuse 8 mm screws for the flange and panels](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba) — One shared definition for 8 mm screws. Mating planes coincide with the counterbore mouths.
 - [cad: size through fasteners for the window lugs](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba) — The 25 mm nominal length spans window, shroud, carrier and hex nut.
 - [cad: model M3 hex nuts for the carrier underside](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba) — A true hexagonal profile provides a wrench clearance reference.
+- [cad: add the transverse hub pinch screw](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/87feb530e752a639d6993aba) — Recessed 2.5 mm hex socket with bearing face as the shaft clamp datum.
