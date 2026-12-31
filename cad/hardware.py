@@ -17,3 +17,10 @@ def flush(length,x):
 flush(6,0)
 flush(8,10)
 flush(25,20)
+
+p=Part('Nut',12,'M3 | hex nut 5.5 AF','ST','90A4AF',
+       'DIN 934 space claim. Screw and nut use a small radial gap in place of threads.')
+af=p.dim('across','Width across flats',5.5)
+t=p.dim('height','Height',2.4)
+p.solid=cut(socket(af,0,t,30),cyl(1.52,-1,t+1,30))
+p.mc((30,0,0))
