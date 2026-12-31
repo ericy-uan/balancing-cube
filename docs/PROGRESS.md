@@ -235,3 +235,5 @@
 - [assembly: insert three shared BM50 case screws](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Inserted the three instances from studio 12. Apply one fastened mate per screw before checking this state.
 
 - [assembly: fasten Motor bolt 1 to Carrier](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native fastened mate 07 · Motor bolt 1. M3 × 6 | countersunk <1> connector 0 to Stationary carrier | M3 × 3 <1> connector 1. Feature MB/pDaaK28Pe6hAoU.
+
+- [assembly: fasten Motor bolt 2 to Carrier](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 1. M3 × 6 | countersunk <2> connector 0 to Stationary carrier | M3 × 3 <1> connector 2. Feature Mf0NZmfuux54RCXy7.
