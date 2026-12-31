@@ -71,3 +71,7 @@ The drawing lists 20 A maximum at 58 V DC and red 14 AWG GXL leads of 94 ± 5 mm
 ## HW · M3 clamp screw
 
 [Würth ISO 4762 M3 × 10](https://eshop.wuerth.com.mt/hexagon-socket-head-cap-screw-122) lists Ø5.5 head, 0.5 pitch, 2.5 drive. Model the 10 mm length from the head shoulder and reserve 3 mm head height. Thread engagement, clamp force and imbalance remain open.
+
+## HW · M3 nut
+
+[RECA DIN 934 M3, steel](https://shop.reca.fr/Hexagon-nut-DIN-934-strength-class-8/03103.sku/en/US/EUR/) lists 5.5 across flats and 2.4 thickness. Reserve this volume on the inside of the carrier. Plain hardware gives no credit for vibration locking or preload retention.
