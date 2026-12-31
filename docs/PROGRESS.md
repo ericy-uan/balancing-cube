@@ -376,3 +376,5 @@
 - [assembly: fasten RearCover bolt 02 to RearCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 33. M3 × 8 | countersunk <10> connector 0 to Rear | slotted service panel <1> connector 2. Feature MT1qfdsIbBnuq6DHT.
 
 - [assembly: fasten RearCover bolt 03 to RearCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 34. M3 × 8 | countersunk <11> connector 0 to Rear | slotted service panel <1> connector 3. Feature MA0nyIggqRtU2+T6r.
+
+- [assembly: fasten RearCover bolt 04 to RearCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 35. M3 × 8 | countersunk <12> connector 0 to Rear | slotted service panel <1> connector 4. Feature MHVgzMfMoA01Cqsef.
