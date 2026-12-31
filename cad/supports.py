@@ -41,3 +41,12 @@ p.solid=cut(base,*(cyl(1.52,-72,-65.8,x,y) for x,y in cradle_locs),
             box(-20,-12.5,9.2,12,-66,-55))
 p.mc().mc((3.1,7.5,0))
 for x in strap_x:p.mc((x,0,0))
+
+p=Part('Strap',13,'Pack strap | removable loop','NY','E19B41',
+       'Woven webbing proxy. The overlap, closure and permissible case pressure need verification with the physical pack.')
+w=p.dim('width','Webbing width',8)
+t=p.dim('thickness','Webbing thickness',.9)
+x=strap_x[0]
+p.solid=cut(box(x-w/2,x+w/2,-52.5-t,9.1+t,-64-t,-20+t),
+            box(x-w,x+w,-52.5,9.1,-64,-20))
+p.mc((x,0,0))
