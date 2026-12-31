@@ -259,3 +259,5 @@
 - [assembly: insert four window corner screws](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Shared source definitions. Corner 1, Corner 2, Corner 3, Corner 4. Position with explicit fastened mates in the next checkpoints.
 
 - [assembly: fasten Corner 1 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 10. M3 × 8 | countersunk <7> connector 0 to Window | recessed drive face <1> connector 1. Feature M+XKk7P+te1F+wsk7.
+
+- [assembly: fasten Corner 2 to Window](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/5f9228ecb4440063ec6ec4e2) — Native Fastened 11. M3 × 8 | countersunk <8> connector 0 to Window | recessed drive face <1> connector 2. Feature M/Wa4xrvd3cyD9RGo.
