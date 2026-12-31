@@ -216,7 +216,7 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277",
       "name": "11 | Wiring · Harness routes",
       "kind": "PARTSTUDIO",
-      "mid": "63614ad24562e7be2dba0d43",
+      "mid": "1c38e5883597fb36fd1cd94e",
       "parts": [
         {
           "id": "JHD",
@@ -241,6 +241,10 @@
         {
           "id": "RNED",
           "name": "Holder | isolator input"
+        },
+        {
+          "id": "RkFD",
+          "name": "Isolator output | positive junction"
         }
       ],
       "features": {
@@ -249,7 +253,8 @@
         "FHNNSHuqbekjtFG_2": "cad: instantiate X drive | seven-way loom in studio 11",
         "FcdpVpqv98FkIO5_3": "cad: instantiate Y drive | seven-way loom in studio 11",
         "FxX92o1MKTxJYSc_4": "cad: instantiate Pack feed | holder input in studio 11",
-        "FO7SU1ekJkC1sZg_5": "cad: instantiate Holder | isolator input in studio 11"
+        "FO7SU1ekJkC1sZg_5": "cad: instantiate Holder | isolator input in studio 11",
+        "FMmaQTHJUiXBNdG_6": "cad: instantiate Isolator output | positive junction in studio 11"
       }
     },
     "87feb530e752a639d6993aba": {
