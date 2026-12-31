@@ -250,10 +250,10 @@ export const cubePowerCover = defineFeature(function(context is Context, id is I
         fCone(context, id + "s46", { "bottomCenter" : vector(48, 56, -72.95) * millimeter, "topCenter" : vector(48, 56, -74.6) * millimeter, "bottomRadius" : 1.7 * millimeter, "topRadius" : 3.35 * millimeter });
         opBoolean(context, id + "s44", { "tools" : qUnion([qCreatedBy(id + "s45", EntityType.BODY), qCreatedBy(id + "s46", EntityType.BODY)]), "operationType" : BooleanOperationType.UNION });
         opBoolean(context, id + "s3", { "targets" : qCreatedBy(id + "s5", EntityType.BODY), "tools" : qUnion([qCreatedBy(id + "s12", EntityType.BODY), qCreatedBy(id + "s15", EntityType.BODY), qCreatedBy(id + "s18", EntityType.BODY), qCreatedBy(id + "s21", EntityType.BODY), qCreatedBy(id + "s24", EntityType.BODY), qCreatedBy(id + "s27", EntityType.BODY), qCreatedBy(id + "s30", EntityType.BODY), qCreatedBy(id + "s33", EntityType.BODY), qCreatedBy(id + "s36", EntityType.BODY), qCreatedBy(id + "s39", EntityType.BODY), qCreatedBy(id + "s42", EntityType.BODY), qCreatedBy(id + "s45", EntityType.BODY)]), "operationType" : BooleanOperationType.SUBTRACTION });
-        fCuboid(context, id + "s47", { "corner1" : vector(-52, 15, -72) * millimeter, "corner2" : vector(-24, 59, -43) * millimeter });
+        fCuboid(context, id + "s47", { "corner1" : vector(-52, 11.5, -72) * millimeter, "corner2" : vector(-24, 49.5, -43) * millimeter });
         opBoolean(context, id + "s2", { "tools" : qUnion([qCreatedBy(id + "s5", EntityType.BODY), qCreatedBy(id + "s47", EntityType.BODY)]), "operationType" : BooleanOperationType.UNION });
-        fCuboid(context, id + "s48", { "corner1" : vector(-50, 17, -76) * millimeter, "corner2" : vector(-26, 57, -46) * millimeter });
-        fCylinder(context, id + "s49", { "bottomCenter" : vector(-38, 37, -47) * millimeter, "topCenter" : vector(-38, 37, -42) * millimeter, "radius" : ((panelHole) / 2) * millimeter });
+        fCuboid(context, id + "s48", { "corner1" : vector(-50, 13.5, -76) * millimeter, "corner2" : vector(-26, 47.5, -46) * millimeter });
+        fCylinder(context, id + "s49", { "bottomCenter" : vector(-38, 30.5, -47) * millimeter, "topCenter" : vector(-38, 30.5, -42) * millimeter, "radius" : ((panelHole) / 2) * millimeter });
         opBoolean(context, id + "s1", { "targets" : qCreatedBy(id + "s5", EntityType.BODY), "tools" : qUnion([qCreatedBy(id + "s48", EntityType.BODY), qCreatedBy(id + "s49", EntityType.BODY)]), "operationType" : BooleanOperationType.SUBTRACTION });
         const finished = qCreatedBy(id + "s5", EntityType.BODY);
         if (size(evaluateQuery(context, finished)) != 1) throw regenError("Expected one finished body");
