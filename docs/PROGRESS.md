@@ -312,3 +312,5 @@
 - [test: match 97 installed parts to the intermediate mass model](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — With all three drives, C58A, E626S, cradle and straps installed, native mass is 2126.875 g. Native centre (1.625, 3.271, 0.225) mm matches the 97-leaf calculation to displayed precision.
 
 - [assembly: insert the recessed cutoff and protected distribution components](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Shared source definitions. Switch, SwitchNut, Deck, Positive junction, Return junction, Holder, Fuse. Position with explicit fastened mates in the next checkpoints.
+
+- [assembly: fasten Switch to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 7. S1A | recessed cutoff candidate <1> connector 0 to Base | recessed isolator well <1> connector 13. Feature Myb2NA0g+WcpUwf42.
