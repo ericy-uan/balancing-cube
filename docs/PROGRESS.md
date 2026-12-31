@@ -322,3 +322,5 @@
 - [assembly: fasten Positive junction to Deck](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 10. 221-415 | five-way envelope <1> connector 0 to Power tray | terminal and fuse seats <1> connector 1. Feature MhQneF9mmzJS+poDW.
 
 - [assembly: fasten Return junction to Deck](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 11. 221-415 | five-way envelope <2> connector 0 to Power tray | terminal and fuse seats <1> connector 2. Feature MjQsjPKwkCXOCvg0F.
+
+- [assembly: fasten Holder to Deck](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 12. 0FHM0001ZXJ-RED | MINI holder <1> connector 0 to Power tray | terminal and fuse seats <1> connector 3. Feature Mrs8d9bHkT5BcD4ld.
