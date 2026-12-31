@@ -316,3 +316,5 @@
 - [assembly: fasten Switch to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 7. S1A | recessed cutoff candidate <1> connector 0 to Base | recessed isolator well <1> connector 13. Feature Myb2NA0g+WcpUwf42.
 
 - [assembly: fasten SwitchNut to Switch](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 8. S1A | panel nut allowance <1> connector 0 to S1A | recessed cutoff candidate <1> connector 1. Feature MySQ2uDxeA/z8kwP8.
+
+- [assembly: fasten Deck to PowerCover](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/a2084b790cf7301ee7638760) — Native Fastened 9. Power tray | terminal and fuse seats <1> connector 0 to Base | recessed isolator well <1> connector 13. Feature MlaOAIG+MFd9dBHRT.M7wJA3jkKC25bBFeW.
