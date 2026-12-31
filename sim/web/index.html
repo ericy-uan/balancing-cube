@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reaction wheel lab · BC-150</title>
+<link rel="stylesheet" href="/lab.css">
+<link rel="icon" href="/cube.svg">
+<script type="module" src="/lab.js"></script>
+</head>
+<body>
+<header>
+ <img src="/cube.svg" width="32" height="32" alt=""><h1>Reaction wheel lab</h1>
+ <span class="code">BC-150</span>
+ <span id="engine"></span><button id="about" class="warning" title="Model assumptions and keyboard shortcuts">Uncalibrated model <span aria-hidden="true">ⓘ</span></button>
+</header>
+<main>
+ <section class="work" aria-label="Simulation and measurements">
+  <div class="toolbar">
+   <div class="switchset" id="mode" role="group" aria-label="Balance support">
+    <button data-value="vertex" aria-pressed="true">Vertex</button><button data-value="edge" aria-pressed="false">Edge</button>
+   </div>
+   <select id="contact" aria-label="Support model" title="Changing the support restarts the run">
+    <option value="free">Floor contact</option><option value="pivot">Fixed pivot</option>
+   </select>
+   <span class="spacer"></span>
+   <select aria-label="Playback speed" id="speed"><option value="0.1">0.1×</option><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option></select>
+   <button id="step" class="icon" aria-label="Advance 10 ms" title="Step 10 ms (.)"><svg viewBox="0 0 24 24"><path d="m5 5 10 7-10 7ZM19 5v14"/></svg></button>
+   <button id="reset" class="icon" aria-label="Reset motion" title="Reset motion (R)"><svg viewBox="0 0 24 24"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg></button>
+   <button id="play" class="primary" disabled><span id="playIcon">▶</span> <span id="playText">Run</span><kbd>Space</kbd></button>
+  </div>
+  <div id="viewport">
+   <div class="readout">
+    <span class="small" id="status">Loading 138 parts</span>
+    <div class="major"><span id="tilt">—</span><span class="unit">°</span></div>
+    <span class="small">Tilt from balance</span>
+    <div class="clock" id="time">0.000 s</div>
+   </div>
+   <div class="tools">
+    <button id="home" class="icon" title="Reset camera (H)" aria-label="Reset camera"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5M7 12h10m-5-5v10"/></svg></button>
+    <button id="explode" aria-pressed="false" title="Separate components for inspection (E)">Explode</button>
+    <button id="covers" aria-pressed="true" title="Show or hide covers">Covers</button>
+    <button id="labels" aria-pressed="true" title="Show or hide axis labels and rim marks">Axes</button>
+    <button id="com" aria-pressed="false" title="Show mass centre as a red point">COM</button>
+   </div>
+   <span class="axisLabel x" hidden>X</span><span class="axisLabel y" hidden>Y</span><span class="axisLabel z" hidden>Z</span>
+   <div class="help" id="viewNote">Drag to orbit · Scroll to zoom</div>
+   <div class="push">
+    <button id="negative" title="Negative impulse (←)" aria-label="Negative impulse">−</button>
+    <label>Impulse<input id="kick" type="number" aria-label="Angular impulse in millinewton metre seconds" title="Angular impulse around the disturbance axis" min="0" max="100" value="4" step="1">mN·m·s</label>
+    <button id="positive" title="Positive impulse (→)" aria-label="Positive impulse">+</button>
+   </div>
+   <div class="notice" role="alert" hidden></div>
+  </div>
+  <section class="telemetry" aria-label="Live measurements">
+   <div class="wheelRow" id="wheels"></div>
+   <div class="chartHeader">
+    <div class="tabs" id="chartTabs" role="group" aria-label="Signal"><button aria-pressed="true" data-value="tilt">Tilt</button><button data-value="rpm">Speed</button><button data-value="torque">Torque</button><button data-value="rate">Body rate</button></div>
+    <span id="window">Last 8 s</span><button id="csv" class="link" title="Export all samples">Export CSV ↓</button>
+   </div>
+   <canvas id="chart" aria-label="Rolling eight-second signal trace"></canvas>
+  </section>
+ </section>
+ <aside aria-label="Control settings">
+  <div class="sideTitle"><h2>Controller</h2><label class="toggle"><input type="checkbox" id="enabled" checked><span></span>Closed loop</label></div>
+  <div class="tabs" id="pages" role="group" aria-label="Parameter group">
+   <button data-value="gains" aria-pressed="true">PID</button><button data-value="motor">Drive</button><button data-value="sensor">Sensor</button><button data-value="plant">Plant</button>
+  </div>
+  <div id="settings"></div>
+  <div class="filebar">
+   <button id="defaults" class="link">Defaults</button><span class="spacer"></span>
+   <button id="load">Load</button><input id="file" type="file" accept=".json,application/json" hidden>
+   <button id="save">Save preset</button>
+  </div>
+ </aside>
+</main>
+<footer><span id="spec"></span><span>Simulation only · Verify on hardware before use</span></footer>
+<dialog id="info">
+ <form method="dialog"><button class="icon" aria-label="Close">✕</button></form>
+ <h2>Model assumptions</h2>
+ <p>The 150 mm cube uses the fitted CAD mass tensors and three separate spinning stacks. The controller aims the estimated centre of mass above the chosen support.</p>
+ <p><b>Floor contact</b> lets a rigid 150 mm box slide, lift and fall on a frictional plane. <b>Fixed pivot</b> constrains a corner or edge until another face touches the floor.</p>
+ <p>Torque limits, friction, sensor timing and rotor inertia inside the motor still require calibration. No speed or gain here is a hardware rating. The simulated bearings are rigid and the electrical bus is outside this model.</p>
+ <p>The coloured rim marks and axis letters help track rotation. Exploded positions are for inspection. They have no effect on inertia.</p>
+ <h3>Shortcuts</h3>
+ <p><kbd>Space</kbd> Run or pause &nbsp; <kbd>R</kbd> Reset &nbsp; <kbd>.</kbd> Step 10 ms<br><kbd>←</kbd> <kbd>→</kbd> Apply impulse &nbsp; <kbd>H</kbd> Home view &nbsp; <kbd>E</kbd> Explode</p>
+</dialog>
+</body></html>
