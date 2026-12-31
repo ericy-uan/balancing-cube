@@ -216,7 +216,7 @@
       "url": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/df8f05b147c78bf705bac47f/e/19023d192c35509be14f3277",
       "name": "11 | Wiring · Harness routes",
       "kind": "PARTSTUDIO",
-      "mid": "fcc96f0dbc848908c93e8c6c",
+      "mid": "e7b2994a1533fa8478bbc8e7",
       "parts": [
         {
           "id": "JHD",
@@ -229,12 +229,17 @@
         {
           "id": "RYBD",
           "name": "X drive | seven-way loom"
+        },
+        {
+          "id": "RrCD",
+          "name": "Y drive | seven-way loom"
         }
       ],
       "features": {
         "FHWDSvavPFc2042_0": "cad: instantiate Battery | barrel plug allowance in studio 11",
         "F3ZzjQIrtPRxIzN_1": "cad: instantiate Z drive | seven-way loom in studio 11",
-        "FHNNSHuqbekjtFG_2": "cad: instantiate X drive | seven-way loom in studio 11"
+        "FHNNSHuqbekjtFG_2": "cad: instantiate X drive | seven-way loom in studio 11",
+        "FcdpVpqv98FkIO5_3": "cad: instantiate Y drive | seven-way loom in studio 11"
       }
     },
     "87feb530e752a639d6993aba": {
