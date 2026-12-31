@@ -16,3 +16,4 @@ def flush(length,x):
 
 flush(6,0)
 flush(8,10)
+flush(25,20)
