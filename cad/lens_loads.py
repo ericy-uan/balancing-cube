@@ -23,8 +23,10 @@ def cases(files=('count.csv','shortlist.csv')):
             out[row['wheel']]=row
     return out
 
-def run(key,row,h):
-    p,t,err=tetrahedra(CAD.parent/'.work/input'/(key+'.step'),h)
+def run(key,row,h,web_size=None):
+    ri=float(row.get('ri_mm',42 if key in ('JHD','RFCD') else 40))
+    web=None if web_size is None else (web_size,ri)
+    p,t,err=tetrahedra(CAD.parent/'.work/input'/(key+'.step'),h,web=web)
     # The unmounted Main study is compared at its own rear pad, not installed.
     bottom=-5. if key=='RFCD' else 60.5
     x=(p-[0,0,bottom])*.001
@@ -89,15 +91,19 @@ def run(key,row,h):
 if __name__=='__main__':
     h=float(sys.argv[1])
     refined=sys.argv[2:3]==['refined']
+    local=sys.argv[2:3]==['web']
+    web=float(sys.argv[3]) if local else None
     data=cases(('refined.csv',)) if refined else cases()
-    chosen=sys.argv[3 if refined else 2:] or data
-    tag='refined-' if refined else ''
+    if local:
+        data.update(cases(('refined.csv',)))
+    chosen=sys.argv[4 if local else 3 if refined else 2:] or data
+    tag=f'web-{web:g}-' if local else 'refined-' if refined else ''
     dest=REPORT/f'elastic-{tag}{h:g}.csv'
     done=list(csv.DictReader(dest.read_text().splitlines())) if dest.exists() else []
     for key in chosen:
         if any(r['wheel']==key for r in done):
             continue
-        row=run(key,data[key],h)
+        row=run(key,data[key],h,web)
         print(key,h,row['nodes'],row['mode1_Hz'],row['spin_global_MPa'],row['spin_web_rim_MPa'],flush=True)
         with dest.open('a',encoding='utf8',newline='') as output:
             writer=csv.DictWriter(output,list(row),lineterminator='\n')

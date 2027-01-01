@@ -3,7 +3,7 @@ from pathlib import Path
 import gmsh
 import numpy as np
 
-def tetrahedra(step, h):
+def tetrahedra(step, h, *, web=None):
     gmsh.initialize()
     try:
         gmsh.option.setNumber('General.Terminal',0)
@@ -14,7 +14,15 @@ def tetrahedra(step, h):
         entities=gmsh.model.getEntities(3)
         assert len(entities)==1,entities
         expected=gmsh.model.occ.getMass(*entities[0])
-        gmsh.option.setNumber('Mesh.MeshSizeMin', .5*h)
+        gmsh.option.setNumber('Mesh.MeshSizeMin', .5*h if web is None else web[0])
+        if web is not None:
+            fine,ri=web
+            assert 0<fine<h and 39<=ri<=43
+            field=gmsh.model.mesh.field
+            size=field.add('MathEval')
+            field.setString(size,'F',f'{fine}+0.40*Max(0,Max(18.5-Sqrt(x*x+y*y),Sqrt(x*x+y*y)-{ri}))')
+            field.setAsBackgroundMesh(size)
+            gmsh.option.setNumber('Mesh.MeshSizeExtendFromBoundary',0)
         gmsh.option.setNumber('Mesh.MeshSizeMax', h)
         gmsh.option.setNumber('Mesh.ElementOrder', 1)
         gmsh.option.setNumber('Mesh.MinimumCirclePoints', 16)
