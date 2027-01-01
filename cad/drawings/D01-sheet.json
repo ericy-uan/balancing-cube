@@ -1,0 +1,12 @@
+{
+  "drawingName": "D01 | Flywheel · BC-Rotor-R1",
+  "standard": "ISO",
+  "size": "A2",
+  "units": "MILLIMETER",
+  "border": true,
+  "numberHorizontalZones": 6,
+  "numberVerticalZones": 4,
+  "titleblock": false,
+  "views": "zero",
+  "decimalSeparator": "PERIOD"
+}
