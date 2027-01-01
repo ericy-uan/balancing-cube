@@ -65,11 +65,13 @@ def cover(key,depths):
     return panel.translate((0,0,-74.5)).rotate(O,(1,1,1),COVERS[key]*120).Solids()[0]
 
 if __name__=='__main__':
-    from panel_slice import batch
-    for d in (.6,1.,1.4):
+    from panel_slice import batch, SUPPORT, EVEN
+    for d in (.6,1.,1.4,0,1.6,1.8):
         samples={}
         for name,cells in AREAS.items():
             s=cover(name,[d]*len(cells))
             print(name,d,'removed %',100*(1-s.Volume()/brep(PARTS[name].solid).Volume()),flush=True)
             samples[name]=s
-        batch('d'+str(round(d*10)),samples)
+        configs=[('d',None)] if 0<d<=1.4 else [('support',SUPPORT),('even',EVEN)]
+        for label,settings in configs:
+            batch(label+str(round(d*10)),samples,settings)
