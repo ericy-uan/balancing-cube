@@ -15,9 +15,18 @@ PROFILES={
     'medium':(6.,2.5,10.,3.8,.95,1.6),
     'stout':(6.8,2.7,11.25,4.4,.85,1.6),
 }
+# Section refinements separate from the first 255-point count and depth grid.
+REFINED={
+    'deep':(5.4,2.7,9.,4.4,.85,1.6),
+    'fair':(5.4,2.6,9.,4.0,.9,1.6),
+    'oval':(5.8,2.7,10.,4.4,.85,1.6),
+    'tall':(6.25,2.7,10.75,4.4,.85,1.6),
+    'slim':(5.4,2.5,9.,3.75,.95,1.6),
+}
+ALL_PROFILES={**PROFILES,**REFINED}
 
 def section(x,ri,profile):
-    w,t,W,T,_,_=PROFILES[profile]
+    w,t,W,T,_,_=ALL_PROFILES[profile]
     u=(x-19)/(ri+1-19)
     return w+(W-w)*u,t+(T-t)*u,63+1.5*u
 
@@ -42,7 +51,7 @@ def wheel(n,ri=40.,profile='medium'):
     raw=hub.fuse(*arms,rim).clean()
     assert len(raw.Solids())==1
     s=raw.Solids()[0]
-    for radius,blend in zip((20.5,ri),PROFILES[profile][4:]):
+    for radius,blend in zip((20.5,ri),ALL_PROFILES[profile][4:]):
         def on_root(edge):
             if edge.geomType() in ('CIRCLE','LINE'):
                 return False

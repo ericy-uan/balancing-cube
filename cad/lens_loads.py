@@ -16,9 +16,9 @@ OMEGA=6063.75*np.pi/30
 RHO=2700.
 G=9.80665
 
-def cases():
+def cases(files=('count.csv','shortlist.csv')):
     out={}
-    for filename in ('count.csv','shortlist.csv'):
+    for filename in files:
         for row in csv.DictReader((REPORT/filename).read_text().splitlines()):
             out[row['wheel']]=row
     return out
@@ -88,9 +88,11 @@ def run(key,row,h):
 
 if __name__=='__main__':
     h=float(sys.argv[1])
-    data=cases()
-    chosen=sys.argv[2:] or data
-    dest=REPORT/f'elastic-{h:g}.csv'
+    refined=sys.argv[2:3]==['refined']
+    data=cases(('refined.csv',)) if refined else cases()
+    chosen=sys.argv[3 if refined else 2:] or data
+    tag='refined-' if refined else ''
+    dest=REPORT/f'elastic-{tag}{h:g}.csv'
     done=list(csv.DictReader(dest.read_text().splitlines())) if dest.exists() else []
     for key in chosen:
         if any(r['wheel']==key for r in done):
