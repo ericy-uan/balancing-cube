@@ -49,19 +49,19 @@ export const bcLens = defineFeature(function(context is Context, id is Id, defin
     precondition
     {
         annotation { "Name" : "Spokes (3, 4, 5, 6 or 8)" }
-        isInteger(definition.count, { (unitless) : [3, 3, 8] } as IntegerBoundSpec);
+        isInteger(definition.count, { (unitless) : [3, 5, 8] } as IntegerBoundSpec);
         annotation { "Name" : "Rim inside radius" }
-        isLength(definition.ri, { (millimeter) : [39, 40, 43] } as LengthBoundSpec);
+        isLength(definition.ri, { (millimeter) : [39, 40.25, 43] } as LengthBoundSpec);
         annotation { "Name" : "Width at X19" }
-        isLength(definition.wa, { (millimeter) : [5.4, 6, 6.8] } as LengthBoundSpec);
+        isLength(definition.wa, { (millimeter) : [5.4, 6.8, 6.8] } as LengthBoundSpec);
         annotation { "Name" : "Thickness at X19" }
-        isLength(definition.ta, { (millimeter) : [2.4, 2.5, 2.7] } as LengthBoundSpec);
+        isLength(definition.ta, { (millimeter) : [2.4, 2.7, 2.7] } as LengthBoundSpec);
         annotation { "Name" : "Width at rim radius + 1" }
-        isLength(definition.wb, { (millimeter) : [9, 10, 11.25] } as LengthBoundSpec);
+        isLength(definition.wb, { (millimeter) : [9, 11.25, 11.25] } as LengthBoundSpec);
         annotation { "Name" : "Thickness at rim radius + 1" }
-        isLength(definition.tb, { (millimeter) : [3.3, 3.8, 4.4] } as LengthBoundSpec);
+        isLength(definition.tb, { (millimeter) : [3.3, 4.4, 4.4] } as LengthBoundSpec);
         annotation { "Name" : "Hub blend" }
-        isLength(definition.hubR, { (millimeter) : [0.85, 0.95, 1] } as LengthBoundSpec);
+        isLength(definition.hubR, { (millimeter) : [0.85, 0.85, 1] } as LengthBoundSpec);
         annotation { "Name" : "Rim blend" }
         isLength(definition.rimR, { (millimeter) : [1.5, 1.6, 1.7] } as LengthBoundSpec);
     }
@@ -121,5 +121,5 @@ export const bcLens = defineFeature(function(context is Context, id is Id, defin
             "value" : "6061-T6 design review only. Balance, retention, operating limits and containment unresolved." });
         setProperty(context, { "entities" : wheel, "propertyType" : PropertyType.MATERIAL,
             "value" : material("Aluminium 6061-T6 | candidate", 2.7 * gram / centimeter ^ 3) });
-    }, { "count" : 3, "ri" : 40 * millimeter, "wa" : 6 * millimeter, "ta" : 2.5 * millimeter,
-        "wb" : 10 * millimeter, "tb" : 3.8 * millimeter, "hubR" : 0.95 * millimeter, "rimR" : 1.6 * millimeter });
+    }, { "count" : 5, "ri" : 40.25 * millimeter, "wa" : 6.8 * millimeter, "ta" : 2.7 * millimeter,
+        "wb" : 11.25 * millimeter, "tb" : 4.4 * millimeter, "hubR" : 0.85 * millimeter, "rimR" : 1.6 * millimeter });
