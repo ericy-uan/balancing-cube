@@ -1,0 +1,159 @@
+[
+  {
+    "panel": "LogicCover",
+    "name": "control",
+    "distributed": 1.0,
+    "patch": 1.0,
+    "twist": 1.0,
+    "payload": 1.0,
+    "buckling": 1.0
+  },
+  {
+    "panel": "LogicCover",
+    "name": "grid",
+    "distributed": 0.5908380829310721,
+    "patch": 0.4379462713750718,
+    "twist": 0.6295005517600306,
+    "payload": 0.6331475008106907,
+    "buckling": 0.4639663126431696
+  },
+  {
+    "panel": "LogicCover",
+    "name": "upper",
+    "distributed": 0.8137146161127958,
+    "patch": 0.8243421834196518,
+    "twist": 0.6951393814251068,
+    "payload": 0.8954323139618371,
+    "buckling": 0.7403488876748068
+  },
+  {
+    "panel": "LogicCover",
+    "name": "outer",
+    "distributed": 0.9074493789742002,
+    "patch": 0.9424371783889063,
+    "twist": 0.9364157417292631,
+    "payload": 0.8529804740899348,
+    "buckling": 0.8982377566347943
+  },
+  {
+    "panel": "LogicCover",
+    "name": "upperSide",
+    "distributed": 0.960774302534679,
+    "patch": 0.977806687801926,
+    "twist": 0.976045865496697,
+    "payload": 0.924718491014653,
+    "buckling": 0.9700537392588152
+  },
+  {
+    "panel": "LogicCover",
+    "name": "lowerSide",
+    "distributed": 0.9396860821976639,
+    "patch": 0.9611979142373606,
+    "twist": 0.9566802726910175,
+    "payload": 0.9146818297726587,
+    "buckling": 0.919785205043165
+  },
+  {
+    "panel": "RearCover",
+    "name": "control",
+    "distributed": 1.0,
+    "patch": 1.0,
+    "twist": 1.0,
+    "buckling": 1.0
+  },
+  {
+    "panel": "RearCover",
+    "name": "grid",
+    "distributed": 0.6959102937722937,
+    "patch": 0.5485051231175675,
+    "twist": 0.679084833077277,
+    "buckling": 0.6074068444763576
+  },
+  {
+    "panel": "RearCover",
+    "name": "outer",
+    "distributed": 0.8533250426444207,
+    "patch": 0.8988655046411412,
+    "twist": 0.9125017079825981,
+    "buckling": 0.861195818879466
+  },
+  {
+    "panel": "RearCover",
+    "name": "top",
+    "distributed": 0.9543337741202781,
+    "patch": 0.9706875601146252,
+    "twist": 0.7609484554992417,
+    "buckling": 0.9103158523809239
+  },
+  {
+    "panel": "RearCover",
+    "name": "middle",
+    "distributed": 0.849378347358993,
+    "patch": 0.6430645370917549,
+    "twist": 0.9887821042647799,
+    "buckling": 0.7765512026078583
+  },
+  {
+    "panel": "PowerCover",
+    "name": "control",
+    "distributed": 1.0,
+    "patch": 1.0,
+    "twist": 1.0,
+    "payload": 1.0,
+    "buckling": 1.0
+  },
+  {
+    "panel": "PowerCover",
+    "name": "grid",
+    "distributed": 0.6740064548932613,
+    "patch": 0.5961616961134585,
+    "twist": 0.7392718075104137,
+    "payload": 0.6883651890519371,
+    "buckling": 0.5546720982641377
+  },
+  {
+    "panel": "PowerCover",
+    "name": "side",
+    "distributed": 0.933067212337422,
+    "patch": 0.9580602513358663,
+    "twist": 0.9528005237884952,
+    "payload": 0.9652766328371755,
+    "buckling": 0.9075365122804423
+  },
+  {
+    "panel": "PowerCover",
+    "name": "right",
+    "distributed": 0.8343126455951644,
+    "patch": 0.8328118792897653,
+    "twist": 0.8955018398369016,
+    "payload": 0.8622872969721793,
+    "buckling": 0.7579975809758561
+  },
+  {
+    "panel": "PowerCover",
+    "name": "upper",
+    "distributed": 0.9062733889812098,
+    "patch": 0.8994978588563862,
+    "twist": 0.925788309341156,
+    "payload": 0.954613680951013,
+    "buckling": 0.8350725880951181
+  },
+  {
+    "panel": "PowerCover",
+    "name": "bottom",
+    "distributed": 0.9122556802636342,
+    "patch": 0.8997515262216199,
+    "twist": 0.9605568530772176,
+    "payload": 0.8824084498424858,
+    "buckling": 0.8321117450960874
+  },
+  {
+    "panel": "PowerCover",
+    "name": "outer",
+    "distributed": 0.8602300476631942,
+    "patch": 0.9034328444665763,
+    "twist": 0.8511952683510899,
+    "payload": 0.9042641011871063,
+    "buckling": 0.8321717778532021
+  }
+]

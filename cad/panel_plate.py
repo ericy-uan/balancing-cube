@@ -78,9 +78,9 @@ def design(key,x,y,depths,areas=AREAS):
             rim[(inside<=0)&(inside>-.84)]=np.maximum(rim[(inside<=0)&(inside>-.84)],depth)
     return t,rim,zones
 
-def laminate(t,wall,rim,top=5,core=.15):
+def laminate(t,wall,rim,top=5,core=.15,bottom=3):
     """Outer face at z=0. Integrate skin and smeared core about their elastic centroid."""
-    a=np.minimum(t,.6)
+    a=np.minimum(t,.2*bottom)
     b=np.maximum(a,t-np.maximum(.2*top,rim))
     f=np.where(wall<=.84,1.,core)
     A=t-(1-f)*(b-a)
@@ -90,12 +90,12 @@ def laminate(t,wall,rim,top=5,core=.15):
     assert (I>0).all() and (shear>0).all()
     return I,shear,np.maximum(c,t-c)
 
-def solve(key,n,depths,*,top=5,core=.15,modulus=E,shear=G,support='screws',buckling=True,areas=AREAS):
+def solve(key,n,depths,*,top=5,core=.15,bottom=3,modulus=E,shear=G,support='screws',buckling=True,areas=AREAS):
     h=132/n
     u,v,cells,x,y,wall=domain(key,n)
     if key:
         t,rim,zones=design(key,x,y,depths,areas)
-        I,A,c=laminate(t,wall,rim,top,core)
+        I,A,c=laminate(t,wall,rim,top,core,bottom)
         fixed=np.minimum.reduce([np.hypot(u-a,v-b) for a,b in corners])<=3.35
         if support=='ledge':
             fixed|=(np.maximum(abs(u),abs(v))>=62.8)|(np.minimum(abs(u),abs(v))>=54)
