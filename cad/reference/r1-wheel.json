@@ -1,0 +1,50 @@
+{
+  "workspace": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/2d8e513380ed0aa8d62a671a/e/18bad0e519749e0b5fe12325",
+  "element": "02 | Flywheel · 6061-T6",
+  "featureStudio": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/2d8e513380ed0aa8d62a671a/e/2a1ed7239e09f932afd8b48f",
+  "featureId": "Fwssca8LyeYly3h_2",
+  "featureType": "bcLens",
+  "sourceMicroversion": "33a732ef39b3b7b5fe887896",
+  "upstream_features": 10,
+  "can_suppress": true,
+  "partId": "JHD",
+  "partNumber": "BC-Rotor-R1",
+  "nominal_dimensions_mm": {
+    "count": 5,
+    "ri": 40.25,
+    "wa": 6.8,
+    "ta": 2.7,
+    "wb": 11.25,
+    "tb": 4.4,
+    "hubR": 0.85,
+    "rimR": 1.6
+  },
+  "status": "OK",
+  "material": "Aluminium 6061-T6 | candidate",
+  "density_kg_m3": 2700,
+  "volume_mm3": 31358.547803172074,
+  "mass_g": 84.6680790685646,
+  "mass_range_g": [
+    84.57589563999586,
+    84.76026249713337
+  ],
+  "centre_mm": [
+    0.000290308322492117,
+    -0.0006627857482666522,
+    64.64739476158324
+  ],
+  "J_kgm2": 0.00014837387646067312,
+  "specific_mm2": 1752.418126086447,
+  "kernel_test_volume_mm3": 31357.18763954728,
+  "uninstalled_RFCD_volume_mm3": 24394.579074579047,
+  "assembly_before_panel_work": {
+    "kg": 2.19894881002221,
+    "missing_mass": 0,
+    "original_instance_and_feature_ids_preserved": true,
+    "drive_mate_features": 28,
+    "drive_revolute_features": 1,
+    "drive_occurrences": 3,
+    "top_mate_features": 53
+  },
+  "note": "Onshape massproperties v17 defaults give an approximate value and bounds. The sub-micron transverse deviation is within integration error. V1 E626S and all original PLA panels remain at this intermediate checkpoint."
+}
