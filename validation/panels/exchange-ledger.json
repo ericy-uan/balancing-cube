@@ -1,0 +1,30 @@
+{
+  "baseline_solid_CAD_g": 2208.505048650059,
+  "R1_solid_CAD_g": 2155.9494017252914,
+  "print_counts": {
+    "Frame": 1,
+    "Carrier": 3,
+    "LogicCover": 1,
+    "RearCover": 1,
+    "PowerCover": 1,
+    "Tray": 1,
+    "Cradle": 1,
+    "Deck": 1
+  },
+  "baseline_bulk_prints_g": 592.0518447,
+  "R1_bulk_prints_g": 549.0613797999999,
+  "bulk_pack_reference_g": 337.0,
+  "R1_minus_baseline_wheels_g": -9.565182000000007,
+  "user_print_slice_g": 145,
+  "user_Tattu_1050_nominal_g": 186,
+  "pilot_three_stock_g": 53.8541259765625,
+  "pilot_three_stock_profile_R1_geometry_g": 53.41311454772949,
+  "pilot_three_four_layer_control_g": 49.80040645599365,
+  "pilot_three_four_layer_R1_g": 49.623820304870605,
+  "pilot_geometry_only_four_layer_delta_g": -0.17658615112304688,
+  "baseline_with_user_inputs_g": 1610.453203950059,
+  "R1_hold_print_total_g": 1600.8880219252915,
+  "R1_illustrative_same_profile_delta_g": 1600.4470104964585,
+  "R1_illustrative_process_and_geometry_delta_g": 1596.6577162535996,
+  "assumption": "145 g covers these ten parts. Only apply the paired pilot change if comparing like settings. 186 g replaces the pack mass only."
+}
