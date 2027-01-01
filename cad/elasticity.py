@@ -2,7 +2,9 @@
 import numpy as np
 from skfem import Basis, ElementTetP1, ElementVector, MeshTet
 from skfem.models.elasticity import lame_parameters, linear_elasticity
-from scipy.sparse.linalg import spsolve
+from scipy.sparse.linalg import splu, eigsh, LinearOperator
+from skfem import BilinearForm
+from skfem.helpers import dot
 from tets import volumes_mm3
 
 def consistent(points, cells, force):
@@ -14,7 +16,11 @@ def consistent(points, cells, force):
     np.add.at(f,cells.ravel(),nodal.reshape(-1,3))
     return f
 
-def solve(x,t,clamp,forces,E,nu=.33):
+@BilinearForm
+def vector_mass(u,v,w):
+    return dot(u,v)
+
+def solve(x,t,clamp,forces,E,nu=.33,*,modal=None,rho=None):
     assert len(x)==len(clamp) and 3<=np.sum(clamp)<len(x)
     L,M=lame_parameters(E,nu)
     space=Basis(MeshTet(np.ascontiguousarray(x.T),np.ascontiguousarray(t.T)),ElementVector(ElementTetP1()))
@@ -25,7 +31,18 @@ def solve(x,t,clamp,forces,E,nu=.33):
         load[dofs,i]=f
     free=dofs[~clamp].ravel()
     solution=np.zeros_like(load)
-    solution[free]=spsolve(K[free,:][:,free].tocsc(),load[free,:]).reshape(len(free),-1)
+    k=K[free,:][:,free].tocsc()
+    lu=splu(k,permc_spec='MMD_AT_PLUS_A')
+    solution[free]=lu.solve(load[free,:]).reshape(len(free),-1)
+    if modal is not None:
+        # Undamped, zero-speed modes at the same clamp. Share the static factorisation.
+        m=rho*vector_mass.assemble(space)[free,:][:,free].tocsc()
+        inverse=LinearOperator(k.shape,matvec=lu.solve,matmat=lu.solve,dtype=float)
+        val,vec=eigsh(k,k=4,M=m,OPinv=inverse,sigma=0,which='LM',tol=1.e-7,
+                      v0=np.random.default_rng(17).standard_normal(k.shape[0]))
+        assert min(val)>0
+        assert np.all(np.linalg.norm(k@vec-(m@vec)*val,axis=0)<1.e-5*np.linalg.norm(k@vec,axis=0))
+        modal.extend(np.sqrt(val)/(2*np.pi))
     residual=K@solution-load
     assert np.isfinite(solution).all()
     assert np.max(np.linalg.norm(residual[free],axis=0)/np.linalg.norm(load,axis=0))<1.e-6
