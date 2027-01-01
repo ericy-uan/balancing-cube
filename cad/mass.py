@@ -13,6 +13,17 @@ def shift(r):
 def props(key):
     p=PARTS[key]
     s=solid(key)
+    if isinstance(p.solid,cq.Shape):
+        # Adaptive integration is important on the revised lofts and rolling-ball blends.
+        from OCP.BRepGProp import BRepGProp
+        from OCP.GProp import GProp_GProps
+        props3=GProp_GProps()
+        err=BRepGProp.VolumeProperties_s(s.wrapped,props3,1.e-8,True,False)
+        assert err<1.e-6 and p.mass is None
+        rho=MATERIALS[p.mat][1]*1.e-6
+        tensor=props3.MatrixOfInertia()
+        I=np.array([[tensor.Value(i+1,j+1) for j in range(3)] for i in range(3)])
+        return props3.Mass()*rho,np.array(props3.CentreOfMass().Coord())*.001,I*rho*1.e-6
     vol=s.Volume()
     mass=p.mass/1000 if p.mass is not None else vol*MATERIALS[p.mat][1]*1e-6
     com=np.array(s.Center().toTuple())*.001

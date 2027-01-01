@@ -214,6 +214,8 @@ def fs_file(parts,test=False):
 def brep(g):
     """Independently evaluate the feature primitives with OpenCascade."""
     import cadquery as cq
+    if isinstance(g,cq.Shape):
+        return g
     k,*a=g
     if k in ('U','D'):
         shapes=[brep(t) for t in a]
