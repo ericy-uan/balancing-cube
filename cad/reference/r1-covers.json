@@ -43,5 +43,50 @@
         38
       ]
     ]
+  },
+  {
+    "key": "RearCover",
+    "partId": "RKFD",
+    "name": "ribbed rear panel",
+    "featureId": "F7CmZTuMyK0qGLC_4",
+    "sourceMicroversion": "454fdf7b7154dc8df31a83ed",
+    "state": "OK",
+    "workspace": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/2d8e513380ed0aa8d62a671a/e/e9940414f36c759a1e11f5d1",
+    "microversion": "https://cad.onshape.com/documents/c01e48482e4472887532f473/m/454fdf7b7154dc8df31a83ed/e/e9940414f36c759a1e11f5d1",
+    "upstream_volume_mm3": 46819.631277,
+    "volume_mm3": 45321.87129420588,
+    "density_g_cm3": 0.99,
+    "solid_g": 44.868652581263824,
+    "material": "ASA Aero | raw filament reference",
+    "partNumber": "BC-Rear-R1",
+    "depth_mm": 1.8,
+    "corner_mm": 3,
+    "floor_blend_mm": 0.8,
+    "cell_bounds_mm": [
+      [
+        24,
+        -14,
+        44,
+        -3
+      ],
+      [
+        24,
+        3,
+        44,
+        14
+      ],
+      [
+        -44,
+        -14,
+        -24,
+        -3
+      ],
+      [
+        -44,
+        3,
+        -24,
+        14
+      ]
+    ]
   }
 ]
