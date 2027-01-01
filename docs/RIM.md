@@ -2,6 +2,45 @@
 
 This is a comparative CAD and linear-elasticity study. Manufacturing release, operating speed, fatigue life, retention and containment remain open.
 
+## R1 selection
+
+[Native wheel](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/2d8e513380ed0aa8d62a671a/e/18bad0e519749e0b5fe12325) · [Feature Studio 09](https://cad.onshape.com/documents/c01e48482e4472887532f473/w/2d8e513380ed0aa8d62a671a/e/2a1ed7239e09f932afd8b48f) · [STEP](../exports/R1/BC-Rotor-R1.step) · [Independent STEP audit](../validation/rim/step-check.json)
+
+Select **five stout spokes at 72°**, Ri 40.25, for supplier review. At the installed OD the nominal CAD result is 84.665 g, J = 148.3705 × 10⁻⁶ kg·m², J/m = 1,752.45 mm². Relative to JHD, that saves 3.190 g per wheel and 9.57 g across the cube, increases absolute inertia 1.15% and specific inertia 4.96%. The rim accounts for 79.1% of wheel mass. The nominal free-section width increases by 0.20 mm per mm and thickness increases by 1.7/22.25 mm per mm. At X30, w = 9.000, t = 3.54045 and the centre is 3.24157 above the mounting face. Minimum nominal nose radius exceeds 0.53 mm. The STEP controls each fillet.
+
+These are selected representatives of the [full sweep](../validation/rim/sweep.csv). The [fixed-section comparison](../validation/rim/count.csv) isolates count alone. This table compares actual alternatives at a common 0.58 mm web target, including both existing solids. Values of J are in 10⁻⁶ kg·m². Stress is centrifugal only at 6,063.75 rpm. Axial motion is the roll sensitivity at one rad/s for this speed. Air is the free-stream proxy at 5,250 rpm.
+
+| Model | g | J | J/m mm² | MPa | N·m/rad | Hz | µm | Coupon index | W per Cd |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| JHD | 87.85 | 146.69 | 1669.7 | 4.92 | 155702 | 1539 | 0.71 | 0.054 | 1.070 |
+| RFCD | 65.87 | 107.30 | 1629.0 | 6.71 | 10846 | 1039 | 1.51 | 0.152 | 1.317 |
+| light3-R39.75 | 83.31 | 148.53 | 1783.0 | 6.56 | 8383 | 649 | 3.80 | 0.255 | 0.537 |
+| stout4-R40.25 | 83.25 | 146.88 | 1764.4 | 7.50 | 20037 | 964 | 1.72 | 0.143 | 0.953 |
+| stout5-R40.25 | 84.66 | 148.37 | 1752.4 | 7.88 | 26550 | 1075 | 1.42 | 0.134 | 1.192 |
+| medium6-R40.25 | 84.30 | 147.96 | 1755.2 | 9.03 | 23929 | 1017 | 1.57 | 0.154 | 1.264 |
+| light8-R40.25 | 84.90 | 148.54 | 1749.6 | 8.72 | 24342 | 1015 | 1.57 | 0.147 | 1.511 |
+
+- Three spokes win specific inertia within the first mass constraint. Three light spokes lose 31% of first frequency relative to the six-spoke rectangular control at 1.7 mm and roughly 37% on the locally refined mesh. Their torque response and gyro deflection are the least favorable in the table. Four stout spokes improve this substantially, but still deflect more and give a lower first frequency than RFCD.
+- Use RFCD as a comparison for the first frequency, gyro compliance and torsional stiffness. It is an early design reference, not a required safety margin. The lighter five-spoke Tall alternative saves another 0.747 g and adds 0.24% specific inertia. It only exceeds the fine RFCD mode by 0.6%. The chosen section increases torsional stiffness by 14.9% over Tall and reduces roll displacement by 5.3% for the 0.42 mm comparison. It also gives a larger hub cross-section and lower comparative fatigue index. This is a multi-objective judgment.
+- The six-spoke Deep variant gains only 0.18% specific inertia relative to the selected five, with 23% less fine-grid torsional stiffness, greater projected windage and a higher fatigue index. Six Oval and Stout give higher first frequencies at a specific inertia penalty. Eight increases the number of roots, cutter passes and exposed sections. The 8-light frequency is below the selected 5-stout despite the additional spokes. The original JHD remains much stiffer. Keep that option if supplier review disfavors the loft.
+- JHD windage proxy is 1.070 W per unit Cd. R1 is 1.192. R1 needs Cd below 89.8% of JHD to improve this pressure term. No measured Cd is assumed. The R1 stack weighs 110.69 g, J ≈ 151.60 × 10⁻⁶ kg·m², 1g bending moment about the motor face ≈ 11.91 N·mm, versus 12.15 originally. At 5,250 rpm it carries 22.91 J, 0.08334 N·m·s and 0.170 N from the simplified residual. At 6,063.75 rpm the model predicts 30.56 J and 0.226 N per stack. All bearing and containment checks remain open.
+
+### Native and independent validation
+
+In the branch, the new feature appends to the ten earlier operations. R1 retains part JHD, all original instance and mate IDs, the unused RFCD, and an unchanged original assembly in Main. All three sweeps preserve 3.50 mm radial, 2.00 mm front, 0.50 mm rear and 0.39 mm motor head gaps. The 150 mm box stays fixed. The complete Ø41 pad including holes and all original material outside radius 42 compare at 0 mm³ symmetric difference. The continuous sweep bound encloses the moving hardware regardless of angle. No tolerance, wear or thermal clearance is inferred.
+
+Native mass-properties estimate 84.6681 g with a reported numerical range of 84.5759–84.7603 g. The [AP242 integration](../validation/rim/step-check.json) gives 84.66584 g and 148.37218 × 10⁻⁶ kg·m². An 800-ray survey covers five stations on five spokes at 32 directions each. The profile and reflection discrepancies are below 0.000001 mm at those stations. The original adaptive quadrature on reimport wandered radially by 8.9 µm with changes in sign when the tolerance varied. Knot-split Gauss–Kronrod gave 0.111 µm. Independent triangulation at 0.015, 0.004, 0.001 and 0.00025 mm chord targets gave approximately 0.138, 0.125, 0.063 and 0.022 µm. This behavior indicates numerical uncertainty. Keep the 0.1 µm internal comparison for locally built solids and use 1 µm to check consistency of the trimmed STEP and native estimate. Neither tests physical balance.
+
+### Actual exported solid, load sensitivity
+
+[Native STEP solves](../validation/rim/elastic-onshape.csv) repeat the model using the Onshape file. It has trim edges down to 0.0000053 mm. Only the meshing copy is stitched. At a 0.58 mm web target, increasing that tolerance from 0.0002 to 0.003 mm improves the minimum signed inverse condition number from 0.00174 to 0.15042. The first mode changes 0.06%, the speed-case stress bound 1.15%. The 0.42 mm web, 0.003 mm stitch mesh has 80,410 nodes, 350,583 tetrahedra, minimum quality 0.152 and median 0.806. It gives 25,986 N·m/rad, a 23.72 µrad angular deflection under the separate launch torque, and 1.56 µm in-plane and 3.79 µm axial rim motion from centrifugal loading. In the same mesh, typical-yield divided by worst modeled bound is 15.52, and the coupon index is 0.159. These ratios exclude stress raisers from actual tool marks, bearing compliance, screw contact and preload, as well as resonant response.
+
+| Scenario | Continuous | Rated | No load | Launch | Speed sensitivity | 10g axial |
+|---|---:|---:|---:|---:|---:|---:|
+| Stress bound, MPa | 3.22 | 6.47 | 8.21 | 3.49 | 17.78 | 1.64 |
+
+Changing from 0.58 to 0.42 mm on the export shifted the speed-case stress bound from 14.17 to 17.78 MPa. Report the mesh sensitivity, do not use these peaks as converged allowables. First four modes are 1,043, 1,043, 1,603 and 2,113 Hz. The 5× passage at the upper speed scenario is 505.31 Hz. Its second harmonic, 1,010.63 Hz, lies just 3.1% below the first fixed-pad mode. This separation is comparable to the frequency change under refinement. A commissioned review must establish excitation, support and gyroscopic effects before setting an operating band. There is no clearance to operate.
+
 ## Reference selection
 
 [Main at the design fork](https://cad.onshape.com/documents/c01e48482e4472887532f473/v/5c96bb01815f7e0e6747c628/e/18bad0e519749e0b5fe12325) contains two different solids. The 80 drive subassembly inserts JHD. Its 87.8542 g mass, 146.6901 × 10⁻⁶ kg·m² polar inertia and 1,669.70 mm² specific inertia set the reference. RFCD is a separate native sketch and four extrusions with an outer chamfer. It has six parallel-sided rectangular spokes, Ø99 OD, an 8 mm rim with 0.30 mm outside chamfers and a 6.5 mm pad without countersinks. Its mass of 65.8654 g and inertia of 107.2956 × 10⁻⁶ kg·m² assume 6061-T6 for comparison. Main assigns it no material. [Both reconstructions](../cad/reference/wheel-controls.json) agree with [measured Main volumes](../cad/reference/main-2027-01-01.json) within 0.0001 mm³.
