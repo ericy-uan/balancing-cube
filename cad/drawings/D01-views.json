@@ -29,6 +29,40 @@
         148,
         106
       ]
+    },
+    {
+      "type": "TopLevel",
+      "label": "isometric",
+      "id": "7b5eddf4b4b3b33455b7fa45",
+      "logicalId": "h:10000102",
+      "orientation": "isometric",
+      "scale": "3:2",
+      "position_mm": [
+        375,
+        292
+      ]
+    },
+    {
+      "type": "Section",
+      "label": "mounts",
+      "id": "88836e2c7a8e66f2da837265",
+      "logicalId": "h:10000108",
+      "parent": "4a11fb4b804db706fb8d451e",
+      "centres_mm": [
+        [
+          -15.5,
+          0
+        ],
+        [
+          15.5,
+          0
+        ]
+      ],
+      "scale": "2:1",
+      "position_mm": [
+        424,
+        166
+      ]
     }
   ]
 }
