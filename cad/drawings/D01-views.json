@@ -1,0 +1,34 @@
+{
+  "drawing": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/2d8e513380ed0aa8d62a671a/e/39cf42916a3ad7e277472ae9",
+  "elementId": "39cf42916a3ad7e277472ae9",
+  "source": "https://cad.onshape.com/documents/c01e48482e4472887532f473/v/186cfa577540840832d893ba/e/18bad0e519749e0b5fe12325",
+  "partId": "JHD",
+  "reference": "BC-Rotor-R1",
+  "schema": "https://github.com/onshape-public/onshapedrawingjson/tree/519bb206c87f7dfd9bd56481f28dc35cead79082",
+  "sheet1": [
+    {
+      "type": "TopLevel",
+      "label": "face",
+      "id": "4a11fb4b804db706fb8d451e",
+      "logicalId": "h:100000F0",
+      "orientation": "top",
+      "scale": "2:1",
+      "position_mm": [
+        148,
+        256
+      ]
+    },
+    {
+      "type": "TopLevel",
+      "label": "edge",
+      "id": "1b003015632713151739740f",
+      "logicalId": "h:100000FB",
+      "orientation": "front",
+      "scale": "2:1",
+      "position_mm": [
+        148,
+        106
+      ]
+    }
+  ]
+}
