@@ -1,0 +1,78 @@
+{
+  "onshape_version": "https://cad.onshape.com/documents/c01e48482e4472887532f473/v/5c96bb01815f7e0e6747c628/e/a2084b790cf7301ee7638760",
+  "workspace": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/2d8e513380ed0aa8d62a671a/e/a2084b790cf7301ee7638760",
+  "microversion": "029e8e18fee1b81e67977139",
+  "assembly": {
+    "kg": 2.208507284238428,
+    "com_mm": [
+      1.3157287107329254,
+      3.884477354834901,
+      -0.9515387892327032
+    ],
+    "missing_mass": 0,
+    "drive_instances": 3,
+    "drive_wheel_part_id": "JHD",
+    "top_level_mates": 53,
+    "drive_mates": 28
+  },
+  "wheel_studio": {
+    "JHD": {
+      "installed": true,
+      "volume_mm3": 32538.6063483842,
+      "material": "Aluminium 6061-T6 | candidate",
+      "mass_g": 87.85423714063734,
+      "centroid_z_mm": 64.51018798168091,
+      "Izz_kg_m2": 0.00014669013563211453,
+      "OD_mm": 100,
+      "axial_mm": [
+        60.5,
+        69.5
+      ],
+      "rim_ID_mm": 84,
+      "outer_chamfer_mm": 0.5,
+      "mounting": "6 x 3.4 on PCD 31, 6.50 x 90 deg countersinks, bore 24.2, pad 41 x 5"
+    },
+    "RFCD": {
+      "installed": false,
+      "volume_mm3": 24394.579074579055,
+      "material": null,
+      "OD_mm": 99,
+      "axial_mm": [
+        -5,
+        4
+      ],
+      "rim_ID_mm": 84,
+      "outer_chamfer_mm": 0.3,
+      "mounting": "6 x 3.4 on PCD 31, no countersink, bore 24.2, pad 41 x 6.5"
+    }
+  },
+  "panel_studio": {
+    "JHD": {
+      "key": "Window",
+      "volume_mm3": 51879.05012030801,
+      "mass_g": 62.254860144369616,
+      "material": "Polycarbonate | guard candidate"
+    },
+    "R2BD": {
+      "key": "LogicCover",
+      "volume_mm3": 49621.40411701418,
+      "mass_g": 61.530541105097576
+    },
+    "RKFD": {
+      "key": "RearCover",
+      "volume_mm3": 46819.6312772524,
+      "mass_g": 58.05634278379297
+    },
+    "RdJD": {
+      "key": "PowerCover",
+      "volume_mm3": 58403.02156768346,
+      "mass_g": 72.41974674392749
+    }
+  },
+  "service_material": "PLA | bulk reference",
+  "user_reference": {
+    "sliced_printed_set_g": 145,
+    "tattu_1050mAh_nominal_g": 186
+  },
+  "method": "Onshape v17 feature, bodydetails, part, massproperties and assembly queries on Main at the version above. Panel JHD is a separate guard and out of scope. Assembly mass includes overrides."
+}
