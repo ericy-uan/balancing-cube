@@ -1,0 +1,98 @@
+[
+  {
+    "panel": "LogicCover",
+    "tag": "d10",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "0",
+      "curr_bed_type": "High Temp Plate"
+    },
+    "part_g": 17.154647827148438,
+    "plate_g": 17.154647827148438,
+    "plate_seconds": 6263.37158203125,
+    "warning": "",
+    "bridge_seconds": 881.3408813476562
+  },
+  {
+    "panel": "RearCover",
+    "tag": "d10",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "0",
+      "curr_bed_type": "High Temp Plate"
+    },
+    "part_g": 16.845441818237305,
+    "plate_g": 16.845441818237305,
+    "plate_seconds": 6385.15087890625,
+    "warning": "",
+    "bridge_seconds": 841.1109619140625
+  },
+  {
+    "panel": "PowerCover",
+    "tag": "d10",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "0",
+      "curr_bed_type": "High Temp Plate"
+    },
+    "part_g": 21.18956756591797,
+    "plate_g": 21.18956756591797,
+    "plate_seconds": 7688.11279296875,
+    "warning": "It seems object panel.stl has floating cantilever. Please re-orient the object or enable support generation.",
+    "bridge_seconds": 969.619873046875
+  }
+]
