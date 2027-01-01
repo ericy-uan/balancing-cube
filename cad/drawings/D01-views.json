@@ -64,5 +64,22 @@
         166
       ]
     }
+  ],
+  "purpose": "Design review only. Proposed tolerances require CNC supplier and engineering confirmation.",
+  "dimensions": [
+    {
+      "label": "Outside diameter",
+      "type": "Diametric",
+      "id": "h:10000114",
+      "nominal": 100,
+      "proposed_symmetric_tolerance_mm": 0.05
+    },
+    {
+      "label": "Stack thickness",
+      "type": "PointToPoint",
+      "id": "h:10000129",
+      "nominal": 9,
+      "proposed_symmetric_tolerance_mm": 0.03
+    }
   ]
 }
