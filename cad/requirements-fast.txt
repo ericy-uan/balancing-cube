@@ -1,0 +1,6 @@
+# Optional accelerated direct solver for the wheel sweep
+-r requirements.txt
+pypardiso==0.4.7
+mkl==2026.3.0
+intel-openmp==2026.3.1
+tbb==2023.3.0

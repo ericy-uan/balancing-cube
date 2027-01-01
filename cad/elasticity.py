@@ -1,4 +1,5 @@
 """Static linear elastic screening of a single STEP solid. SI inside the solver."""
+import os
 import numpy as np
 from skfem import Basis, ElementTetP1, ElementVector, MeshTet
 from skfem.models.elasticity import lame_parameters, linear_elasticity
@@ -32,17 +33,28 @@ def solve(x,t,clamp,forces,E,nu=.33,*,modal=None,rho=None):
     free=dofs[~clamp].ravel()
     solution=np.zeros_like(load)
     k=K[free,:][:,free].tocsc()
-    lu=splu(k,permc_spec='MMD_AT_PLUS_A')
-    solution[free]=lu.solve(load[free,:]).reshape(len(free),-1)
+    fast=os.environ.get('BC_SOLVER')=='pardiso'
+    if fast:
+        from pypardiso import PyPardisoSolver
+        solver=PyPardisoSolver()
+        matrix=k.tocsr()
+        solver.factorize(matrix)
+        def inverse_solve(b):
+            return solver.solve(matrix,b)
+    else:
+        inverse_solve=splu(k,permc_spec='MMD_AT_PLUS_A').solve
+    solution[free]=inverse_solve(load[free,:]).reshape(len(free),-1)
     if modal is not None:
         # Undamped, zero-speed modes at the same clamp. Share the static factorisation.
         m=rho*vector_mass.assemble(space)[free,:][:,free].tocsc()
-        inverse=LinearOperator(k.shape,matvec=lu.solve,matmat=lu.solve,dtype=float)
+        inverse=LinearOperator(k.shape,matvec=inverse_solve,matmat=inverse_solve,dtype=float)
         val,vec=eigsh(k,k=4,M=m,OPinv=inverse,sigma=0,which='LM',tol=1.e-7,
                       v0=np.random.default_rng(17).standard_normal(k.shape[0]))
         assert min(val)>0
         assert np.all(np.linalg.norm(k@vec-(m@vec)*val,axis=0)<1.e-5*np.linalg.norm(k@vec,axis=0))
         modal.extend(np.sqrt(val)/(2*np.pi))
+    if fast:
+        solver.free_memory(everything=True)
     residual=K@solution-load
     assert np.isfinite(solution).all()
     assert np.max(np.linalg.norm(residual[free],axis=0)/np.linalg.norm(load,axis=0))<1.e-6
