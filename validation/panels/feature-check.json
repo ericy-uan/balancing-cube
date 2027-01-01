@@ -1,0 +1,26 @@
+[
+  {
+    "cover": "Logic",
+    "libraryVersion": 3149,
+    "isolatedInput_mm3": 49621.40411701417,
+    "isolatedUpdate_mm3": 48151.34537256426,
+    "openCascade_mm3": 48151.34537256445,
+    "notices": []
+  },
+  {
+    "cover": "Rear",
+    "libraryVersion": 3149,
+    "isolatedInput_mm3": 46819.63127725239,
+    "isolatedUpdate_mm3": 45321.87129420587,
+    "openCascade_mm3": 45321.87129420618,
+    "notices": []
+  },
+  {
+    "cover": "Power",
+    "libraryVersion": 3149,
+    "isolatedInput_mm3": 58403.02156768348,
+    "isolatedUpdate_mm3": 57048.16282323356,
+    "openCascade_mm3": 57048.162823233724,
+    "notices": []
+  }
+]
