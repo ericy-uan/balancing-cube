@@ -80,6 +80,64 @@
       "id": "h:10000129",
       "nominal": 9,
       "proposed_symmetric_tolerance_mm": 0.03
+    },
+    {
+      "label": "Rim ID",
+      "nominal": 80.5,
+      "id": "h:10000149",
+      "type": "Diametric",
+      "proposed_symmetric_tolerance_mm": 0.05
+    },
+    {
+      "label": "6 holes",
+      "nominal": 3.4,
+      "id": "h:1000015A",
+      "type": "Diametric"
+    },
+    {
+      "label": "Countersink major",
+      "nominal": 6.5,
+      "id": "h:1000016C",
+      "type": "Diametric"
+    },
+    {
+      "label": "Pitch diameter",
+      "nominal": 31,
+      "id": "h:1000017E",
+      "type": "PointToPoint"
+    },
+    {
+      "label": "Pilot clearance",
+      "nominal": 24.2,
+      "id": "h:10000193",
+      "type": "PointToPoint"
+    },
+    {
+      "label": "Pad diameter",
+      "nominal": 41,
+      "id": "h:100001AA",
+      "type": "PointToPoint"
+    },
+    {
+      "label": "Pad height",
+      "nominal": 5,
+      "id": "h:100001BF",
+      "type": "PointToPoint"
+    }
+  ],
+  "sheet2": [
+    {
+      "type": "TopLevel",
+      "label": "indexed face",
+      "id": "1983bcc2940ef5d660553a82",
+      "logicalId": "h:10000240",
+      "orientation": "top",
+      "rotation": -30,
+      "scale": "2:1",
+      "position_mm": [
+        146,
+        249
+      ]
     }
   ]
 }
