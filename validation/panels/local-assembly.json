@@ -1,0 +1,355 @@
+{
+  "count": 138,
+  "box": [
+    [
+      -75.0,
+      -75.0,
+      -75.0
+    ],
+    [
+      75.0,
+      75.0,
+      75.0
+    ]
+  ],
+  "candidates": 473,
+  "interferences": [],
+  "panels": {
+    "LogicCover": {
+      "unchanged_box_mm": [
+        [
+          -74.5,
+          -66.0,
+          -66.0
+        ],
+        [
+          -71.5,
+          66.0,
+          66.0
+        ]
+      ],
+      "original_mm3": 49621.40411701433,
+      "updated_mm3": 48151.34537256445,
+      "symmetric_difference_to_design_mm3": 0,
+      "added_mm3": 0,
+      "holes": 8,
+      "connectors": 10,
+      "removed": [
+        {
+          "bounds_mm": [
+            [
+              46.0,
+              20.0,
+              1.2
+            ],
+            [
+              58.0,
+              38.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 367.51468611248083
+        },
+        {
+          "bounds_mm": [
+            [
+              24.0,
+              20.0,
+              1.2
+            ],
+            [
+              36.0,
+              38.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 367.51468611247896
+        },
+        {
+          "bounds_mm": [
+            [
+              -36.0,
+              20.0,
+              1.2
+            ],
+            [
+              -24.0,
+              38.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 367.51468611247674
+        },
+        {
+          "bounds_mm": [
+            [
+              -58.0,
+              20.0,
+              1.2
+            ],
+            [
+              -46.0,
+              38.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 367.5146861124762
+        }
+      ]
+    },
+    "RearCover": {
+      "unchanged_box_mm": [
+        [
+          -66.0,
+          -74.5,
+          -66.0
+        ],
+        [
+          66.0,
+          -71.5,
+          66.0
+        ]
+      ],
+      "original_mm3": 46819.6312772526,
+      "updated_mm3": 45321.87129420618,
+      "symmetric_difference_to_design_mm3": 0,
+      "added_mm3": 0,
+      "holes": 4,
+      "connectors": 5,
+      "removed": [
+        {
+          "bounds_mm": [
+            [
+              -44.0,
+              -14.0,
+              1.2
+            ],
+            [
+              -24.0,
+              -3.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 374.4399957616285
+        },
+        {
+          "bounds_mm": [
+            [
+              24.0,
+              -14.0,
+              1.2
+            ],
+            [
+              44.0,
+              -3.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 374.43999576162486
+        },
+        {
+          "bounds_mm": [
+            [
+              -44.0,
+              3.0,
+              1.2
+            ],
+            [
+              -24.0,
+              14.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 374.43999576163077
+        },
+        {
+          "bounds_mm": [
+            [
+              24.0,
+              3.0,
+              1.2
+            ],
+            [
+              44.0,
+              14.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 374.43999576162827
+        }
+      ]
+    },
+    "PowerCover": {
+      "unchanged_box_mm": [
+        [
+          -66.0,
+          -66.0,
+          -74.5
+        ],
+        [
+          66.0,
+          66.0,
+          -43.0
+        ]
+      ],
+      "original_mm3": 58403.02156768355,
+      "updated_mm3": 57048.162823233724,
+      "symmetric_difference_to_design_mm3": 0,
+      "added_mm3": 0,
+      "holes": 12,
+      "connectors": 14,
+      "removed": [
+        {
+          "bounds_mm": [
+            [
+              40.0,
+              -46.0,
+              1.2
+            ],
+            [
+              60.0,
+              -35.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 374.4399957616259
+        },
+        {
+          "bounds_mm": [
+            [
+              40.0,
+              -21.0,
+              1.2
+            ],
+            [
+              60.0,
+              -10.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 374.43999576162577
+        },
+        {
+          "bounds_mm": [
+            [
+              40.0,
+              20.0,
+              1.2
+            ],
+            [
+              60.0,
+              29.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 302.9893764633284
+        },
+        {
+          "bounds_mm": [
+            [
+              40.0,
+              35.0,
+              1.2
+            ],
+            [
+              60.0,
+              44.0,
+              3.0
+            ]
+          ],
+          "volume_mm3": 302.9893764633285
+        }
+      ]
+    }
+  },
+  "sweeps": {
+    "Z": {
+      "interferences": [],
+      "radial_mm": 3.5,
+      "outer_mm": 2.0,
+      "back_mm": 0.5,
+      "head_mm": 0.39
+    },
+    "X": {
+      "interferences": [],
+      "radial_mm": 3.5,
+      "outer_mm": 2.0,
+      "back_mm": 0.5,
+      "head_mm": 0.39
+    },
+    "Y": {
+      "interferences": [],
+      "radial_mm": 3.5,
+      "outer_mm": 2.0,
+      "back_mm": 0.5,
+      "head_mm": 0.39
+    }
+  },
+  "service": {
+    "external_driver_paths": 48,
+    "driver_diameter_mm": 4,
+    "driver_reach_mm": 25,
+    "assumptions": [
+      "Nominal rigid geometry. No position or manufacturing allowances.",
+      "Remove four corner screws before withdrawing each panel in listed order.",
+      "After rear access, assume all three motor looms and both board leads stowed clear.",
+      "Wire disconnection, human access and tool handle clearance remain unverified."
+    ],
+    "panel_paths": {
+      "RearCover": {
+        "direction": "-Y",
+        "travel_mm": 8.5,
+        "moving": [
+          "RearCover"
+        ],
+        "swept_boxes": 1
+      },
+      "LogicCover": {
+        "direction": "-X",
+        "travel_mm": 40.0,
+        "moving": [
+          "LogicCover",
+          "LogicCover bolt 05",
+          "LogicCover bolt 06",
+          "LogicCover bolt 07",
+          "LogicCover bolt 08",
+          "Tray",
+          "Board"
+        ],
+        "swept_boxes": 30
+      },
+      "PowerCover": {
+        "direction": "-Z",
+        "travel_mm": 74.4,
+        "moving": [
+          "PowerCover",
+          "PowerCover bolt 05",
+          "PowerCover bolt 06",
+          "PowerCover bolt 07",
+          "PowerCover bolt 08",
+          "PowerCover bolt 09",
+          "PowerCover bolt 10",
+          "PowerCover bolt 11",
+          "PowerCover bolt 12",
+          "Cradle",
+          "Battery",
+          "Webbing 1",
+          "Webbing 2",
+          "Switch",
+          "SwitchNut",
+          "Deck",
+          "Positive junction",
+          "Return junction",
+          "Holder",
+          "Fuse",
+          "Plug",
+          "Feed",
+          "Fused",
+          "Switched",
+          "Return"
+        ],
+        "swept_boxes": 82
+      }
+    }
+  }
+}
