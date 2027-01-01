@@ -60,5 +60,8 @@
     "material": "Polycarbonate | guard candidate",
     "volume_mm3": 51879.050120308006,
     "mass_g": 62.25486014436961
-  }
+  },
+  "geometryVersion": "https://cad.onshape.com/documents/c01e48482e4472887532f473/v/186cfa577540840832d893ba/e/a2084b790cf7301ee7638760",
+  "rotorVersion": "https://cad.onshape.com/documents/c01e48482e4472887532f473/v/186cfa577540840832d893ba/e/18bad0e519749e0b5fe12325",
+  "panelVersion": "https://cad.onshape.com/documents/c01e48482e4472887532f473/v/186cfa577540840832d893ba/e/e9940414f36c759a1e11f5d1"
 }
