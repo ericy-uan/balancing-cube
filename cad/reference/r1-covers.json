@@ -1,0 +1,47 @@
+[
+  {
+    "key": "LogicCover",
+    "partId": "R2BD",
+    "name": "ribbed instrument panel",
+    "featureId": "FyQtLhOQSTUpcvD_4",
+    "sourceMicroversion": "a96261ecf92b6926fe37192d",
+    "state": "OK",
+    "workspace": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/2d8e513380ed0aa8d62a671a/e/e9940414f36c759a1e11f5d1",
+    "microversion": "https://cad.onshape.com/documents/c01e48482e4472887532f473/m/a96261ecf92b6926fe37192d/e/e9940414f36c759a1e11f5d1",
+    "upstream_volume_mm3": 49621.404117,
+    "volume_mm3": 48151.34537256427,
+    "density_g_cm3": 0.99,
+    "solid_g": 47.669831918838625,
+    "material": "ASA Aero | raw filament reference",
+    "partNumber": "BC-Logic-R1",
+    "depth_mm": 1.8,
+    "corner_mm": 3,
+    "floor_blend_mm": 0.8,
+    "cell_bounds_mm": [
+      [
+        24,
+        20,
+        36,
+        38
+      ],
+      [
+        46,
+        20,
+        58,
+        38
+      ],
+      [
+        -36,
+        20,
+        -24,
+        38
+      ],
+      [
+        -58,
+        20,
+        -46,
+        38
+      ]
+    ]
+  }
+]
