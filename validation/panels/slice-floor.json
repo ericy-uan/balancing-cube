@@ -1,0 +1,1442 @@
+[
+  {
+    "d": 1.4,
+    "layout": "stock",
+    "panel": "LogicCover",
+    "tag": "floor14-stock",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 16.84883689880371,
+    "plate_g": 16.84883689880371,
+    "plate_seconds": 6000.10546875,
+    "warning": "",
+    "bridge_seconds": 719.0595092773438,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47987.3481243465
+  },
+  {
+    "d": 1.4,
+    "layout": "balanced",
+    "panel": "LogicCover",
+    "tag": "floor14-balanced",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 16.39113998413086,
+    "plate_g": 16.39113998413086,
+    "plate_seconds": 5841.82958984375,
+    "warning": "",
+    "bridge_seconds": 724.9572143554688,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47987.3481243465
+  },
+  {
+    "d": 1.4,
+    "layout": "lean",
+    "panel": "LogicCover",
+    "tag": "floor14-lean",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 15.017998695373535,
+    "plate_g": 15.017998695373535,
+    "plate_seconds": 5381.96337890625,
+    "warning": "",
+    "bridge_seconds": 777.8067016601562,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47987.3481243465
+  },
+  {
+    "d": 1.4,
+    "layout": "even",
+    "panel": "LogicCover",
+    "tag": "floor14-even",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.6",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 14.167043685913086,
+    "plate_g": 14.167043685913086,
+    "plate_seconds": 5098.01416015625,
+    "warning": "",
+    "bridge_seconds": 767.3347778320312,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47987.3481243465
+  },
+  {
+    "d": 1.6,
+    "layout": "stock",
+    "panel": "LogicCover",
+    "tag": "floor16-stock",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 16.657758712768555,
+    "plate_g": 16.657758712768555,
+    "plate_seconds": 5937.0029296875,
+    "warning": "",
+    "bridge_seconds": 677.0822143554688,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47748.04193136356
+  },
+  {
+    "d": 1.6,
+    "layout": "balanced",
+    "panel": "LogicCover",
+    "tag": "floor16-balanced",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 16.17586898803711,
+    "plate_g": 16.17586898803711,
+    "plate_seconds": 5767.91162109375,
+    "warning": "",
+    "bridge_seconds": 676.7305908203125,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47748.04193136356
+  },
+  {
+    "d": 1.6,
+    "layout": "lean",
+    "panel": "LogicCover",
+    "tag": "floor16-lean",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 14.951061248779297,
+    "plate_g": 14.951061248779297,
+    "plate_seconds": 5363.29931640625,
+    "warning": "",
+    "bridge_seconds": 724.58544921875,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47748.04193136356
+  },
+  {
+    "d": 1.6,
+    "layout": "even",
+    "panel": "LogicCover",
+    "tag": "floor16-even",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.6",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 14.163269996643066,
+    "plate_g": 14.163269996643066,
+    "plate_seconds": 5097.36669921875,
+    "warning": "",
+    "bridge_seconds": 766.7348022460938,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47748.04193136356
+  },
+  {
+    "d": 1.8,
+    "layout": "stock",
+    "panel": "LogicCover",
+    "tag": "floor18-stock",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 16.53446388244629,
+    "plate_g": 16.53446388244629,
+    "plate_seconds": 5895.00341796875,
+    "warning": "",
+    "bridge_seconds": 676.5564575195312,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47508.73573838059
+  },
+  {
+    "d": 1.8,
+    "layout": "balanced",
+    "panel": "LogicCover",
+    "tag": "floor18-balanced",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 16.05352020263672,
+    "plate_g": 16.05352020263672,
+    "plate_seconds": 5725.53955078125,
+    "warning": "",
+    "bridge_seconds": 676.5256958007812,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47508.73573838059
+  },
+  {
+    "d": 1.8,
+    "layout": "lean",
+    "panel": "LogicCover",
+    "tag": "floor18-lean",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 14.736706733703613,
+    "plate_g": 14.736706733703613,
+    "plate_seconds": 5290.00732421875,
+    "warning": "",
+    "bridge_seconds": 676.5256958007812,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47508.73573838059
+  },
+  {
+    "d": 1.8,
+    "layout": "even",
+    "panel": "LogicCover",
+    "tag": "floor18-even",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.6",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 14.106670379638672,
+    "plate_g": 14.106670379638672,
+    "plate_seconds": 5085.080078125,
+    "warning": "",
+    "bridge_seconds": 719.3443603515625,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 47508.73573838059
+  },
+  {
+    "d": 1.4,
+    "layout": "stock",
+    "panel": "RearCover",
+    "tag": "floor14-stock",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 16.30138397216797,
+    "plate_g": 16.30138397216797,
+    "plate_seconds": 5997.20068359375,
+    "warning": "",
+    "bridge_seconds": 656.199462890625,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 45327.741655199185
+  },
+  {
+    "d": 1.4,
+    "layout": "balanced",
+    "panel": "RearCover",
+    "tag": "floor14-balanced",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 15.882570266723633,
+    "plate_g": 15.882570266723633,
+    "plate_seconds": 5844.46728515625,
+    "warning": "",
+    "bridge_seconds": 656.6720581054688,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 45327.741655199185
+  },
+  {
+    "d": 1.4,
+    "layout": "lean",
+    "panel": "RearCover",
+    "tag": "floor14-lean",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 14.6482572555542,
+    "plate_g": 14.6482572555542,
+    "plate_seconds": 5422.41552734375,
+    "warning": "",
+    "bridge_seconds": 705.9721069335938,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 45327.741655199185
+  },
+  {
+    "d": 1.4,
+    "layout": "even",
+    "panel": "RearCover",
+    "tag": "floor14-even",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.6",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 13.88875961303711,
+    "plate_g": 13.88875961303711,
+    "plate_seconds": 5167.359375,
+    "warning": "",
+    "bridge_seconds": 699.7346801757812,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 45327.741655199185
+  },
+  {
+    "d": 1.6,
+    "layout": "stock",
+    "panel": "RearCover",
+    "tag": "floor16-stock",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 16.13205909729004,
+    "plate_g": 16.13205909729004,
+    "plate_seconds": 5942.26611328125,
+    "warning": "",
+    "bridge_seconds": 619.0359497070312,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 45109.235462216195
+  },
+  {
+    "d": 1.6,
+    "layout": "balanced",
+    "panel": "RearCover",
+    "tag": "floor16-balanced",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 15.70304012298584,
+    "plate_g": 15.70304012298584,
+    "plate_seconds": 5786.515625,
+    "warning": "",
+    "bridge_seconds": 617.57763671875,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 45109.235462216195
+  },
+  {
+    "d": 1.6,
+    "layout": "lean",
+    "panel": "RearCover",
+    "tag": "floor16-lean",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 14.585408210754395,
+    "plate_g": 14.585408210754395,
+    "plate_seconds": 5411.12939453125,
+    "warning": "",
+    "bridge_seconds": 656.2784423828125,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 45109.235462216195
+  },
+  {
+    "d": 1.6,
+    "layout": "even",
+    "panel": "RearCover",
+    "tag": "floor16-even",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.6",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 13.888649940490723,
+    "plate_g": 13.888649940490723,
+    "plate_seconds": 5173.177734375,
+    "warning": "",
+    "bridge_seconds": 701.0438232421875,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 45109.235462216195
+  },
+  {
+    "d": 1.8,
+    "layout": "stock",
+    "panel": "RearCover",
+    "tag": "floor18-stock",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 16.01935386657715,
+    "plate_g": 16.01935386657715,
+    "plate_seconds": 5902.49560546875,
+    "warning": "",
+    "bridge_seconds": 618.6309814453125,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 44890.729269233234
+  },
+  {
+    "d": 1.8,
+    "layout": "balanced",
+    "panel": "RearCover",
+    "tag": "floor18-balanced",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 15.591551780700684,
+    "plate_g": 15.591551780700684,
+    "plate_seconds": 5747.91357421875,
+    "warning": "",
+    "bridge_seconds": 617.6980590820312,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 44890.729269233234
+  },
+  {
+    "d": 1.8,
+    "layout": "lean",
+    "panel": "RearCover",
+    "tag": "floor18-lean",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 14.406935691833496,
+    "plate_g": 14.406935691833496,
+    "plate_seconds": 5347.359375,
+    "warning": "",
+    "bridge_seconds": 617.6980590820312,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 44890.729269233234
+  },
+  {
+    "d": 1.8,
+    "layout": "even",
+    "panel": "RearCover",
+    "tag": "floor18-even",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.6",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 13.827305793762207,
+    "plate_g": 13.827305793762207,
+    "plate_seconds": 5155.71826171875,
+    "warning": "",
+    "bridge_seconds": 655.0377197265625,
+    "support_generated": false,
+    "extra_g": 0.0,
+    "volume_mm3": 44890.729269233234
+  },
+  {
+    "d": 1.4,
+    "layout": "stock",
+    "panel": "PowerCover",
+    "tag": "floor14-stock",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 20.71744728088379,
+    "plate_g": 22.70543670654297,
+    "plate_seconds": 8077.60693359375,
+    "warning": "",
+    "bridge_seconds": 806.9896850585938,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56800.848760323075
+  },
+  {
+    "d": 1.4,
+    "layout": "balanced",
+    "panel": "PowerCover",
+    "tag": "floor14-balanced",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 20.238910675048828,
+    "plate_g": 22.226900100708008,
+    "plate_seconds": 7909.7158203125,
+    "warning": "",
+    "bridge_seconds": 813.1948852539062,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56800.848760323075
+  },
+  {
+    "d": 1.4,
+    "layout": "lean",
+    "panel": "PowerCover",
+    "tag": "floor14-lean",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 18.766510009765625,
+    "plate_g": 20.754499435424805,
+    "plate_seconds": 7419.26708984375,
+    "warning": "",
+    "bridge_seconds": 864.2980346679688,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56800.848760323075
+  },
+  {
+    "d": 1.4,
+    "layout": "even",
+    "panel": "PowerCover",
+    "tag": "floor14-even",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.6",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 17.861255645751953,
+    "plate_g": 19.849245071411133,
+    "plate_seconds": 7124.22119140625,
+    "warning": "",
+    "bridge_seconds": 854.2551879882812,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56800.848760323075
+  },
+  {
+    "d": 1.6,
+    "layout": "stock",
+    "panel": "PowerCover",
+    "tag": "floor16-stock",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 20.536134719848633,
+    "plate_g": 22.524124145507812,
+    "plate_seconds": 8022.9716796875,
+    "warning": "",
+    "bridge_seconds": 767.4854736328125,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56566.342567340005
+  },
+  {
+    "d": 1.6,
+    "layout": "balanced",
+    "panel": "PowerCover",
+    "tag": "floor16-balanced",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 20.03173828125,
+    "plate_g": 22.019729614257812,
+    "plate_seconds": 7842.6982421875,
+    "warning": "",
+    "bridge_seconds": 767.3907470703125,
+    "support_generated": true,
+    "extra_g": 1.9879913330078125,
+    "volume_mm3": 56566.342567340005
+  },
+  {
+    "d": 1.6,
+    "layout": "lean",
+    "panel": "PowerCover",
+    "tag": "floor16-lean",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 18.70482635498047,
+    "plate_g": 20.69281578063965,
+    "plate_seconds": 7409.40087890625,
+    "warning": "",
+    "bridge_seconds": 812.3409423828125,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56566.342567340005
+  },
+  {
+    "d": 1.6,
+    "layout": "even",
+    "panel": "PowerCover",
+    "tag": "floor16-even",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.6",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 17.857351303100586,
+    "plate_g": 19.845340728759766,
+    "plate_seconds": 7128.38330078125,
+    "warning": "",
+    "bridge_seconds": 854.0073852539062,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56566.342567340005
+  },
+  {
+    "d": 1.8,
+    "layout": "stock",
+    "panel": "PowerCover",
+    "tag": "floor18-stock",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "5",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "1",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 20.415231704711914,
+    "plate_g": 22.403221130371094,
+    "plate_seconds": 7970.77587890625,
+    "warning": "",
+    "bridge_seconds": 767.281982421875,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56331.836374357066
+  },
+  {
+    "d": 1.8,
+    "layout": "balanced",
+    "panel": "PowerCover",
+    "tag": "floor18-balanced",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "4",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 19.911815643310547,
+    "plate_g": 21.899805068969727,
+    "plate_seconds": 7792.19873046875,
+    "warning": "",
+    "bridge_seconds": 767.519775390625,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56331.836374357066
+  },
+  {
+    "d": 1.8,
+    "layout": "lean",
+    "panel": "PowerCover",
+    "tag": "floor18-lean",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "4",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "10%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.8",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 18.498483657836914,
+    "plate_g": 20.486474990844727,
+    "plate_seconds": 7325.7529296875,
+    "warning": "",
+    "bridge_seconds": 767.519775390625,
+    "support_generated": true,
+    "extra_g": 1.9879913330078125,
+    "volume_mm3": 56331.836374357066
+  },
+  {
+    "d": 1.8,
+    "layout": "even",
+    "panel": "PowerCover",
+    "tag": "floor18-even",
+    "version": "02.08.02.60",
+    "profile": "X2D 0.4 / 0.20 Standard / ASA-Aero",
+    "settings": {
+      "layer_height": "0.2",
+      "line_width": "0.42",
+      "top_shell_layers": "3",
+      "bottom_shell_layers": "3",
+      "wall_loops": "2",
+      "sparse_infill_density": "15%",
+      "sparse_infill_pattern": "grid",
+      "nozzle_temperature": [
+        "270"
+      ],
+      "filament_flow_ratio": [
+        "0.52"
+      ],
+      "filament_density": [
+        "0.99"
+      ],
+      "brim_type": "auto_brim",
+      "enable_support": "1",
+      "curr_bed_type": "High Temp Plate",
+      "top_shell_thickness": "0.6",
+      "support_type": "normal(auto)",
+      "support_on_build_plate_only": "1"
+    },
+    "part_g": 17.79360008239746,
+    "plate_g": 19.78158950805664,
+    "plate_seconds": 7101.38232421875,
+    "warning": "",
+    "bridge_seconds": 805.5254516601562,
+    "support_generated": true,
+    "extra_g": 1.9879894256591797,
+    "volume_mm3": 56331.836374357066
+  }
+]

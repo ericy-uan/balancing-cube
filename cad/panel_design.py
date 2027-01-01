@@ -45,20 +45,20 @@ def lands(key,areas=AREAS):
         if key=='PowerCover':
             assert distances(r,(-52,11.5,-24,49.5))>=4
 
-def pocket(bounds,d):
+def pocket(bounds,d,plan=PLAN_R,root=ROOT_R):
     x,y,X,Y=bounds
-    assert .5<=d<=1.8
+    assert .5<=d<=1.8 and 0<root<d and 2*plan<min(X-x,Y-y)
     b=cq.Solid.makeBox(X-x,Y-y,d+1,(x,y,3-d))
     uprights=[e for e in b.Edges() if e.BoundingBox().zlen>.5]
-    b=b.fillet(PLAN_R,uprights).Solids()[0]
+    b=b.fillet(plan,uprights).Solids()[0]
     floor=[e for e in b.Edges() if e.BoundingBox().zmax<3-d+.001]
-    return b.fillet(ROOT_R,floor).Solids()[0]
+    return b.fillet(root,floor).Solids()[0]
 
-def cover(key,depths,areas=AREAS):
+def cover(key,depths,areas=AREAS,plan=PLAN_R,root=ROOT_R):
     lands(key,areas)
     assert len(depths)==len(areas[key])
     panel=local(brep(PARTS[key].solid),key)
-    tools=[pocket(r,d) for r,d in zip(areas[key],depths) if d]
+    tools=[pocket(r,d,plan,root) for r,d in zip(areas[key],depths) if d]
     if tools:
         panel=panel.cut(*tools).clean()
     assert len(panel.Solids())==1 and panel.isValid()

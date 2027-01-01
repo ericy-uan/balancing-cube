@@ -61,19 +61,19 @@ def domain(key,n):
     good=wall>0
     return u,v,cells[good],x[good],y[good],wall[good]
 
-def design(key,x,y,depths,areas=AREAS):
+def design(key,x,y,depths,areas=AREAS,plan=PLAN_R,root=ROOT_R):
     t=np.full(x.shape,3.)
     rim=np.zeros(x.shape)
     zones=[]
     for (a,b,A,B),depth in zip(areas[key],depths,strict=True):
-        dx=abs(x-(a+A)/2)-(A-a)/2+PLAN_R
-        dy=abs(y-(b+B)/2)-(B-b)/2+PLAN_R
-        inside=PLAN_R-np.hypot(np.maximum(dx,0),np.maximum(dy,0))-np.minimum(np.maximum(dx,dy),0)
+        dx=abs(x-(a+A)/2)-(A-a)/2+plan
+        dy=abs(y-(b+B)/2)-(B-b)/2+plan
+        inside=plan-np.hypot(np.maximum(dx,0),np.maximum(dy,0))-np.minimum(np.maximum(dx,dy),0)
         mask=inside>0
         zones.append(mask)
         if depth:
             t[mask]-=depth
-            rise=ROOT_R-np.sqrt(ROOT_R**2-np.clip(ROOT_R-inside,0,ROOT_R)**2)
+            rise=root-np.sqrt(root**2-np.clip(root-inside,0,root)**2)
             t[mask]+=rise[mask]
             rim[(inside<=0)&(inside>-.84)]=np.maximum(rim[(inside<=0)&(inside>-.84)],depth)
     return t,rim,zones
@@ -90,11 +90,12 @@ def laminate(t,wall,rim,top=5,core=.15,bottom=3):
     assert (I>0).all() and (shear>0).all()
     return I,shear,np.maximum(c,t-c)
 
-def solve(key,n,depths,*,top=5,core=.15,bottom=3,modulus=E,shear=G,support='screws',buckling=True,areas=AREAS,mode_map=False):
+def solve(key,n,depths,*,top=5,core=.15,bottom=3,modulus=E,shear=G,support='screws',buckling=True,areas=AREAS,mode_map=False,
+          plan=PLAN_R,root=ROOT_R,local=False):
     h=132/n
     u,v,cells,x,y,wall=domain(key,n)
     if key:
-        t,rim,zones=design(key,x,y,depths,areas)
+        t,rim,zones=design(key,x,y,depths,areas,plan,root)
         I,A,c=laminate(t,wall,rim,top,core,bottom)
         fixed=np.minimum.reduce([np.hypot(u-a,v-b) for a,b in corners])<=3.35
         if support=='ledge':
@@ -121,7 +122,8 @@ def solve(key,n,depths,*,top=5,core=.15,bottom=3,modulus=E,shear=G,support='scre
     wa=A*(5/6)*shear
     K=assemble(wi[:,None,None]*Kb+wa[:,None,None]*Ks)
     lu=splu(K)
-    F=np.zeros((len(u)*3,len(CASES)))
+    cases=CASES+tuple('floor'+str(i+1) for i in range(len(zones))) if local else CASES
+    F=np.zeros((len(u)*3,len(cases)))
     def load(case,mask,force):
         assert mask.any()
         F[::3,case]+=np.bincount(cells[mask].ravel(),minlength=len(u))*(force/(4*mask.sum()))
@@ -129,6 +131,9 @@ def solve(key,n,depths,*,top=5,core=.15,bottom=3,modulus=E,shear=G,support='scre
     load(1,np.hypot(x,y)<=8,10)
     for a,b in product((-1,1),repeat=2):
         load(2,np.hypot(x-36*a,y-54*b)<=4,2.5*a*b)
+    if local:
+        for i,(a,b,A,B_) in enumerate(areas[key]):
+            load(4+i,np.hypot(x-(A+a)/2,y-(B_+b)/2)<=6,10)
     def hardware(positions,kg):
         for a,b in positions:
             load(3,np.hypot(x-a,y-b)<=3.7,kg*9.80665*3/len(positions))
@@ -150,7 +155,7 @@ def solve(key,n,depths,*,top=5,core=.15,bottom=3,modulus=E,shear=G,support='scre
     assert np.allclose(energy.sum(0),work,atol=1e-8)
     fractions=energy/np.maximum(work,1e-20)
     out={'n':n,'edge_mm':h,'elems':len(x),'dof':int(active.sum()),'plate_mm3':float(t.sum()*h*h)}
-    for i,label in enumerate(CASES):
+    for i,label in enumerate(cases):
         if work[i]>0:
             out[label+'_mm']=float(np.max(abs(U[::3,i])))
             out[label+'_Nmm']=float(work[i])
