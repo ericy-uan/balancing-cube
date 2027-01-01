@@ -23,10 +23,10 @@ def cases(files=('count.csv','shortlist.csv')):
             out[row['wheel']]=row
     return out
 
-def run(key,row,h,web_size=None):
+def run(key,row,h,web_size=None,stitch_mm=None):
     ri=float(row.get('ri_mm',42 if key in ('JHD','RFCD') else 40))
     web=None if web_size is None else (web_size,ri)
-    p,t,err=tetrahedra(CAD.parent/'.work/input'/(key+'.step'),h,web=web)
+    p,t,err=tetrahedra(CAD.parent/'.work/input'/(key+'.step'),h,web=web,stitch_mm=stitch_mm)
     # The unmounted Main study is compared at its own rear pad, not installed.
     bottom=-5. if key=='RFCD' else 60.5
     x=(p-[0,0,bottom])*.001

@@ -3,13 +3,18 @@ from pathlib import Path
 import gmsh
 import numpy as np
 
-def tetrahedra(step, h, *, web=None):
+def tetrahedra(step, h, *, web=None, stitch_mm=None):
     gmsh.initialize()
     try:
         gmsh.option.setNumber('General.Terminal',0)
         gmsh.option.setNumber('General.NumThreads',1)
         gmsh.model.add(Path(step).stem)
         gmsh.model.occ.importShapes(str(step))
+        if stitch_mm is not None:
+            # Analysis copy only. Collapse sub-mesh seam fragments on the imported loft fillets.
+            assert 0<stitch_mm<=.003
+            gmsh.model.occ.healShapes(tolerance=stitch_mm,fixDegenerated=True,fixSmallEdges=True,
+                                      fixSmallFaces=True,sewFaces=True,makeSolids=True)
         gmsh.model.occ.synchronize()
         entities=gmsh.model.getEntities(3)
         assert len(entities)==1,entities
@@ -28,7 +33,11 @@ def tetrahedra(step, h, *, web=None):
         gmsh.option.setNumber('Mesh.MinimumCirclePoints', 16)
         gmsh.model.mesh.generate(3)
         tags,xyz,_=gmsh.model.mesh.getNodes()
-        kinds,_,connectivity=gmsh.model.mesh.getElements(3)
+        kinds,element_tags,connectivity=gmsh.model.mesh.getElements(3)
+        if stitch_mm:
+            quality=gmsh.model.mesh.getElementQualities(element_tags[0],'minSICN')
+            print('Tetra quality min, p1 and median',np.percentile(quality,[0,1,50]),flush=True)
+            assert min(quality)>0
         assert list(kinds)==[4],kinds
         used,idx=np.unique(connectivity[0],return_inverse=True)
         order=np.argsort(tags)
