@@ -90,7 +90,7 @@ def laminate(t,wall,rim,top=5,core=.15,bottom=3):
     assert (I>0).all() and (shear>0).all()
     return I,shear,np.maximum(c,t-c)
 
-def solve(key,n,depths,*,top=5,core=.15,bottom=3,modulus=E,shear=G,support='screws',buckling=True,areas=AREAS):
+def solve(key,n,depths,*,top=5,core=.15,bottom=3,modulus=E,shear=G,support='screws',buckling=True,areas=AREAS,mode_map=False):
     h=132/n
     u,v,cells,x,y,wall=domain(key,n)
     if key:
@@ -163,6 +163,12 @@ def solve(key,n,depths,*,top=5,core=.15,bottom=3,modulus=E,shear=G,support='scre
         assert vals[0]>0
         assert np.linalg.norm(K@vec[:,0]-vals[0]*(H@vec[:,0]))<1e-5*vals[0]*np.linalg.norm(H@vec[:,0])
         out['compression_N_mm']=float(vals[0])
+        if mode_map:
+            mode=np.zeros(active.shape)
+            mode[active]=vec[:,0]
+            m=mode[dof]
+            en=np.sum(m*((m@Kb)*wi[:,None]+(m@Ks)*wa[:,None]),1)
+            fractions=np.column_stack((fractions,en/en.sum()))
     return out, np.array([fractions[z].sum(0) for z in zones]), (x,y,fractions)
 
 def benchmark(n=66):

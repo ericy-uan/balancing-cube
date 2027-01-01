@@ -34,12 +34,12 @@ def distances(a,b):
     u,v,U,V=b
     return hypot(max(x-U,u-X,0),max(y-V,v-Y,0))
 
-def lands(key):
-    for i,r in enumerate(AREAS[key]):
+def lands(key,areas=AREAS):
+    for i,r in enumerate(areas[key]):
         x,y,X,Y=r
         assert max(map(abs,r))<=60 and min(X-x,Y-y)>2*PLAN_R
         assert min(max(abs(x),abs(X)),max(abs(y),abs(Y)))<=54
-        assert all(distances(r,q)>=5 for q in AREAS[key][:i])
+        assert all(distances(r,q)>=5 for q in areas[key][:i])
         assert all(distances(r,(u,v,u,v))>=6.0 for u,v in corners+HOLES[key])
         assert all(distances(r,(u-w/2,v,u+w/2,v))>=5 for u,v,w in VENTS[key])
         if key=='PowerCover':
@@ -54,11 +54,11 @@ def pocket(bounds,d):
     floor=[e for e in b.Edges() if e.BoundingBox().zmax<3-d+.001]
     return b.fillet(ROOT_R,floor).Solids()[0]
 
-def cover(key,depths):
-    lands(key)
-    assert len(depths)==len(AREAS[key])
+def cover(key,depths,areas=AREAS):
+    lands(key,areas)
+    assert len(depths)==len(areas[key])
     panel=local(brep(PARTS[key].solid),key)
-    tools=[pocket(r,d) for r,d in zip(AREAS[key],depths) if d]
+    tools=[pocket(r,d) for r,d in zip(areas[key],depths) if d]
     if tools:
         panel=panel.cut(*tools).clean()
     assert len(panel.Solids())==1 and panel.isValid()
