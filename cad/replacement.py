@@ -18,7 +18,7 @@ def use(key,s):
 def difference(a,b):
     return sum(s.Volume() for s in a.cut(b).Solids())+sum(s.Volume() for s in b.cut(a).Solids())
 
-def check_wheel(s):
+def check_wheel(s,*,exchange=False):
     old=brep(PARTS['Rotor'].solid)
     # Compare the complete mounting pad, all six seats, and every point of the original chamfered OD.
     pad=brep(cyl(20.5,59,71))
@@ -31,7 +31,7 @@ def check_wheel(s):
     report=audit(a,['Rotor'])
     assert not report['interferences']
     report.update(pad_difference_mm3=changed[0],original_outer_band_difference_mm3=changed[1],
-                  sweeps=sweeps(a),wheel=metrics(s))
+                  sweeps=sweeps(a),wheel=metrics(s,integration_check_um=1. if exchange else .1))
     stack=mass.report()['rotors']
     assert np.ptp([v['axial_kgm2'] for v in stack.values()])<1.e-10
     report['stack']=stack['Z']

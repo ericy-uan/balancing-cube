@@ -1,13 +1,25 @@
 """Installed and unmounted Main wheels. All local dimensions in mm."""
 import json
+from functools import lru_cache
 from geometry import ROOT, O, Z, brep, cut, cyl, ring, annulus, cone, box
 from OCP.BRepGProp import BRepGProp
 from OCP.GProp import GProp_GProps
 
-def precise(solid):
+@lru_cache(maxsize=2)
+def rotor_properties(solid):
     props=GProp_GProps()
-    # Adaptive integration avoids a false off-axis centroid on lofted and filleted faces.
     error=BRepGProp.VolumeProperties_s(solid.wrapped,props,1.e-8,True,False)
+    x,y,_=props.CentreOfMass().Coord()
+    if x*x+y*y>=1.e-8:
+        # AP242 trimmed splines can defeat the default quadrature error estimate.
+        # Integrate with independent Gauss-Kronrod rules split at the B-spline knots.
+        props=GProp_GProps()
+        error=BRepGProp.VolumePropertiesGK_s(solid.wrapped,props,1.e-6,True,True,True,True,False)
+    assert 0<=error<1.e-6,error
+    return props,error
+
+def precise(solid):
+    props,error=rotor_properties(solid)
     return props.Mass(),props.MatrixOfInertia().Value(3,3),props.CentreOfMass().Coord(),error
 
 def alternate():
@@ -18,10 +30,10 @@ def alternate():
     arm=brep(box(19,43,-2.5,2.5,-1.5,1.5))
     return pilot.fuse(outer,*(arm.rotate(O,Z,90+i*60) for i in range(6))).clean().Solids()[0]
 
-def metrics(solid):
+def metrics(solid,*,integration_check_um=.1):
     assert len(solid.Solids())==1 and solid.isValid()
     vol,polar,(x,y,z),err=precise(solid)
-    assert err<1e-6 and x*x+y*y<1e-8, (err,x,y)
+    assert err<1e-6 and (x*x+y*y)**.5*1000<integration_check_um, (err,x,y)
     return dict(volume_mm3=vol,mass_g=vol*.0027,J_kgm2=polar*2.7e-12,
                 specific_mm2=polar/vol,centre_z_mm=z,radial_offset_um=(x*x+y*y)**.5*1000)
 

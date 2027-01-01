@@ -17,8 +17,12 @@ def props(key):
         # Adaptive integration is important on the revised lofts and rolling-ball blends.
         from OCP.BRepGProp import BRepGProp
         from OCP.GProp import GProp_GProps
-        props3=GProp_GProps()
-        err=BRepGProp.VolumeProperties_s(s.wrapped,props3,1.e-8,True,False)
+        if key=='Rotor':
+            from wheel_controls import rotor_properties
+            props3,err=rotor_properties(s)
+        else:
+            props3=GProp_GProps()
+            err=BRepGProp.VolumeProperties_s(s.wrapped,props3,1.e-8,True,False)
         assert err<1.e-6 and p.mass is None
         rho=MATERIALS[p.mat][1]*1.e-6
         tensor=props3.MatrixOfInertia()
