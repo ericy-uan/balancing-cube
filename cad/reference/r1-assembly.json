@@ -1,0 +1,64 @@
+{
+  "workspace": "https://cad.onshape.com/documents/c01e48482e4472887532f473/w/2d8e513380ed0aa8d62a671a/e/a2084b790cf7301ee7638760",
+  "microversion": "4472a7f833680222064b5bff",
+  "partOccurrences": 138,
+  "subassemblies": 3,
+  "missingMass": 0,
+  "hiddenOccurrences": 0,
+  "suppressedTopInstances": 0,
+  "top": {
+    "FASTENED": 53,
+    "ok": 53
+  },
+  "drive": {
+    "FASTENED": 27,
+    "REVOLUTE": 1,
+    "ok": 28
+  },
+  "sameMateIdsAsWheelMilestone": true,
+  "placementComparison": {
+    "before_occurrences": 141,
+    "after_occurrences": 141,
+    "largest_absolute_transform_change": 0,
+    "drive_occurrences": 29,
+    "drive_largest_absolute_transform_change": 0
+  },
+  "onshapeInterferences": {
+    "includeStandardContent": true,
+    "showTopLevelOnly": false,
+    "reported": "No interferences"
+  },
+  "mass_kg": [
+    2.155958345084497,
+    2.1555824718674357,
+    2.1563342183015606
+  ],
+  "com_m": [
+    0.0017427817933296378,
+    0.004330159860857847,
+    -0.0005566516860605822
+  ],
+  "inertia_kgm2": [
+    [
+      0.007751493984934994,
+      0.0000905357995614776,
+      0.000008441515612485121
+    ],
+    [
+      0.0000905357995614776,
+      0.007995261198031345,
+      -0.00004294045785498481
+    ],
+    [
+      0.000008441515612485121,
+      -0.0000429404578549848,
+      0.007438503369797484
+    ]
+  ],
+  "unalteredWindow": {
+    "id": "JHD",
+    "material": "Polycarbonate | guard candidate",
+    "volume_mm3": 51879.050120308006,
+    "mass_g": 62.25486014436961
+  }
+}
