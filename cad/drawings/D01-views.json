@@ -138,6 +138,34 @@
         146,
         249
       ]
+    },
+    {
+      "type": "Section",
+      "id": "4a7dc17bcf4b40570c3157cc",
+      "logicalId": "h:10000246",
+      "parent": "1983bcc2940ef5d660553a82",
+      "label": "radial",
+      "orientation": "Horizontal",
+      "scale": "2:1",
+      "position_mm": [
+        146,
+        102
+      ]
+    },
+    {
+      "type": "Section",
+      "id": "252eb7e5f2ff9d53d6c63f1f",
+      "logicalId": "h:10000252",
+      "parent": "1983bcc2940ef5d660553a82",
+      "label": "tangential axial",
+      "orientation": "Vertical",
+      "scale": "2:1",
+      "position_mm": [
+        315,
+        249
+      ],
+      "radial_coordinate_mm": 30,
+      "outer_chord_half_mm": 40
     }
   ]
 }
