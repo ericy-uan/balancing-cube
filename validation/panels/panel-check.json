@@ -1,0 +1,3246 @@
+[
+  {
+    "panel": "LogicCover",
+    "scenario": "reference",
+    "n": 88,
+    "overrides": {},
+    "control": {
+      "values": {
+        "n": 88,
+        "edge_mm": 1.5,
+        "elems": 7376,
+        "dof": 23211,
+        "plate_mm3": 49788.0,
+        "distributed_mm": 0.36911036495845084,
+        "distributed_Nmm": 2.054490162389886,
+        "distributed_p99_MPa": 1.0564066507430145,
+        "distributed_max_MPa": 1.7302901961927117,
+        "patch_mm": 0.832972027095583,
+        "patch_Nmm": 8.191614107116045,
+        "patch_p99_MPa": 2.137972099562056,
+        "patch_max_MPa": 2.7154746965927483,
+        "twist_mm": 0.0657898935943426,
+        "twist_Nmm": 0.5077174328263754,
+        "twist_p99_MPa": 0.5774061770931952,
+        "twist_max_MPa": 0.7844837805319912,
+        "payload_mm": 0.07791790073595739,
+        "payload_Nmm": 0.13714042817226102,
+        "payload_p99_MPa": 0.28046691918530287,
+        "payload_max_MPa": 0.488865281478721,
+        "floor1_mm": 0.5638221411054395,
+        "floor1_Nmm": 5.295762808461368,
+        "floor1_p99_MPa": 1.943876301218664,
+        "floor1_max_MPa": 3.7629945386922126,
+        "floor2_mm": 0.5926663956247161,
+        "floor2_Nmm": 4.422471251613525,
+        "floor2_p99_MPa": 2.120471422490552,
+        "floor2_max_MPa": 4.5973930820369215,
+        "floor3_mm": 0.5638221411054369,
+        "floor3_Nmm": 5.2957628084613395,
+        "floor3_p99_MPa": 1.9438763012187636,
+        "floor3_max_MPa": 3.7629945386922796,
+        "floor4_mm": 0.5926663956248972,
+        "floor4_Nmm": 4.422471251614211,
+        "floor4_p99_MPa": 2.1204714224905237,
+        "floor4_max_MPa": 4.5973930820374935,
+        "compression_N_mm": 3.231077544454299
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.145408194574388,
+          "equiv_peak_MPa": 2.3125137474217796,
+          "max_deflection_mm": 0.3464917206231845
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 6.724848248807556,
+          "equiv_peak_MPa": 3.0916770816815964,
+          "max_deflection_mm": 0.39855915727439584
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 6.145408194574405,
+          "equiv_peak_MPa": 2.312513747421827,
+          "max_deflection_mm": 0.3464917206231839
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 6.724848248807033,
+          "equiv_peak_MPa": 3.091677081681741,
+          "max_deflection_mm": 0.39855915727448665
+        }
+      ],
+      "linear_10g_mm": 0.25972633578652465,
+      "linear_10g_peak_MPa": 1.6295509382624034
+    },
+    "R1": {
+      "values": {
+        "n": 88,
+        "edge_mm": 1.5,
+        "elems": 7376,
+        "dof": 23211,
+        "plate_mm3": 48314.54773257077,
+        "distributed_mm": 0.38781988780838594,
+        "distributed_Nmm": 2.183014911587014,
+        "distributed_p99_MPa": 1.081130115160401,
+        "distributed_max_MPa": 1.7349039550465302,
+        "patch_mm": 0.8758689993873721,
+        "patch_Nmm": 8.623666861908461,
+        "patch_p99_MPa": 2.146368193079002,
+        "patch_max_MPa": 2.7330825367921534,
+        "twist_mm": 0.0672227263562742,
+        "twist_Nmm": 0.5365294861513697,
+        "twist_p99_MPa": 0.5789006991076466,
+        "twist_max_MPa": 0.7745517575763888,
+        "payload_mm": 0.08209668907272256,
+        "payload_Nmm": 0.1453907265652414,
+        "payload_p99_MPa": 0.2836698514420841,
+        "payload_max_MPa": 0.510120272349538,
+        "floor1_mm": 0.7347684759260076,
+        "floor1_Nmm": 7.009237727537733,
+        "floor1_p99_MPa": 2.6822213521733063,
+        "floor1_max_MPa": 4.367659747204908,
+        "floor2_mm": 0.6633540222059628,
+        "floor2_Nmm": 5.708462924366216,
+        "floor2_p99_MPa": 2.914168908120923,
+        "floor2_max_MPa": 5.242406488205289,
+        "floor3_mm": 0.7347684759258606,
+        "floor3_Nmm": 7.009237727536336,
+        "floor3_p99_MPa": 2.6822213521734772,
+        "floor3_max_MPa": 4.3676597472035095,
+        "floor4_mm": 0.6633540222053363,
+        "floor4_Nmm": 5.708462924362644,
+        "floor4_p99_MPa": 2.9141689081207094,
+        "floor4_max_MPa": 5.242406488201921,
+        "compression_N_mm": 3.0418904831335687
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.341701344503017,
+          "equiv_peak_MPa": 2.3330733943976165,
+          "max_deflection_mm": 0.3924913755752387
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 5.919096296490068,
+          "equiv_peak_MPa": 3.103030882903143,
+          "max_deflection_mm": 0.39264563361011046
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 5.341701344503549,
+          "equiv_peak_MPa": 2.333073394397102,
+          "max_deflection_mm": 0.3924913755751993
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 5.919096296491919,
+          "equiv_peak_MPa": 3.1030308829021194,
+          "max_deflection_mm": 0.3926456336098625
+        }
+      ],
+      "linear_10g_mm": 0.2736556302424086,
+      "linear_10g_peak_MPa": 1.7004009078317937,
+      "relative_stiffness": {
+        "distributed": 0.9411251162257556,
+        "patch": 0.9498991830608818,
+        "twist": 0.9462992173427991,
+        "payload": 0.9432543010968569,
+        "buckling": 0.9414476877395147,
+        "floor1": 0.7555404759144487,
+        "floor2": 0.7747219015361357,
+        "floor3": 0.7555404759145953,
+        "floor4": 0.7747219015367407
+      }
+    }
+  },
+  {
+    "panel": "LogicCover",
+    "scenario": "refine",
+    "n": 132,
+    "overrides": {},
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 50675,
+        "plate_mm3": 49008.0,
+        "distributed_mm": 0.3651043448663344,
+        "distributed_Nmm": 2.0191016188649153,
+        "distributed_p99_MPa": 1.0415625787387064,
+        "distributed_max_MPa": 1.924891781223797,
+        "patch_mm": 0.8340699557571791,
+        "patch_Nmm": 8.192349875150299,
+        "patch_p99_MPa": 2.140523725367783,
+        "patch_max_MPa": 3.0214716310896006,
+        "twist_mm": 0.06999413043218394,
+        "twist_Nmm": 0.5197262759430554,
+        "twist_p99_MPa": 0.6339477219731563,
+        "twist_max_MPa": 1.0529775481875099,
+        "payload_mm": 0.07684813676114143,
+        "payload_Nmm": 0.13246795282641394,
+        "payload_p99_MPa": 0.28190557524002424,
+        "payload_max_MPa": 0.5342586476239846,
+        "floor1_mm": 0.5545442360195402,
+        "floor1_Nmm": 5.198220973612983,
+        "floor1_p99_MPa": 1.9476162780711672,
+        "floor1_max_MPa": 4.219948627419723,
+        "floor2_mm": 0.5855381784099494,
+        "floor2_Nmm": 4.348405367674799,
+        "floor2_p99_MPa": 2.1308412170951296,
+        "floor2_max_MPa": 4.950686856270336,
+        "floor3_mm": 0.5545442360198795,
+        "floor3_Nmm": 5.198220973616178,
+        "floor3_p99_MPa": 1.9476162780730635,
+        "floor3_max_MPa": 4.219948627422857,
+        "floor4_mm": 0.5855381784107989,
+        "floor4_Nmm": 4.348405367679358,
+        "floor4_p99_MPa": 2.1308412170958886,
+        "floor4_max_MPa": 4.950686856274503,
+        "compression_N_mm": 3.2341150283107907
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.202797872255551,
+          "equiv_peak_MPa": 2.617548836718679,
+          "max_deflection_mm": 0.3439725807253584
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 6.781878207875641,
+          "equiv_peak_MPa": 3.3574955304556156,
+          "max_deflection_mm": 0.3971048612037635
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 6.202797872253645,
+          "equiv_peak_MPa": 2.617548836719819,
+          "max_deflection_mm": 0.3439725807254631
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 6.7818782078720865,
+          "equiv_peak_MPa": 3.357495530456682,
+          "max_deflection_mm": 0.39710486120413147
+        }
+      ],
+      "linear_10g_mm": 0.2561604558704714,
+      "linear_10g_peak_MPa": 1.7808621587466154
+    },
+    "process": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 50675,
+        "plate_mm3": 49008.0,
+        "distributed_mm": 0.37494829809817465,
+        "distributed_Nmm": 2.075610994894379,
+        "distributed_p99_MPa": 1.0314470357006014,
+        "distributed_max_MPa": 1.9210199041816485,
+        "patch_mm": 0.8559891351627205,
+        "patch_Nmm": 8.407008352100796,
+        "patch_p99_MPa": 2.123323124861713,
+        "patch_max_MPa": 3.017866215732435,
+        "twist_mm": 0.07210535463092796,
+        "twist_Nmm": 0.5362078359378978,
+        "twist_p99_MPa": 0.6296154960302784,
+        "twist_max_MPa": 1.0528950259419776,
+        "payload_mm": 0.07896439642631592,
+        "payload_Nmm": 0.13633006135322817,
+        "payload_p99_MPa": 0.27822688653985966,
+        "payload_max_MPa": 0.5327288174528536,
+        "floor1_mm": 0.5695089131568077,
+        "floor1_Nmm": 5.343531604960655,
+        "floor1_p99_MPa": 1.9331865859431363,
+        "floor1_max_MPa": 4.2025763137297405,
+        "floor2_mm": 0.6008351774315392,
+        "floor2_Nmm": 4.4732908078512805,
+        "floor2_p99_MPa": 2.113583771312627,
+        "floor2_max_MPa": 4.946979584805557,
+        "floor3_mm": 0.56950891315706,
+        "floor3_Nmm": 5.343531604962846,
+        "floor3_p99_MPa": 1.9331865859437576,
+        "floor3_max_MPa": 4.202576313731257,
+        "floor4_mm": 0.6008351774317562,
+        "floor4_Nmm": 4.473290807853129,
+        "floor4_p99_MPa": 2.1135837713132504,
+        "floor4_max_MPa": 4.946979584807409,
+        "compression_N_mm": 3.1528414858414187
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.117877921024668,
+          "equiv_peak_MPa": 2.5710848841188416,
+          "max_deflection_mm": 0.34841860056287893
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 6.686539763055286,
+          "equiv_peak_MPa": 3.3078175700825083,
+          "max_deflection_mm": 0.40175083049383653
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 6.117877921023415,
+          "equiv_peak_MPa": 2.5710848841192426,
+          "max_deflection_mm": 0.34841860056296187
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 6.686539763053904,
+          "equiv_peak_MPa": 3.307817570083064,
+          "max_deflection_mm": 0.4017508304938986
+        }
+      ],
+      "linear_10g_mm": 0.26321465475438643,
+      "linear_10g_peak_MPa": 1.7757627248428454,
+      "relative_stiffness": {
+        "distributed": 0.9727745824393558,
+        "patch": 0.9744667225295599,
+        "twist": 0.9692627393890767,
+        "payload": 0.9716708957035705,
+        "buckling": 0.9748699283241568,
+        "floor1": 0.972806255845334,
+        "floor2": 0.9720819759901839,
+        "floor3": 0.972806255845533,
+        "floor4": 0.9720819759908014
+      }
+    },
+    "geometry": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 50675,
+        "plate_mm3": 47506.72624582776,
+        "distributed_mm": 0.3745730771709764,
+        "distributed_Nmm": 2.095507197294817,
+        "distributed_p99_MPa": 1.0710344106028262,
+        "distributed_max_MPa": 1.9432318088981664,
+        "patch_mm": 0.8564331016305967,
+        "patch_Nmm": 8.424814463147916,
+        "patch_p99_MPa": 2.1620250202610447,
+        "patch_max_MPa": 3.0475681099825644,
+        "twist_mm": 0.06991383581376749,
+        "twist_Nmm": 0.5346171446717868,
+        "twist_p99_MPa": 0.6379479313202716,
+        "twist_max_MPa": 1.055224574667482,
+        "payload_mm": 0.07899443184774255,
+        "payload_Nmm": 0.13674267962249598,
+        "payload_p99_MPa": 0.2882203455101628,
+        "payload_max_MPa": 0.5609402694834026,
+        "floor1_mm": 0.708929196219616,
+        "floor1_Nmm": 6.758623162990562,
+        "floor1_p99_MPa": 2.679208778111395,
+        "floor1_max_MPa": 4.893466962907429,
+        "floor2_mm": 0.6438682905455049,
+        "floor2_Nmm": 5.526557268754364,
+        "floor2_p99_MPa": 2.974591807748113,
+        "floor2_max_MPa": 5.676200175735988,
+        "floor3_mm": 0.7089291962204651,
+        "floor3_Nmm": 6.75862316299875,
+        "floor3_p99_MPa": 2.679208778113347,
+        "floor3_max_MPa": 4.893466962915045,
+        "floor4_mm": 0.6438682905472203,
+        "floor4_Nmm": 5.526557268764514,
+        "floor4_p99_MPa": 2.9745918077533395,
+        "floor4_max_MPa": 5.676200175745453,
+        "compression_N_mm": 3.10512314397074
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.439836937398558,
+          "equiv_peak_MPa": 2.6619662336763374,
+          "max_deflection_mm": 0.3856459227595737
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 6.015720644399146,
+          "equiv_peak_MPa": 3.4146434578917044,
+          "max_deflection_mm": 0.3873331767708581
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 5.439836937395263,
+          "equiv_peak_MPa": 2.661966233678868,
+          "max_deflection_mm": 0.3856459227598021
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 6.015720644393623,
+          "equiv_peak_MPa": 3.4146434578942633,
+          "max_deflection_mm": 0.38733317677153445
+        }
+      ],
+      "linear_10g_mm": 0.2633147728258085,
+      "linear_10g_peak_MPa": 1.8698008982780088,
+      "relative_stiffness": {
+        "distributed": 0.9635383841541861,
+        "patch": 0.9724071563813694,
+        "twist": 0.9721466681771435,
+        "payload": 0.9687388984340278,
+        "buckling": 0.9601152453728821,
+        "floor1": 0.7691242503469995,
+        "floor2": 0.7868199235461627,
+        "floor3": 0.7691242503465405,
+        "floor4": 0.7868199235455426
+      }
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 50675,
+        "plate_mm3": 47506.72624582776,
+        "distributed_mm": 0.38454642023530616,
+        "distributed_Nmm": 2.1532945042869316,
+        "distributed_p99_MPa": 1.0539800502402952,
+        "distributed_max_MPa": 1.9377730874553258,
+        "patch_mm": 0.8787010352393639,
+        "patch_Nmm": 8.643028255320923,
+        "patch_p99_MPa": 2.1444029355237073,
+        "patch_max_MPa": 3.043786234073583,
+        "twist_mm": 0.07202250824244487,
+        "twist_Nmm": 0.5514320023307117,
+        "twist_p99_MPa": 0.6334158723280898,
+        "twist_max_MPa": 1.0551619881782215,
+        "payload_mm": 0.08114372638945266,
+        "payload_Nmm": 0.14068942571541398,
+        "payload_p99_MPa": 0.28469182397604514,
+        "payload_max_MPa": 0.5594523362464056,
+        "floor1_mm": 0.7258414911353832,
+        "floor1_Nmm": 6.922554800784476,
+        "floor1_p99_MPa": 2.678367115746414,
+        "floor1_max_MPa": 4.872242485929328,
+        "floor2_mm": 0.6601571684310162,
+        "floor2_Nmm": 5.665126614841757,
+        "floor2_p99_MPa": 2.9577531078283403,
+        "floor2_max_MPa": 5.669520639033122,
+        "floor3_mm": 0.7258414911351554,
+        "floor3_Nmm": 6.922554800782274,
+        "floor3_p99_MPa": 2.6783671157455213,
+        "floor3_max_MPa": 4.872242485928175,
+        "floor4_mm": 0.66015716843172,
+        "floor4_Nmm": 5.6651266148443655,
+        "floor4_p99_MPa": 2.9577531078291313,
+        "floor4_max_MPa": 5.669520639036265,
+        "compression_N_mm": 3.02983983833234
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.375041189213826,
+          "equiv_peak_MPa": 2.6188504045707703,
+          "max_deflection_mm": 0.3901427911693067
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 5.941692711081067,
+          "equiv_peak_MPa": 3.368654945626677,
+          "max_deflection_mm": 0.39224510358344855
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 5.37504118921468,
+          "equiv_peak_MPa": 2.6188504045705665,
+          "max_deflection_mm": 0.3901427911692462
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 5.941692711079699,
+          "equiv_peak_MPa": 3.3686549456277692,
+          "max_deflection_mm": 0.3922451035837764
+        }
+      ],
+      "linear_10g_mm": 0.2704790879648422,
+      "linear_10g_peak_MPa": 1.864841120821352,
+      "relative_stiffness": {
+        "distributed": 0.937680198804736,
+        "patch": 0.9478564263754232,
+        "twist": 0.9425029264648277,
+        "payload": 0.9415629650402411,
+        "buckling": 0.9368373764723064,
+        "floor1": 0.750910772569675,
+        "floor2": 0.7675742597319269,
+        "floor3": 0.7509107725703753,
+        "floor4": 0.7675742597323783
+      }
+    }
+  },
+  {
+    "panel": "LogicCover",
+    "scenario": "fine",
+    "n": 176,
+    "overrides": {},
+    "control": {
+      "values": {
+        "n": 176,
+        "edge_mm": 0.75,
+        "elems": 29480,
+        "dof": 90587,
+        "plate_mm3": 49747.5,
+        "distributed_mm": 0.3566353882848292,
+        "distributed_Nmm": 1.973758444810874,
+        "distributed_p99_MPa": 1.0409546197679382,
+        "distributed_max_MPa": 1.9022722263307048,
+        "patch_mm": 0.8135330226224369,
+        "patch_Nmm": 7.9990873260047675,
+        "patch_p99_MPa": 2.1263546752798823,
+        "patch_max_MPa": 2.914310732635223,
+        "twist_mm": 0.06537713975702923,
+        "twist_Nmm": 0.500452481083588,
+        "twist_p99_MPa": 0.6017998386069647,
+        "twist_max_MPa": 0.8525197214975865,
+        "payload_mm": 0.07531814632338321,
+        "payload_Nmm": 0.12980865789171983,
+        "payload_p99_MPa": 0.27862743207465657,
+        "payload_max_MPa": 0.5254244548216649,
+        "floor1_mm": 0.5455816164442496,
+        "floor1_Nmm": 5.1162332704317945,
+        "floor1_p99_MPa": 1.943210515701804,
+        "floor1_max_MPa": 4.235778349295554,
+        "floor2_mm": 0.5743812361187427,
+        "floor2_Nmm": 4.260309279389434,
+        "floor2_p99_MPa": 2.1140201230103757,
+        "floor2_max_MPa": 4.7332278605760285,
+        "floor3_mm": 0.5455816164444619,
+        "floor3_Nmm": 5.116233270434227,
+        "floor3_p99_MPa": 1.9432105157027078,
+        "floor3_max_MPa": 4.235778349298946,
+        "floor4_mm": 0.5743812361198272,
+        "floor4_Nmm": 4.260309279394437,
+        "floor4_p99_MPa": 2.1140201230116524,
+        "floor4_max_MPa": 4.733227860580783,
+        "compression_N_mm": 3.281214164372838
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.252300298584221,
+          "equiv_peak_MPa": 2.648335823803717,
+          "max_deflection_mm": 0.3411140103396444
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 6.851638385590297,
+          "equiv_peak_MPa": 3.2430365697268155,
+          "max_deflection_mm": 0.3935452525353982
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 6.2523002985827345,
+          "equiv_peak_MPa": 2.6483358238052084,
+          "max_deflection_mm": 0.341114010339696
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 6.851638385586275,
+          "equiv_peak_MPa": 3.2430365697281696,
+          "max_deflection_mm": 0.39354525253591016
+        }
+      ],
+      "linear_10g_mm": 0.2510604877446107,
+      "linear_10g_peak_MPa": 1.7514148494055497
+    },
+    "R1": {
+      "values": {
+        "n": 176,
+        "edge_mm": 0.75,
+        "elems": 29480,
+        "dof": 90587,
+        "plate_mm3": 48278.22198465535,
+        "distributed_mm": 0.3758750585896445,
+        "distributed_Nmm": 2.105784722489002,
+        "distributed_p99_MPa": 1.0593191525752401,
+        "distributed_max_MPa": 1.9217617774643363,
+        "patch_mm": 0.8568166911654127,
+        "patch_Nmm": 8.434940917855796,
+        "patch_p99_MPa": 2.132598506506591,
+        "patch_max_MPa": 2.9316569203932916,
+        "twist_mm": 0.06709768227873769,
+        "twist_Nmm": 0.53106314128619,
+        "twist_p99_MPa": 0.5987042234303537,
+        "twist_max_MPa": 0.8483523480769593,
+        "payload_mm": 0.0796763134980502,
+        "payload_Nmm": 0.1380742007562614,
+        "payload_p99_MPa": 0.2828075316971481,
+        "payload_max_MPa": 0.5500292055628212,
+        "floor1_mm": 0.7140903510250521,
+        "floor1_Nmm": 6.810441027824345,
+        "floor1_p99_MPa": 2.6728185319495577,
+        "floor1_max_MPa": 4.84407864115354,
+        "floor2_mm": 0.6477927887210808,
+        "floor2_Nmm": 5.550590898888621,
+        "floor2_p99_MPa": 2.9336197278397926,
+        "floor2_max_MPa": 5.406221052201877,
+        "floor3_mm": 0.7140903510256192,
+        "floor3_Nmm": 6.810441027829933,
+        "floor3_p99_MPa": 2.6728185319538,
+        "floor3_max_MPa": 4.844078641158676,
+        "floor4_mm": 0.6477927887206202,
+        "floor4_Nmm": 5.550590898887508,
+        "floor4_p99_MPa": 2.933619727841441,
+        "floor4_max_MPa": 5.406221052201383,
+        "compression_N_mm": 3.083144261598417
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.419102673466614,
+          "equiv_peak_MPa": 2.6250559514757668,
+          "max_deflection_mm": 0.3869728930336573
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 6.002682712765059,
+          "equiv_peak_MPa": 3.245182965143873,
+          "max_deflection_mm": 0.38884945743099
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 5.41910267346439,
+          "equiv_peak_MPa": 2.625055951477473,
+          "max_deflection_mm": 0.3869728930338058
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 6.00268271276566,
+          "equiv_peak_MPa": 3.245182965143902,
+          "max_deflection_mm": 0.38884945743075244
+        }
+      ],
+      "linear_10g_mm": 0.2655877116601673,
+      "linear_10g_peak_MPa": 1.833430685209404,
+      "relative_stiffness": {
+        "distributed": 0.9373030508445921,
+        "patch": 0.9483276058367668,
+        "twist": 0.9423596596659568,
+        "payload": 0.9401369494136526,
+        "buckling": 0.9396351798901004,
+        "floor1": 0.7512337673183289,
+        "floor2": 0.76754157476143,
+        "floor3": 0.7512337673180697,
+        "floor4": 0.7675415747624853
+      }
+    }
+  },
+  {
+    "panel": "LogicCover",
+    "scenario": "frame",
+    "n": 132,
+    "overrides": {
+      "support": "ledge"
+    },
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 48427,
+        "plate_mm3": 49008.0,
+        "distributed_mm": 0.08126041083305881,
+        "distributed_Nmm": 0.24650899145313623,
+        "distributed_p99_MPa": 0.30753484565116973,
+        "distributed_max_MPa": 0.44411652573245824,
+        "patch_mm": 0.34101414997100993,
+        "patch_Nmm": 3.2970659158576328,
+        "patch_p99_MPa": 1.5967876005865884,
+        "patch_max_MPa": 1.9227486385331038,
+        "twist_mm": 0.01277266413159596,
+        "twist_Nmm": 0.08716025205719977,
+        "twist_p99_MPa": 0.27259760904694436,
+        "twist_max_MPa": 0.5903623602779408,
+        "payload_mm": 0.007973972717184587,
+        "payload_Nmm": 0.011072938650995316,
+        "payload_p99_MPa": 0.09352532432170707,
+        "payload_max_MPa": 0.16804031601310943,
+        "floor1_mm": 0.1611653177119556,
+        "floor1_Nmm": 1.4907984341175409,
+        "floor1_p99_MPa": 1.1944295773203224,
+        "floor1_max_MPa": 1.7423724729800885,
+        "floor2_mm": 0.050764305703119204,
+        "floor2_Nmm": 0.3945490751827378,
+        "floor2_p99_MPa": 0.7447318975775719,
+        "floor2_max_MPa": 1.1375332550202788,
+        "floor3_mm": 0.16116531771196257,
+        "floor3_Nmm": 1.4907984341176164,
+        "floor3_p99_MPa": 1.1944295773204312,
+        "floor3_max_MPa": 1.742372472980135,
+        "floor4_mm": 0.05076430570312134,
+        "floor4_Nmm": 0.394549075182749,
+        "floor4_p99_MPa": 0.7447318975775734,
+        "floor4_max_MPa": 1.1375332550203112,
+        "compression_N_mm": 7.444172649165822
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 11.582586010065747,
+          "equiv_peak_MPa": 2.0181179029862832,
+          "max_deflection_mm": 0.18667111542382983
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 22.514612824567067,
+          "equiv_peak_MPa": 2.561112081185109,
+          "max_deflection_mm": 0.11429386882136908
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 11.582586010065455,
+          "equiv_peak_MPa": 2.0181179029862863,
+          "max_deflection_mm": 0.1866711154238332
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 22.514612824566754,
+          "equiv_peak_MPa": 2.561112081185146,
+          "max_deflection_mm": 0.1142938688213723
+        }
+      ],
+      "linear_10g_mm": 0.02657990905728196,
+      "linear_10g_peak_MPa": 0.5601343867103648
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 48427,
+        "plate_mm3": 47506.72624582776,
+        "distributed_mm": 0.08717649127855524,
+        "distributed_Nmm": 0.2688142663849379,
+        "distributed_p99_MPa": 0.31351987706106504,
+        "distributed_max_MPa": 0.4516792685987631,
+        "patch_mm": 0.3646027510062768,
+        "patch_Nmm": 3.5308204323579377,
+        "patch_p99_MPa": 1.6197530957892743,
+        "patch_max_MPa": 1.9398825417105667,
+        "twist_mm": 0.013376713131214052,
+        "twist_Nmm": 0.09339489130429124,
+        "twist_p99_MPa": 0.2694603883471571,
+        "twist_max_MPa": 0.5908508885951387,
+        "payload_mm": 0.00863016179173202,
+        "payload_Nmm": 0.011833399944083925,
+        "payload_p99_MPa": 0.0942553855432353,
+        "payload_max_MPa": 0.16758211865839154,
+        "floor1_mm": 0.2599312878714252,
+        "floor1_Nmm": 2.3734675298204286,
+        "floor1_p99_MPa": 1.8177821418860907,
+        "floor1_max_MPa": 3.1438943592176862,
+        "floor2_mm": 0.08652671930689025,
+        "floor2_Nmm": 0.6569064314942635,
+        "floor2_p99_MPa": 1.2367919583450222,
+        "floor2_max_MPa": 2.421055206086469,
+        "floor3_mm": 0.2599312878714138,
+        "floor3_Nmm": 2.37346752982034,
+        "floor3_p99_MPa": 1.8177821418859434,
+        "floor3_max_MPa": 3.143894359217144,
+        "floor4_mm": 0.0865267193068858,
+        "floor4_Nmm": 0.6569064314942277,
+        "floor4_p99_MPa": 1.2367919583449645,
+        "floor4_max_MPa": 2.4210552060863124,
+        "compression_N_mm": 7.008866503197636
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 9.179591401153628,
+          "equiv_peak_MPa": 2.8859665626010065,
+          "max_deflection_mm": 0.23860630150353232
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 17.44870663393597,
+          "equiv_peak_MPa": 4.224428203556619,
+          "max_deflection_mm": 0.15097793411828514
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 9.179591401153798,
+          "equiv_peak_MPa": 2.8859665626005624,
+          "max_deflection_mm": 0.23860630150352624
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 17.448706633936443,
+          "equiv_peak_MPa": 4.22442820355646,
+          "max_deflection_mm": 0.15097793411828148
+        }
+      ],
+      "linear_10g_mm": 0.028767205972440067,
+      "linear_10g_peak_MPa": 0.5586070621946385,
+      "relative_stiffness": {
+        "distributed": 0.9170234703992204,
+        "patch": 0.9337959771734412,
+        "twist": 0.9332443224675073,
+        "payload": 0.9357360271196783,
+        "buckling": 0.9415239051425055,
+        "floor1": 0.6281098921249331,
+        "floor2": 0.600616855410074,
+        "floor3": 0.6281098921249885,
+        "floor4": 0.6006168554101239
+      }
+    }
+  },
+  {
+    "panel": "LogicCover",
+    "scenario": "low",
+    "n": 132,
+    "overrides": {
+      "modulus": 1220,
+      "shear": 200,
+      "core": 0.075
+    },
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 50675,
+        "plate_mm3": 49008.0,
+        "distributed_mm": 0.5515725817097868,
+        "distributed_Nmm": 3.14849187762428,
+        "distributed_p99_MPa": 1.013359353459996,
+        "distributed_max_MPa": 1.8675744951862296,
+        "patch_mm": 1.216623193795181,
+        "patch_Nmm": 11.933383098164313,
+        "patch_p99_MPa": 2.2417358443361843,
+        "patch_max_MPa": 2.939519750953969,
+        "twist_mm": 0.11236890974667384,
+        "twist_Nmm": 0.8539647730303296,
+        "twist_p99_MPa": 0.6986113147617371,
+        "twist_max_MPa": 1.2404026101587118,
+        "payload_mm": 0.11860549498451585,
+        "payload_Nmm": 0.21198780077771687,
+        "payload_p99_MPa": 0.2898155705890951,
+        "payload_max_MPa": 0.5193581339233905,
+        "floor1_mm": 0.8294108102205054,
+        "floor1_Nmm": 7.903745581051451,
+        "floor1_p99_MPa": 2.0089988110286825,
+        "floor1_max_MPa": 3.840901164273399,
+        "floor2_mm": 0.885881726822104,
+        "floor2_Nmm": 6.852481162436255,
+        "floor2_p99_MPa": 2.2824293398384743,
+        "floor2_max_MPa": 4.567652878429844,
+        "floor3_mm": 0.829410810220207,
+        "floor3_Nmm": 7.903745581048532,
+        "floor3_p99_MPa": 2.008998811028223,
+        "floor3_max_MPa": 3.8409011642714592,
+        "floor4_mm": 0.8858817268214589,
+        "floor4_Nmm": 6.852481162432285,
+        "floor4_p99_MPa": 2.282429339837773,
+        "floor4_max_MPa": 4.567652878427338,
+        "compression_N_mm": 2.2066829917892616
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.030353689413353,
+          "equiv_peak_MPa": 1.9321091342374734,
+          "max_deflection_mm": 0.41722297292320376
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 5.4024539373069285,
+          "equiv_peak_MPa": 2.4676534277324635,
+          "max_deflection_mm": 0.47859352230583363
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 5.030353689414282,
+          "equiv_peak_MPa": 1.9321091342368546,
+          "max_deflection_mm": 0.4172229729231307
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 5.4024539373084925,
+          "equiv_peak_MPa": 2.467653427731824,
+          "max_deflection_mm": 0.4785935223056237
+        }
+      ],
+      "linear_10g_mm": 0.3953516499483862,
+      "linear_10g_peak_MPa": 1.731193779744635
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 50675,
+        "plate_mm3": 47506.72624582776,
+        "distributed_mm": 0.5846868708974301,
+        "distributed_Nmm": 3.3868127425622467,
+        "distributed_p99_MPa": 1.0811530882425828,
+        "distributed_max_MPa": 1.8765901385334143,
+        "patch_mm": 1.2909261657702975,
+        "patch_Nmm": 12.678111936800027,
+        "patch_p99_MPa": 2.258153765859716,
+        "patch_max_MPa": 2.9681207755233725,
+        "twist_mm": 0.11713648173266349,
+        "twist_Nmm": 0.9184493064899287,
+        "twist_p99_MPa": 0.6937827093547311,
+        "twist_max_MPa": 1.2453826066872513,
+        "payload_mm": 0.12644285640449537,
+        "payload_Nmm": 0.22798348469983135,
+        "payload_p99_MPa": 0.2927245490408923,
+        "payload_max_MPa": 0.5333395639175534,
+        "floor1_mm": 1.0780374356420266,
+        "floor1_Nmm": 10.335501356313246,
+        "floor1_p99_MPa": 2.8205370096178237,
+        "floor1_max_MPa": 4.507858726303491,
+        "floor2_mm": 1.0116797772411086,
+        "floor2_Nmm": 8.794909877314916,
+        "floor2_p99_MPa": 3.091490945857386,
+        "floor2_max_MPa": 5.295789972817701,
+        "floor3_mm": 1.0780374356414617,
+        "floor3_Nmm": 10.335501356307942,
+        "floor3_p99_MPa": 2.820537009616537,
+        "floor3_max_MPa": 4.5078587263011185,
+        "floor4_mm": 1.0116797772401571,
+        "floor4_Nmm": 8.794909877309928,
+        "floor4_p99_MPa": 3.091490945856527,
+        "floor4_max_MPa": 5.295789972814723,
+        "compression_N_mm": 2.0837598610294785
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.39895200569622,
+          "equiv_peak_MPa": 1.9829854185467948,
+          "max_deflection_mm": 0.47422349397331026
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.768692306452475,
+          "equiv_peak_MPa": 2.5253992899963933,
+          "max_deflection_mm": 0.4824389570323228
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.398952005697349,
+          "equiv_peak_MPa": 1.98298541854626,
+          "max_deflection_mm": 0.4742234939731834
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.768692306453827,
+          "equiv_peak_MPa": 2.5253992899956894,
+          "max_deflection_mm": 0.4824389570320059
+        }
+      ],
+      "linear_10g_mm": 0.4214761880149846,
+      "linear_10g_peak_MPa": 1.7777985463918449,
+      "relative_stiffness": {
+        "distributed": 0.929632700992595,
+        "patch": 0.9412586951157899,
+        "twist": 0.9297897739113745,
+        "payload": 0.9298384093778775,
+        "buckling": 0.9442950658444544,
+        "floor1": 0.764718160113597,
+        "floor2": 0.7791417146992204,
+        "floor3": 0.7647181601137069,
+        "floor4": 0.7791417146992109
+      }
+    }
+  },
+  {
+    "panel": "LogicCover",
+    "scenario": "solid",
+    "n": 132,
+    "overrides": {
+      "core": 1.0
+    },
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 50675,
+        "plate_mm3": 49008.0,
+        "distributed_mm": 0.2944592915430057,
+        "distributed_Nmm": 1.601272796317961,
+        "distributed_p99_MPa": 0.9153744447975418,
+        "distributed_max_MPa": 1.4998050958621365,
+        "patch_mm": 0.6849401989471732,
+        "patch_Nmm": 6.731809577319866,
+        "patch_p99_MPa": 1.7437646386281207,
+        "patch_max_MPa": 2.32870104676833,
+        "twist_mm": 0.054976472541052195,
+        "twist_Nmm": 0.4006094812085503,
+        "twist_p99_MPa": 0.5183412011651324,
+        "twist_max_MPa": 0.769739407472369,
+        "payload_mm": 0.06146487014425833,
+        "payload_Nmm": 0.10379274327236516,
+        "payload_p99_MPa": 0.24479408471628883,
+        "payload_max_MPa": 0.42394119682176395,
+        "floor1_mm": 0.45010903104476596,
+        "floor1_Nmm": 4.178386461333796,
+        "floor1_p99_MPa": 1.6356814532008555,
+        "floor1_max_MPa": 3.4497221996211067,
+        "floor2_mm": 0.4731795469516717,
+        "floor2_Nmm": 3.4330103186583627,
+        "floor2_p99_MPa": 1.6992224913498908,
+        "floor2_max_MPa": 3.928584376707093,
+        "floor3_mm": 0.45010903104358274,
+        "floor3_Nmm": 4.17838646132257,
+        "floor3_p99_MPa": 1.6356814531950643,
+        "floor3_max_MPa": 3.4497221996101755,
+        "floor4_mm": 0.473179546950367,
+        "floor4_Nmm": 3.433010318649604,
+        "floor4_p99_MPa": 1.6992224913485217,
+        "floor4_max_MPa": 3.9285843766989093,
+        "compression_N_mm": 3.9053303214451134
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.918480082754553,
+          "equiv_peak_MPa": 2.3866834329114854,
+          "max_deflection_mm": 0.31140703663511643
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 7.632686827175127,
+          "equiv_peak_MPa": 2.9985654221538236,
+          "max_deflection_mm": 0.3611631294906719
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 6.918480082763847,
+          "equiv_peak_MPa": 2.386683432907129,
+          "max_deflection_mm": 0.31140703663471614
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 7.6326868271848625,
+          "equiv_peak_MPa": 2.998565422151402,
+          "max_deflection_mm": 0.36116312949013674
+        }
+      ],
+      "linear_10g_mm": 0.2048829004808611,
+      "linear_10g_peak_MPa": 1.4131373227392132
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16336,
+        "dof": 50675,
+        "plate_mm3": 47506.72624582776,
+        "distributed_mm": 0.3023460397247405,
+        "distributed_Nmm": 1.66267694706194,
+        "distributed_p99_MPa": 0.9517950200270188,
+        "distributed_max_MPa": 1.5469581874979306,
+        "patch_mm": 0.7036758768297255,
+        "patch_Nmm": 6.926458154320347,
+        "patch_p99_MPa": 1.761749601881876,
+        "patch_max_MPa": 2.3465456424215296,
+        "twist_mm": 0.05491848756510283,
+        "twist_Nmm": 0.4120544695764163,
+        "twist_p99_MPa": 0.5197084498510594,
+        "twist_max_MPa": 0.7710501897284511,
+        "payload_mm": 0.0631982156369589,
+        "payload_Nmm": 0.10706147173834153,
+        "payload_p99_MPa": 0.24897279939031491,
+        "payload_max_MPa": 0.44166726071010426,
+        "floor1_mm": 0.5846454666344629,
+        "floor1_Nmm": 5.55034637343151,
+        "floor1_p99_MPa": 2.292820636020455,
+        "floor1_max_MPa": 3.9181215516279444,
+        "floor2_mm": 0.5193942099372212,
+        "floor2_Nmm": 4.449563323013654,
+        "floor2_p99_MPa": 2.513149368592534,
+        "floor2_max_MPa": 4.465089128660671,
+        "floor3_mm": 0.5846454666344789,
+        "floor3_Nmm": 5.550346373431508,
+        "floor3_p99_MPa": 2.2928206360204024,
+        "floor3_max_MPa": 3.918121551626689,
+        "floor4_mm": 0.5193942099374232,
+        "floor4_Nmm": 4.449563323014891,
+        "floor4_p99_MPa": 2.513149368594205,
+        "floor4_max_MPa": 4.465089128661512,
+        "compression_N_mm": 3.7229570517928328
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.002814938077627,
+          "equiv_peak_MPa": 2.3519758579316115,
+          "max_deflection_mm": 0.35095185405927193
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 6.704344187117491,
+          "equiv_peak_MPa": 2.9935494344697675,
+          "max_deflection_mm": 0.3482197552215091
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 6.002814938077629,
+          "equiv_peak_MPa": 2.3519758579308583,
+          "max_deflection_mm": 0.3509518540592816
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 6.704344187116559,
+          "equiv_peak_MPa": 2.9935494344699154,
+          "max_deflection_mm": 0.34821975522159615
+        }
+      ],
+      "linear_10g_mm": 0.21066071878986303,
+      "linear_10g_peak_MPa": 1.4722242023670142,
+      "relative_stiffness": {
+        "distributed": 0.9630691031998223,
+        "patch": 0.9718978195401253,
+        "twist": 0.9722245741451823,
+        "payload": 0.9694686761455592,
+        "buckling": 0.9533014483689575,
+        "floor1": 0.7528154425343552,
+        "floor2": 0.7715387037875014,
+        "floor3": 0.7528154425323329,
+        "floor4": 0.7715387037853186
+      }
+    }
+  },
+  {
+    "panel": "RearCover",
+    "scenario": "reference",
+    "n": 88,
+    "overrides": {},
+    "control": {
+      "values": {
+        "n": 88,
+        "edge_mm": 1.5,
+        "elems": 6956,
+        "dof": 22587,
+        "plate_mm3": 46953.0,
+        "distributed_mm": 0.4118314122466719,
+        "distributed_Nmm": 2.2357848131817737,
+        "distributed_p99_MPa": 1.197970439687783,
+        "distributed_max_MPa": 1.8243022153366135,
+        "patch_mm": 0.9653674480457353,
+        "patch_Nmm": 9.534242364436556,
+        "patch_p99_MPa": 2.243795560030424,
+        "patch_max_MPa": 2.896746314311618,
+        "twist_mm": 0.06813628218841526,
+        "twist_Nmm": 0.5815048955887331,
+        "twist_p99_MPa": 0.6469547807789411,
+        "twist_max_MPa": 0.7910536541847973,
+        "floor1_mm": 0.8634729538949946,
+        "floor1_Nmm": 8.510345034909355,
+        "floor1_p99_MPa": 2.4280916872099625,
+        "floor1_max_MPa": 4.427532899046766,
+        "floor2_mm": 0.8634729538948924,
+        "floor2_Nmm": 8.510345034908507,
+        "floor2_p99_MPa": 2.42809168720958,
+        "floor2_max_MPa": 4.4275328990461595,
+        "floor3_mm": 0.863472953894313,
+        "floor3_Nmm": 8.510345034902802,
+        "floor3_p99_MPa": 2.4280916872084997,
+        "floor3_max_MPa": 4.427532899043729,
+        "floor4_mm": 0.8634729538941572,
+        "floor4_Nmm": 8.510345034901396,
+        "floor4_p99_MPa": 2.428091687207896,
+        "floor4_max_MPa": 4.427532899042176,
+        "compression_N_mm": 2.7892016464569482
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.847763381216224,
+          "equiv_peak_MPa": 2.1463631857129024,
+          "max_deflection_mm": 0.418591256656276
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.847763381216466,
+          "equiv_peak_MPa": 2.1463631857127154,
+          "max_deflection_mm": 0.41859125665624736
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.8477633812180905,
+          "equiv_peak_MPa": 2.1463631857122563,
+          "max_deflection_mm": 0.41859125665610675
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.847763381218491,
+          "equiv_peak_MPa": 2.1463631857116807,
+          "max_deflection_mm": 0.4185912566560658
+        }
+      ]
+    },
+    "R1": {
+      "values": {
+        "n": 88,
+        "edge_mm": 1.5,
+        "elems": 6956,
+        "dof": 22587,
+        "plate_mm3": 45502.00516557314,
+        "distributed_mm": 0.4483074878534149,
+        "distributed_Nmm": 2.426605565269413,
+        "distributed_p99_MPa": 1.228970555638774,
+        "distributed_max_MPa": 1.8837493625476733,
+        "patch_mm": 1.0453671896539405,
+        "patch_Nmm": 10.329798783757612,
+        "patch_p99_MPa": 2.2174825209558278,
+        "patch_max_MPa": 3.0180119427432026,
+        "twist_mm": 0.07018875270875459,
+        "twist_Nmm": 0.5992639487968197,
+        "twist_p99_MPa": 0.6394519897835688,
+        "twist_max_MPa": 0.7839559506183993,
+        "floor1_mm": 1.1121855813181571,
+        "floor1_Nmm": 10.841069139336096,
+        "floor1_p99_MPa": 3.292306032378719,
+        "floor1_max_MPa": 4.702155302470268,
+        "floor2_mm": 1.1121855813183283,
+        "floor2_Nmm": 10.841069139337808,
+        "floor2_p99_MPa": 3.292306032379274,
+        "floor2_max_MPa": 4.702155302471378,
+        "floor3_mm": 1.112185581316806,
+        "floor3_Nmm": 10.84106913932272,
+        "floor3_p99_MPa": 3.2923060323758477,
+        "floor3_max_MPa": 4.702155302463357,
+        "floor4_mm": 1.1121855813170478,
+        "floor4_Nmm": 10.84106913932518,
+        "floor4_p99_MPa": 3.2923060323766093,
+        "floor4_max_MPa": 4.702155302464655,
+        "compression_N_mm": 2.5849653621805317
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.295155987434745,
+          "equiv_peak_MPa": 2.0196490501253206,
+          "max_deflection_mm": 0.4777010558737275
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.295155987434406,
+          "equiv_peak_MPa": 2.0196490501256377,
+          "max_deflection_mm": 0.47770105587376327
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.295155987437394,
+          "equiv_peak_MPa": 2.019649050123598,
+          "max_deflection_mm": 0.47770105587344186
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.295155987436907,
+          "equiv_peak_MPa": 2.0196490501239266,
+          "max_deflection_mm": 0.4777010558734915
+        }
+      ],
+      "relative_stiffness": {
+        "distributed": 0.9213630946789436,
+        "patch": 0.9229843256412725,
+        "twist": 0.9703652234649814,
+        "buckling": 0.9267760778300655,
+        "floor1": 0.7850097555443251,
+        "floor2": 0.7850097555441229,
+        "floor3": 0.7850097555446891,
+        "floor4": 0.7850097555443813
+      }
+    }
+  },
+  {
+    "panel": "RearCover",
+    "scenario": "refine",
+    "n": 132,
+    "overrides": {},
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 48023,
+        "plate_mm3": 45408.0,
+        "distributed_mm": 0.4104145649396489,
+        "distributed_Nmm": 2.1899143306027167,
+        "distributed_p99_MPa": 1.1482961136783763,
+        "distributed_max_MPa": 2.031582694601513,
+        "patch_mm": 0.9906668982590192,
+        "patch_Nmm": 9.782814126149416,
+        "patch_p99_MPa": 2.333014733039698,
+        "patch_max_MPa": 3.2333992089514574,
+        "twist_mm": 0.068184600604219,
+        "twist_Nmm": 0.5822978596742094,
+        "twist_p99_MPa": 0.6705444542425907,
+        "twist_max_MPa": 0.8885054430975781,
+        "floor1_mm": 0.8946803175750787,
+        "floor1_Nmm": 8.729366900701995,
+        "floor1_p99_MPa": 2.566399268421498,
+        "floor1_max_MPa": 4.82890704370127,
+        "floor2_mm": 0.8946803175753832,
+        "floor2_Nmm": 8.729366900703658,
+        "floor2_p99_MPa": 2.566399268422204,
+        "floor2_max_MPa": 4.828907043703843,
+        "floor3_mm": 0.8946803175740656,
+        "floor3_Nmm": 8.729366900691131,
+        "floor3_p99_MPa": 2.5663992684197057,
+        "floor3_max_MPa": 4.828907043694198,
+        "floor4_mm": 0.8946803175740701,
+        "floor4_Nmm": 8.729366900691268,
+        "floor4_p99_MPa": 2.5663992684192167,
+        "floor4_max_MPa": 4.828907043695906,
+        "compression_N_mm": 2.7863273258498067
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.786561287894529,
+          "equiv_peak_MPa": 2.3113859518221718,
+          "max_deflection_mm": 0.42824421731460555
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.786561287894074,
+          "equiv_peak_MPa": 2.3113859518231834,
+          "max_deflection_mm": 0.4282442173147105
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.786561287897508,
+          "equiv_peak_MPa": 2.311385951820225,
+          "max_deflection_mm": 0.4282442173143871
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.78656128789747,
+          "equiv_peak_MPa": 2.3113859518210242,
+          "max_deflection_mm": 0.4282442173143859
+        }
+      ]
+    },
+    "process": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 48023,
+        "plate_mm3": 45408.0,
+        "distributed_mm": 0.42149716205963283,
+        "distributed_Nmm": 2.251390163188777,
+        "distributed_p99_MPa": 1.1436540819290504,
+        "distributed_max_MPa": 2.028209180838867,
+        "patch_mm": 1.0169189807852848,
+        "patch_Nmm": 10.041310050593225,
+        "patch_p99_MPa": 2.3152616036175604,
+        "patch_max_MPa": 3.2318065473955864,
+        "twist_mm": 0.07028818564129982,
+        "twist_Nmm": 0.6009444539811999,
+        "twist_p99_MPa": 0.6657003049872061,
+        "twist_max_MPa": 0.8863199960370997,
+        "floor1_mm": 0.9191078882972906,
+        "floor1_Nmm": 8.967245425270965,
+        "floor1_p99_MPa": 2.543468960230194,
+        "floor1_max_MPa": 4.826394118164923,
+        "floor2_mm": 0.9191078882963897,
+        "floor2_Nmm": 8.96724542526611,
+        "floor2_p99_MPa": 2.543468960228375,
+        "floor2_max_MPa": 4.8263941181595404,
+        "floor3_mm": 0.9191078882984803,
+        "floor3_Nmm": 8.967245425283402,
+        "floor3_p99_MPa": 2.543468960232867,
+        "floor3_max_MPa": 4.826394118172996,
+        "floor4_mm": 0.9191078882972047,
+        "floor4_Nmm": 8.967245425276316,
+        "floor4_p99_MPa": 2.543468960229514,
+        "floor4_max_MPa": 4.826394118166071,
+        "compression_N_mm": 2.7135310660305736
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.722646835043766,
+          "equiv_peak_MPa": 2.279335490682542,
+          "max_deflection_mm": 0.43406219597309587
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.722646835045045,
+          "equiv_peak_MPa": 2.279335490680617,
+          "max_deflection_mm": 0.4340621959727879
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.722646835040491,
+          "equiv_peak_MPa": 2.2793354906847743,
+          "max_deflection_mm": 0.4340621959733567
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.722646835042357,
+          "equiv_peak_MPa": 2.2793354906824046,
+          "max_deflection_mm": 0.43406219597292584
+        }
+      ],
+      "relative_stiffness": {
+        "distributed": 0.9726942785878622,
+        "patch": 0.9742567530390582,
+        "twist": 0.9689711849681638,
+        "buckling": 0.9738737587849515,
+        "floor1": 0.9734725087484954,
+        "floor2": 0.9734725087492079,
+        "floor3": 0.9734725087459338,
+        "floor4": 0.9734725087467183
+      }
+    },
+    "geometry": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 48023,
+        "plate_mm3": 43878.39328703808,
+        "distributed_mm": 0.43808135954263694,
+        "distributed_Nmm": 2.333235792439626,
+        "distributed_p99_MPa": 1.1962445326572275,
+        "distributed_max_MPa": 2.109484103433518,
+        "patch_mm": 1.0495648242512072,
+        "patch_Nmm": 10.371973196849943,
+        "patch_p99_MPa": 2.3196682533724764,
+        "patch_max_MPa": 3.380666800771797,
+        "twist_mm": 0.06831296505648551,
+        "twist_Nmm": 0.5832507271503826,
+        "twist_p99_MPa": 0.6711032777555048,
+        "twist_max_MPa": 0.8901230747566788,
+        "floor1_mm": 1.1313149861369547,
+        "floor1_Nmm": 11.037393691895772,
+        "floor1_p99_MPa": 3.499176888581092,
+        "floor1_max_MPa": 5.216755820455022,
+        "floor2_mm": 1.131314986136831,
+        "floor2_Nmm": 11.037393691894637,
+        "floor2_p99_MPa": 3.499176888581006,
+        "floor2_max_MPa": 5.216755820454535,
+        "floor3_mm": 1.1313149861372462,
+        "floor3_Nmm": 11.037393691898545,
+        "floor3_p99_MPa": 3.4991768885826624,
+        "floor3_max_MPa": 5.216755820455481,
+        "floor4_mm": 1.1313149861361207,
+        "floor4_Nmm": 11.037393691887388,
+        "floor4_p99_MPa": 3.499176888581262,
+        "floor4_max_MPa": 5.21675582044678,
+        "compression_N_mm": 2.6292085131798646
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.256785151461711,
+          "equiv_peak_MPa": 2.2206608715314395,
+          "max_deflection_mm": 0.48157648346139004
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.25678515146193,
+          "equiv_peak_MPa": 2.220660871531346,
+          "max_deflection_mm": 0.4815764834613621
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.256785151461177,
+          "equiv_peak_MPa": 2.220660871531356,
+          "max_deflection_mm": 0.48157648346145365
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.256785151463328,
+          "equiv_peak_MPa": 2.220660871528774,
+          "max_deflection_mm": 0.4815764834612179
+        }
+      ],
+      "relative_stiffness": {
+        "distributed": 0.9385739485476293,
+        "patch": 0.9431970118396122,
+        "twist": 0.9983662815461394,
+        "buckling": 0.9436107842706448,
+        "floor1": 0.7908902358997623,
+        "floor2": 0.7908902358999942,
+        "floor3": 0.7908902358985792,
+        "floor4": 0.7908902358993911
+      }
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 48023,
+        "plate_mm3": 43878.39328703808,
+        "distributed_mm": 0.4496264629482378,
+        "distributed_Nmm": 2.3973087064992944,
+        "distributed_p99_MPa": 1.1914802394378052,
+        "distributed_max_MPa": 2.105859855801422,
+        "patch_mm": 1.0766562699691178,
+        "patch_Nmm": 10.638892626058722,
+        "patch_p99_MPa": 2.2932281512933548,
+        "patch_max_MPa": 3.378383777232421,
+        "twist_mm": 0.07041883092362,
+        "twist_Nmm": 0.6019157998335545,
+        "twist_p99_MPa": 0.6662484539436282,
+        "twist_max_MPa": 0.8879165872388668,
+        "floor1_mm": 1.158171011021778,
+        "floor1_Nmm": 11.302698610995028,
+        "floor1_p99_MPa": 3.4919843379035074,
+        "floor1_max_MPa": 5.211932048119299,
+        "floor2_mm": 1.1581710110211927,
+        "floor2_Nmm": 11.302698610989175,
+        "floor2_p99_MPa": 3.491984337902292,
+        "floor2_max_MPa": 5.211932048114109,
+        "floor3_mm": 1.1581710110200287,
+        "floor3_Nmm": 11.302698610977998,
+        "floor3_p99_MPa": 3.4919843379002034,
+        "floor3_max_MPa": 5.211932048113666,
+        "floor4_mm": 1.158171011018905,
+        "floor4_Nmm": 11.30269861096661,
+        "floor4_p99_MPa": 3.49198433789865,
+        "floor4_max_MPa": 5.211932048101674,
+        "compression_N_mm": 2.5630735046913617
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.206529357669286,
+          "equiv_peak_MPa": 2.192414517059124,
+          "max_deflection_mm": 0.4871880359064627
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.206529357670376,
+          "equiv_peak_MPa": 2.1924145170575087,
+          "max_deflection_mm": 0.4871880359063427
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.206529357672455,
+          "equiv_peak_MPa": 2.192414517058406,
+          "max_deflection_mm": 0.48718803590609394
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.206529357674574,
+          "equiv_peak_MPa": 2.1924145170544658,
+          "max_deflection_mm": 0.4871880359058666
+        }
+      ],
+      "relative_stiffness": {
+        "distributed": 0.9134886652960817,
+        "patch": 0.9195331196582959,
+        "twist": 0.9674075009083165,
+        "buckling": 0.9198752353726587,
+        "floor1": 0.7723259020823797,
+        "floor2": 0.7723259020829267,
+        "floor3": 0.7723259020825822,
+        "floor4": 0.7723259020833725
+      }
+    }
+  },
+  {
+    "panel": "RearCover",
+    "scenario": "fine",
+    "n": 176,
+    "overrides": {},
+    "control": {
+      "values": {
+        "n": 176,
+        "edge_mm": 0.75,
+        "elems": 27800,
+        "dof": 86879,
+        "plate_mm3": 46912.5,
+        "distributed_mm": 0.4026555095160033,
+        "distributed_Nmm": 2.1598454787801447,
+        "distributed_p99_MPa": 1.1581930190079472,
+        "distributed_max_MPa": 1.9983161693585416,
+        "patch_mm": 0.9570856258866094,
+        "patch_Nmm": 9.452637141036824,
+        "patch_p99_MPa": 2.2647049112596993,
+        "patch_max_MPa": 3.2860389819341935,
+        "twist_mm": 0.06321438945198207,
+        "twist_Nmm": 0.5517200025102104,
+        "twist_p99_MPa": 0.631426993981907,
+        "twist_max_MPa": 0.8401707382231975,
+        "floor1_mm": 0.8607095717946462,
+        "floor1_Nmm": 8.462705086511123,
+        "floor1_p99_MPa": 2.476992722016815,
+        "floor1_max_MPa": 4.594806662774955,
+        "floor2_mm": 0.8607095717930554,
+        "floor2_Nmm": 8.462705086497687,
+        "floor2_p99_MPa": 2.4769927220145633,
+        "floor2_max_MPa": 4.59480666275515,
+        "floor3_mm": 0.8607095717946727,
+        "floor3_Nmm": 8.462705086512354,
+        "floor3_p99_MPa": 2.476992722017118,
+        "floor3_max_MPa": 4.594806662774804,
+        "floor4_mm": 0.8607095717933811,
+        "floor4_Nmm": 8.46270508650227,
+        "floor4_p99_MPa": 2.4769927220146344,
+        "floor4_max_MPa": 4.594806662764791,
+        "compression_N_mm": 2.8052939096027454
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.861389230344511,
+          "equiv_peak_MPa": 2.233714362592937,
+          "max_deflection_mm": 0.4184244242776929
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.861389230348371,
+          "equiv_peak_MPa": 2.2337143625850824,
+          "max_deflection_mm": 0.41842442427725174
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.861389230344157,
+          "equiv_peak_MPa": 2.233714362592701,
+          "max_deflection_mm": 0.4184244242776753
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.861389230347054,
+          "equiv_peak_MPa": 2.233714362589164,
+          "max_deflection_mm": 0.41842442427729676
+        }
+      ]
+    },
+    "R1": {
+      "values": {
+        "n": 176,
+        "edge_mm": 0.75,
+        "elems": 27800,
+        "dof": 86879,
+        "plate_mm3": 45381.718357752994,
+        "distributed_mm": 0.44076539325435876,
+        "distributed_Nmm": 2.361485773615364,
+        "distributed_p99_MPa": 1.1858499690565467,
+        "distributed_max_MPa": 2.0618780144075317,
+        "patch_mm": 1.039515124935276,
+        "patch_Nmm": 10.272971862924123,
+        "patch_p99_MPa": 2.2481915722523587,
+        "patch_max_MPa": 3.3761053669806884,
+        "twist_mm": 0.06506340009478308,
+        "twist_Nmm": 0.5698579014534985,
+        "twist_p99_MPa": 0.6285812801906681,
+        "twist_max_MPa": 0.8365918021900122,
+        "floor1_mm": 1.1207403837934415,
+        "floor1_Nmm": 10.926081176548161,
+        "floor1_p99_MPa": 3.355089484377075,
+        "floor1_max_MPa": 5.015982205268805,
+        "floor2_mm": 1.1207403837904866,
+        "floor2_Nmm": 10.926081176519133,
+        "floor2_p99_MPa": 3.355089484368169,
+        "floor2_max_MPa": 5.015982205254882,
+        "floor3_mm": 1.1207403837942567,
+        "floor3_Nmm": 10.926081176555398,
+        "floor3_p99_MPa": 3.355089484385202,
+        "floor3_max_MPa": 5.015982205278881,
+        "floor4_mm": 1.120740383791057,
+        "floor4_Nmm": 10.926081176524018,
+        "floor4_p99_MPa": 3.3550894843721006,
+        "floor4_max_MPa": 5.015982205260415,
+        "compression_N_mm": 2.589532971018647
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.278413800180165,
+          "equiv_peak_MPa": 2.1460447488480194,
+          "max_deflection_mm": 0.47949911244410753
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.278413800185849,
+          "equiv_peak_MPa": 2.146044748844913,
+          "max_deflection_mm": 0.4794991124434802
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.278413800178748,
+          "equiv_peak_MPa": 2.1460447488516197,
+          "max_deflection_mm": 0.47949911244429744
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.278413800184892,
+          "equiv_peak_MPa": 2.146044748846801,
+          "max_deflection_mm": 0.47949911244361704
+        }
+      ],
+      "relative_stiffness": {
+        "distributed": 0.914612953807249,
+        "patch": 0.9201463088935399,
+        "twist": 0.9681711898755374,
+        "buckling": 0.9230879381851822,
+        "floor1": 0.7745416631788852,
+        "floor2": 0.7745416631797132,
+        "floor3": 0.7745416631784848,
+        "floor4": 0.7745416631797863
+      }
+    }
+  },
+  {
+    "panel": "RearCover",
+    "scenario": "frame",
+    "n": 132,
+    "overrides": {
+      "support": "ledge"
+    },
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 45775,
+        "plate_mm3": 45408.0,
+        "distributed_mm": 0.093081450244815,
+        "distributed_Nmm": 0.266732907925162,
+        "distributed_p99_MPa": 0.3298079130679227,
+        "distributed_max_MPa": 0.46754258336672144,
+        "patch_mm": 0.41063834188869,
+        "patch_Nmm": 4.0013353273990555,
+        "patch_p99_MPa": 1.7456298651555568,
+        "patch_max_MPa": 2.1833541708210134,
+        "twist_mm": 0.016445893660902336,
+        "twist_Nmm": 0.1052319730716389,
+        "twist_p99_MPa": 0.3035754200025892,
+        "twist_max_MPa": 0.343804806810697,
+        "floor1_mm": 0.2751877435423576,
+        "floor1_Nmm": 2.258516587541251,
+        "floor1_p99_MPa": 1.5675555436579718,
+        "floor1_max_MPa": 1.8357287365993367,
+        "floor2_mm": 0.27518774354233155,
+        "floor2_Nmm": 2.258516587541044,
+        "floor2_p99_MPa": 1.5675555436578172,
+        "floor2_max_MPa": 1.8357287365991641,
+        "floor3_mm": 0.2751877435423408,
+        "floor3_Nmm": 2.2585165875411017,
+        "floor3_p99_MPa": 1.5675555436578468,
+        "floor3_max_MPa": 1.8357287365992052,
+        "floor4_mm": 0.27518774354231224,
+        "floor4_Nmm": 2.258516587540928,
+        "floor4_p99_MPa": 1.5675555436577087,
+        "floor4_max_MPa": 1.8357287365991246,
+        "compression_N_mm": 6.26276697358554
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 9.41029754313205,
+          "equiv_peak_MPa": 1.727475361987764,
+          "max_deflection_mm": 0.25895985469567
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 9.410297543132481,
+          "equiv_peak_MPa": 1.7274753619876808,
+          "max_deflection_mm": 0.2589598546956574
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 9.41029754313236,
+          "equiv_peak_MPa": 1.7274753619876975,
+          "max_deflection_mm": 0.2589598546956628
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 9.410297543132721,
+          "equiv_peak_MPa": 1.7274753619876877,
+          "max_deflection_mm": 0.25895985469564586
+        }
+      ]
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 45775,
+        "plate_mm3": 43878.39328703808,
+        "distributed_mm": 0.09850346322713377,
+        "distributed_Nmm": 0.28448414698397834,
+        "distributed_p99_MPa": 0.3368544110058943,
+        "distributed_max_MPa": 0.4672190470749,
+        "patch_mm": 0.43664295866354524,
+        "patch_Nmm": 4.256335881928665,
+        "patch_p99_MPa": 1.7527877755253398,
+        "patch_max_MPa": 2.169283097117174,
+        "twist_mm": 0.017143811205979506,
+        "twist_Nmm": 0.1104157772319135,
+        "twist_p99_MPa": 0.30227258345046204,
+        "twist_max_MPa": 0.33958887093965157,
+        "floor1_mm": 0.3553070711036833,
+        "floor1_Nmm": 3.214520198693334,
+        "floor1_p99_MPa": 2.276708850709144,
+        "floor1_max_MPa": 3.282427934905172,
+        "floor2_mm": 0.35530707110362236,
+        "floor2_Nmm": 3.2145201986927967,
+        "floor2_p99_MPa": 2.2767088507088364,
+        "floor2_max_MPa": 3.2824279349050354,
+        "floor3_mm": 0.35530707110366144,
+        "floor3_Nmm": 3.2145201986931773,
+        "floor3_p99_MPa": 2.2767088507091255,
+        "floor3_max_MPa": 3.2824279349050967,
+        "floor4_mm": 0.35530707110357035,
+        "floor4_Nmm": 3.214520198692441,
+        "floor4_p99_MPa": 2.2767088507089226,
+        "floor4_max_MPa": 3.2824279349043515,
+        "compression_N_mm": 5.890132662404681
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 7.88781867174824,
+          "equiv_peak_MPa": 2.5891196353613033,
+          "max_deflection_mm": 0.2802597749655813
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 7.887818671748899,
+          "equiv_peak_MPa": 2.589119635361412,
+          "max_deflection_mm": 0.28025977496555665
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 7.887818671748433,
+          "equiv_peak_MPa": 2.5891196353613073,
+          "max_deflection_mm": 0.2802597749655709
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 7.887818671749336,
+          "equiv_peak_MPa": 2.5891196353610155,
+          "max_deflection_mm": 0.2802597749655311
+        }
+      ],
+      "relative_stiffness": {
+        "distributed": 0.937602009647954,
+        "patch": 0.9400891843117274,
+        "twist": 0.9530519615019626,
+        "buckling": 0.9405000516940006,
+        "floor1": 0.7025983499681577,
+        "floor2": 0.7025983499682108,
+        "floor3": 0.7025983499681455,
+        "floor4": 0.7025983499682524
+      }
+    }
+  },
+  {
+    "panel": "RearCover",
+    "scenario": "low",
+    "n": 132,
+    "overrides": {
+      "modulus": 1220,
+      "shear": 200,
+      "core": 0.075
+    },
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 48023,
+        "plate_mm3": 45408.0,
+        "distributed_mm": 0.6257015394528856,
+        "distributed_Nmm": 3.4509615204963744,
+        "distributed_p99_MPa": 1.1681329508979952,
+        "distributed_max_MPa": 1.990585975201629,
+        "patch_mm": 1.459933602633755,
+        "patch_Nmm": 14.402804681443502,
+        "patch_p99_MPa": 2.4567481874577997,
+        "patch_max_MPa": 3.5772202005130316,
+        "twist_mm": 0.10946987144993618,
+        "twist_Nmm": 0.9627372263364466,
+        "twist_p99_MPa": 0.7228379625761705,
+        "twist_max_MPa": 0.7859201167374883,
+        "floor1_mm": 1.349312381262417,
+        "floor1_Nmm": 13.184358648117689,
+        "floor1_p99_MPa": 2.7128997486443933,
+        "floor1_max_MPa": 4.670819323039822,
+        "floor2_mm": 1.349312381262428,
+        "floor2_Nmm": 13.184358648117952,
+        "floor2_p99_MPa": 2.7128997486444435,
+        "floor2_max_MPa": 4.670819323039717,
+        "floor3_mm": 1.3493123812628003,
+        "floor3_Nmm": 13.184358648120131,
+        "floor3_p99_MPa": 2.7128997486447353,
+        "floor3_max_MPa": 4.6708193230410435,
+        "floor4_mm": 1.349312381262383,
+        "floor4_Nmm": 13.184358648117703,
+        "floor4_p99_MPa": 2.7128997486442716,
+        "floor4_max_MPa": 4.670819323039124,
+        "compression_N_mm": 1.841904709843837
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 3.8948029799522876,
+          "equiv_peak_MPa": 1.8191921018194226,
+          "max_deflection_mm": 0.5255305883427379
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 3.8948029799522486,
+          "equiv_peak_MPa": 1.8191921018193633,
+          "max_deflection_mm": 0.5255305883427369
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 3.894802979951927,
+          "equiv_peak_MPa": 1.8191921018197297,
+          "max_deflection_mm": 0.5255305883428385
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 3.8948029799522854,
+          "equiv_peak_MPa": 1.8191921018191497,
+          "max_deflection_mm": 0.5255305883427244
+        }
+      ]
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 48023,
+        "plate_mm3": 43878.39328703808,
+        "distributed_mm": 0.6897322590528235,
+        "distributed_Nmm": 3.802714091469499,
+        "distributed_p99_MPa": 1.2197103876173572,
+        "distributed_max_MPa": 2.0743399597773795,
+        "patch_mm": 1.5952863091400311,
+        "patch_Nmm": 15.747458935372576,
+        "patch_p99_MPa": 2.4340673910732797,
+        "patch_max_MPa": 3.4173917708658643,
+        "twist_mm": 0.11452550021842069,
+        "twist_Nmm": 1.0086574320230854,
+        "twist_p99_MPa": 0.7162934954854372,
+        "twist_max_MPa": 0.7782819286531389,
+        "floor1_mm": 1.7152575667316998,
+        "floor1_Nmm": 16.783766824609824,
+        "floor1_p99_MPa": 3.659733683957723,
+        "floor1_max_MPa": 5.475538632683711,
+        "floor2_mm": 1.715257566731783,
+        "floor2_Nmm": 16.783766824610765,
+        "floor2_p99_MPa": 3.659733683957661,
+        "floor2_max_MPa": 5.475538632682521,
+        "floor3_mm": 1.7152575667308794,
+        "floor3_Nmm": 16.783766824601713,
+        "floor3_p99_MPa": 3.659733683955804,
+        "floor3_max_MPa": 5.475538632679245,
+        "floor4_mm": 1.7152575667311691,
+        "floor4_Nmm": 16.783766824604538,
+        "floor4_p99_MPa": 3.659733683957165,
+        "floor4_max_MPa": 5.475538632681171,
+        "compression_N_mm": 1.6968990627156866
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 3.451995963349044,
+          "equiv_peak_MPa": 1.8901537257185912,
+          "max_deflection_mm": 0.592106219646173
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 3.4519959633489465,
+          "equiv_peak_MPa": 1.8901537257181273,
+          "max_deflection_mm": 0.5921062196461852
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 3.4519959633498773,
+          "equiv_peak_MPa": 1.8901537257175063,
+          "max_deflection_mm": 0.5921062196460329
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 3.4519959633495874,
+          "equiv_peak_MPa": 1.890153725718012,
+          "max_deflection_mm": 0.5921062196460831
+        }
+      ],
+      "relative_stiffness": {
+        "distributed": 0.9074996009397079,
+        "patch": 0.9146113503488073,
+        "twist": 0.9544739331424588,
+        "buckling": 0.9212740776690643,
+        "floor1": 0.7855422913040969,
+        "floor2": 0.7855422913040686,
+        "floor3": 0.7855422913046222,
+        "floor4": 0.7855422913043453
+      }
+    }
+  },
+  {
+    "panel": "RearCover",
+    "scenario": "solid",
+    "n": 132,
+    "overrides": {
+      "core": 1.0
+    },
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 48023,
+        "plate_mm3": 45408.0,
+        "distributed_mm": 0.3301270750279964,
+        "distributed_Nmm": 1.7293059346317965,
+        "distributed_p99_MPa": 1.01252535803577,
+        "distributed_max_MPa": 1.5751730084030857,
+        "patch_mm": 0.8089185743313926,
+        "patch_Nmm": 7.991233523788329,
+        "patch_p99_MPa": 1.8717336500635173,
+        "patch_max_MPa": 2.550094745673025,
+        "twist_mm": 0.05333628250458992,
+        "twist_Nmm": 0.44789343281897775,
+        "twist_p99_MPa": 0.5380603293839301,
+        "twist_max_MPa": 0.7252614424897961,
+        "floor1_mm": 0.7212294013489774,
+        "floor1_Nmm": 7.041353430930267,
+        "floor1_p99_MPa": 2.104659112058566,
+        "floor1_max_MPa": 3.723209552830433,
+        "floor2_mm": 0.7212294013483651,
+        "floor2_Nmm": 7.041353430926542,
+        "floor2_p99_MPa": 2.1046591120562703,
+        "floor2_max_MPa": 3.723209552826291,
+        "floor3_mm": 0.7212294013486232,
+        "floor3_Nmm": 7.041353430925824,
+        "floor3_p99_MPa": 2.104659112058187,
+        "floor3_max_MPa": 3.723209552822937,
+        "floor4_mm": 0.7212294013477992,
+        "floor4_Nmm": 7.0413534309217605,
+        "floor4_p99_MPa": 2.1046591120549962,
+        "floor4_max_MPa": 3.7232095528218445,
+        "compression_N_mm": 3.4097121666752592
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.3295056382134876,
+          "equiv_peak_MPa": 1.9842866304060112,
+          "max_deflection_mm": 0.3843796160934713
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 5.329505638214897,
+          "equiv_peak_MPa": 1.9842866304043287,
+          "max_deflection_mm": 0.3843796160932467
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 5.32950563821517,
+          "equiv_peak_MPa": 1.9842866304026423,
+          "max_deflection_mm": 0.3843796160934039
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 5.329505638216707,
+          "equiv_peak_MPa": 1.9842866304026325,
+          "max_deflection_mm": 0.38437961609307564
+        }
+      ]
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 15136,
+        "dof": 48023,
+        "plate_mm3": 43878.39328703808,
+        "distributed_mm": 0.35316421259145514,
+        "distributed_Nmm": 1.8456900551308828,
+        "distributed_p99_MPa": 1.0559374686559753,
+        "distributed_max_MPa": 1.630719409993988,
+        "patch_mm": 0.8593179786683822,
+        "patch_Nmm": 8.495070201857978,
+        "patch_p99_MPa": 1.9039366806422147,
+        "patch_max_MPa": 2.574884663817292,
+        "twist_mm": 0.053435088548973275,
+        "twist_Nmm": 0.4486173965485561,
+        "twist_p99_MPa": 0.5384866182080557,
+        "twist_max_MPa": 0.7265172776242091,
+        "floor1_mm": 0.9320312452577386,
+        "floor1_Nmm": 9.068543144354024,
+        "floor1_p99_MPa": 2.926924053687701,
+        "floor1_max_MPa": 4.012450439524607,
+        "floor2_mm": 0.9320312452572544,
+        "floor2_Nmm": 9.06854314434933,
+        "floor2_p99_MPa": 2.926924053685296,
+        "floor2_max_MPa": 4.012450439524113,
+        "floor3_mm": 0.9320312452554053,
+        "floor3_Nmm": 9.068543144330892,
+        "floor3_p99_MPa": 2.9269240536823915,
+        "floor3_max_MPa": 4.012450439508458,
+        "floor4_mm": 0.9320312452557812,
+        "floor4_Nmm": 9.068543144334766,
+        "floor4_p99_MPa": 2.9269240536839396,
+        "floor4_max_MPa": 4.012450439516461,
+        "compression_N_mm": 3.198428108648602
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.696196235443409,
+          "equiv_peak_MPa": 1.8843254648998715,
+          "max_deflection_mm": 0.4377001625295025
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 4.696196235444624,
+          "equiv_peak_MPa": 1.884325464900127,
+          "max_deflection_mm": 0.43770016252938837
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 4.696196235449398,
+          "equiv_peak_MPa": 1.8843254648946908,
+          "max_deflection_mm": 0.43770016252896493
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.6961962354483955,
+          "equiv_peak_MPa": 1.8843254648980463,
+          "max_deflection_mm": 0.437700162529048
+        }
+      ],
+      "relative_stiffness": {
+        "distributed": 0.9369427601478661,
+        "patch": 0.9406906987114182,
+        "twist": 0.9983862334917278,
+        "buckling": 0.9380346352716699,
+        "floor1": 0.7764591642610355,
+        "floor2": 0.7764591642610265,
+        "floor3": 0.7764591642625259,
+        "floor4": 0.7764591642617462
+      }
+    }
+  },
+  {
+    "panel": "PowerCover",
+    "scenario": "reference",
+    "n": 88,
+    "overrides": {},
+    "control": {
+      "values": {
+        "n": 88,
+        "edge_mm": 1.5,
+        "elems": 7328,
+        "dof": 22689,
+        "plate_mm3": 49464.0,
+        "distributed_mm": 0.36720633544534065,
+        "distributed_Nmm": 2.0641763911569218,
+        "distributed_p99_MPa": 1.0482835346777761,
+        "distributed_max_MPa": 1.6657095766022492,
+        "patch_mm": 0.8229285367332727,
+        "patch_Nmm": 8.101546881165977,
+        "patch_p99_MPa": 2.151048110003915,
+        "patch_max_MPa": 2.6501689296934754,
+        "twist_mm": 0.07082129848368791,
+        "twist_Nmm": 0.4885120227072844,
+        "twist_p99_MPa": 0.5949674105116999,
+        "twist_max_MPa": 0.8701967460614138,
+        "payload_mm": 0.35885973283973277,
+        "payload_Nmm": 1.9764314970243564,
+        "payload_p99_MPa": 1.009304182914015,
+        "payload_max_MPa": 2.073524161167545,
+        "floor1_mm": 0.6442732648274484,
+        "floor1_Nmm": 5.189179865315402,
+        "floor1_p99_MPa": 2.2084823374932125,
+        "floor1_max_MPa": 4.6160358671445705,
+        "floor2_mm": 0.32617632504094957,
+        "floor2_Nmm": 2.2781697616549197,
+        "floor2_p99_MPa": 1.4632035426350667,
+        "floor2_max_MPa": 3.632725159400893,
+        "floor3_mm": 0.30103662443200724,
+        "floor3_Nmm": 2.1022536611182243,
+        "floor3_p99_MPa": 1.3977352433257049,
+        "floor3_max_MPa": 3.4999853251543622,
+        "floor4_mm": 0.787789297201823,
+        "floor4_Nmm": 6.661747318244893,
+        "floor4_p99_MPa": 2.478723399991945,
+        "floor4_max_MPa": 4.654554869969885,
+        "compression_N_mm": 3.567177445874548
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.208199088141594,
+          "equiv_peak_MPa": 2.8657269661235816,
+          "max_deflection_mm": 0.39997766952157726
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 9.369619536824539,
+          "equiv_peak_MPa": 3.4037252625436643,
+          "max_deflection_mm": 0.3056148067553312
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 9.753768397527447,
+          "equiv_peak_MPa": 3.413804625630044,
+          "max_deflection_mm": 0.2936241513883251
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 5.479247522694427,
+          "equiv_peak_MPa": 2.550345824052777,
+          "max_deflection_mm": 0.43164925550982725
+        }
+      ],
+      "linear_10g_mm": 1.196199109465776,
+      "linear_10g_peak_MPa": 6.911747203891817
+    },
+    "R1": {
+      "values": {
+        "n": 88,
+        "edge_mm": 1.5,
+        "elems": 7328,
+        "dof": 22689,
+        "plate_mm3": 48106.07046279453,
+        "distributed_mm": 0.3871190731293461,
+        "distributed_Nmm": 2.2003840250385513,
+        "distributed_p99_MPa": 1.0550465305267032,
+        "distributed_max_MPa": 1.713345148773395,
+        "patch_mm": 0.8634521439977435,
+        "patch_Nmm": 8.507681004759764,
+        "patch_p99_MPa": 2.1737255088479785,
+        "patch_max_MPa": 2.6845483611377663,
+        "twist_mm": 0.07239473386863257,
+        "twist_Nmm": 0.5168518466647521,
+        "twist_p99_MPa": 0.5956799146672846,
+        "twist_max_MPa": 0.8572382694939656,
+        "payload_mm": 0.37513021353000453,
+        "payload_Nmm": 2.0649681743555464,
+        "payload_p99_MPa": 1.0032920476917888,
+        "payload_max_MPa": 2.0831366369949498,
+        "floor1_mm": 0.7978349792378532,
+        "floor1_Nmm": 7.015938069558188,
+        "floor1_p99_MPa": 3.1821464170919276,
+        "floor1_max_MPa": 5.447463141434079,
+        "floor2_mm": 0.38136006067284084,
+        "floor2_Nmm": 3.052806337325806,
+        "floor2_p99_MPa": 1.9720561089783606,
+        "floor2_max_MPa": 4.4142246908017375,
+        "floor3_mm": 0.3526605838019666,
+        "floor3_Nmm": 2.8402289825189477,
+        "floor3_p99_MPa": 1.9681659867155443,
+        "floor3_max_MPa": 4.2407565888786545,
+        "floor4_mm": 1.0283749858050582,
+        "floor4_Nmm": 9.265758154166388,
+        "floor4_p99_MPa": 3.5498487313832947,
+        "floor4_max_MPa": 5.740710388474695,
+        "compression_N_mm": 3.333902174489899
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.339150026702248,
+          "equiv_peak_MPa": 2.908482297704727,
+          "max_deflection_mm": 0.4259760650701771
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 8.094040451748034,
+          "equiv_peak_MPa": 3.572891321045422,
+          "max_deflection_mm": 0.3086743757767058
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 8.391475297329338,
+          "equiv_peak_MPa": 3.5586204157561854,
+          "max_deflection_mm": 0.2959342577315945
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.645949850293744,
+          "equiv_peak_MPa": 2.667105256991375,
+          "max_deflection_mm": 0.4777778611346841
+        }
+      ],
+      "linear_10g_mm": 1.250434045100015,
+      "linear_10g_peak_MPa": 6.9437887899831665,
+      "relative_stiffness": {
+        "distributed": 0.9380982445192751,
+        "patch": 0.9522626526116142,
+        "twist": 0.9451683801840995,
+        "payload": 0.9571244349280001,
+        "buckling": 0.9346050834520631,
+        "floor1": 0.7396273761068387,
+        "floor2": 0.7462542689984548,
+        "floor3": 0.7401704841606727,
+        "floor4": 0.718964083392292
+      }
+    }
+  },
+  {
+    "panel": "PowerCover",
+    "scenario": "refine",
+    "n": 132,
+    "overrides": {},
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 50405,
+        "plate_mm3": 49320.0,
+        "distributed_mm": 0.36174606609693666,
+        "distributed_Nmm": 2.0215807833573747,
+        "distributed_p99_MPa": 1.0125794176449923,
+        "distributed_max_MPa": 1.8725510395508351,
+        "patch_mm": 0.8179097579215792,
+        "patch_Nmm": 8.04901224448731,
+        "patch_p99_MPa": 2.1814306649875306,
+        "patch_max_MPa": 3.1399469790406274,
+        "twist_mm": 0.06957950140410095,
+        "twist_Nmm": 0.4824981817220826,
+        "twist_p99_MPa": 0.59706232063183,
+        "twist_max_MPa": 0.9560750785143612,
+        "payload_mm": 0.3548212472108737,
+        "payload_Nmm": 1.9503973898439593,
+        "payload_p99_MPa": 1.026129209828916,
+        "payload_max_MPa": 2.3348289670099764,
+        "floor1_mm": 0.6354179143812199,
+        "floor1_Nmm": 5.113327738759652,
+        "floor1_p99_MPa": 2.2149675872213117,
+        "floor1_max_MPa": 4.9592855056418195,
+        "floor2_mm": 0.3180484750263029,
+        "floor2_Nmm": 2.2158265559421975,
+        "floor2_p99_MPa": 1.4714581705405394,
+        "floor2_max_MPa": 4.028421442364572,
+        "floor3_mm": 0.2939976002200949,
+        "floor3_Nmm": 2.0253502980913503,
+        "floor3_p99_MPa": 1.3816195848850896,
+        "floor3_max_MPa": 3.8964419545258338,
+        "floor4_mm": 0.7777112587080436,
+        "floor4_Nmm": 6.565990235881272,
+        "floor4_p99_MPa": 2.5031899822243653,
+        "floor4_max_MPa": 4.963299760730283,
+        "compression_N_mm": 3.5877276367008166
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.254076409715967,
+          "equiv_peak_MPa": 3.1015750489880825,
+          "max_deflection_mm": 0.3973952188642507
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 9.50051430825984,
+          "equiv_peak_MPa": 3.827207555288536,
+          "max_deflection_mm": 0.3021624087707613
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 9.937220433623011,
+          "equiv_peak_MPa": 3.8719802608940097,
+          "max_deflection_mm": 0.2921518960343256
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 5.519057027094037,
+          "equiv_peak_MPa": 2.7392734422032627,
+          "max_deflection_mm": 0.42922327874227767
+        }
+      ],
+      "linear_10g_mm": 1.1827374907029125,
+      "linear_10g_peak_MPa": 7.782763223366588
+    },
+    "process": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 50405,
+        "plate_mm3": 49320.0,
+        "distributed_mm": 0.3713976767083415,
+        "distributed_Nmm": 2.0775695989745198,
+        "distributed_p99_MPa": 1.0025592211223866,
+        "distributed_max_MPa": 1.86664241981755,
+        "patch_mm": 0.8391701791300163,
+        "patch_Nmm": 8.257530265155753,
+        "patch_p99_MPa": 2.1634316086280125,
+        "patch_max_MPa": 3.1241195924398846,
+        "twist_mm": 0.07172850605014694,
+        "twist_Nmm": 0.49790605827743994,
+        "twist_p99_MPa": 0.5924903757811771,
+        "twist_max_MPa": 0.9545731328887652,
+        "payload_mm": 0.36422528783093255,
+        "payload_Nmm": 2.004288664449098,
+        "payload_p99_MPa": 1.013019664027252,
+        "payload_max_MPa": 2.32582452363656,
+        "floor1_mm": 0.6516873900664918,
+        "floor1_Nmm": 5.255370345240721,
+        "floor1_p99_MPa": 2.1955214096547593,
+        "floor1_max_MPa": 4.95511114066992,
+        "floor2_mm": 0.32690189028390576,
+        "floor2_Nmm": 2.2883205468777055,
+        "floor2_p99_MPa": 1.4605146479893183,
+        "floor2_max_MPa": 4.010323663881885,
+        "floor3_mm": 0.302300734878648,
+        "floor3_Nmm": 2.0930827808933965,
+        "floor3_p99_MPa": 1.3713622913711883,
+        "floor3_max_MPa": 3.878053024974651,
+        "floor4_mm": 0.7972349855845084,
+        "floor4_Nmm": 6.7413909844030675,
+        "floor4_p99_MPa": 2.4806511565148592,
+        "floor4_max_MPa": 4.9614239004768885,
+        "compression_N_mm": 3.503947048605355
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.1689796096862,
+          "equiv_peak_MPa": 3.0567979590521666,
+          "max_deflection_mm": 0.4020246221209805
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 9.348815042453563,
+          "equiv_peak_MPa": 3.7491774194006453,
+          "max_deflection_mm": 0.30561453092926827
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 9.775113199127512,
+          "equiv_peak_MPa": 3.7908407311346086,
+          "max_deflection_mm": 0.29550239036182185
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 5.446785089057603,
+          "equiv_peak_MPa": 2.702380972161153,
+          "max_deflection_mm": 0.4342367631956754
+        }
+      ],
+      "linear_10g_mm": 1.2140842927697753,
+      "linear_10g_peak_MPa": 7.752748412121866,
+      "relative_stiffness": {
+        "distributed": 0.9730508110800327,
+        "patch": 0.9747481372792147,
+        "twist": 0.9690546513760797,
+        "payload": 0.9731120194605545,
+        "buckling": 0.9766480077142913,
+        "floor1": 0.9729719130813105,
+        "floor2": 0.9683200017434523,
+        "floor3": 0.9676398451985087,
+        "floor4": 0.9739815197000732
+      }
+    },
+    "geometry": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 50405,
+        "plate_mm3": 47933.92624582776,
+        "distributed_mm": 0.3730053937298752,
+        "distributed_Nmm": 2.1072230337408633,
+        "distributed_p99_MPa": 1.0303865336638889,
+        "distributed_max_MPa": 1.912965174350812,
+        "patch_mm": 0.8393682260538261,
+        "patch_Nmm": 8.266489028156824,
+        "patch_p99_MPa": 2.201268859625947,
+        "patch_max_MPa": 3.1532764880538147,
+        "twist_mm": 0.06911243337573938,
+        "twist_Nmm": 0.4960621399130177,
+        "twist_p99_MPa": 0.6042980878693427,
+        "twist_max_MPa": 0.9514581636484226,
+        "payload_mm": 0.3626290074345923,
+        "payload_Nmm": 1.990450875023832,
+        "payload_p99_MPa": 1.0336639621725514,
+        "payload_max_MPa": 2.3571042446922057,
+        "floor1_mm": 0.7771933784843101,
+        "floor1_Nmm": 6.851139794718838,
+        "floor1_p99_MPa": 3.265738442079336,
+        "floor1_max_MPa": 5.750946539783928,
+        "floor2_mm": 0.36377123905718967,
+        "floor2_Nmm": 2.9253920909753015,
+        "floor2_p99_MPa": 2.0042216383938554,
+        "floor2_max_MPa": 4.910198724953345,
+        "floor3_mm": 0.33335735854595894,
+        "floor3_Nmm": 2.6756789161760337,
+        "floor3_p99_MPa": 1.9682635670906994,
+        "floor3_max_MPa": 4.7267906515081055,
+        "floor4_mm": 1.0025936676764708,
+        "floor4_Nmm": 9.06731880148645,
+        "floor4_p99_MPa": 3.5748535008641844,
+        "floor4_max_MPa": 6.238281429016183,
+        "compression_N_mm": 3.425675500514836
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.402982777971104,
+          "equiv_peak_MPa": 3.1072265111485073,
+          "max_deflection_mm": 0.41991624391039056
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 8.268428140576997,
+          "equiv_peak_MPa": 4.059962531322952,
+          "max_deflection_mm": 0.3007816349753029
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 8.645656957178542,
+          "equiv_peak_MPa": 4.086621048133754,
+          "max_deflection_mm": 0.28820933661395315
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.696513283978371,
+          "equiv_peak_MPa": 2.929817160057008,
+          "max_deflection_mm": 0.4708694478675141
+        }
+      ],
+      "linear_10g_mm": 1.2087633581153077,
+      "linear_10g_peak_MPa": 7.857014148974019,
+      "relative_stiffness": {
+        "distributed": 0.9593577665903492,
+        "patch": 0.9736917592307014,
+        "twist": 0.9726567357200179,
+        "payload": 0.9798771797473308,
+        "buckling": 0.9548315389027134,
+        "floor1": 0.746347015528895,
+        "floor2": 0.7574460062218392,
+        "floor3": 0.756948184569879,
+        "floor4": 0.7241380147353897
+      }
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 50405,
+        "plate_mm3": 47933.92624582776,
+        "distributed_mm": 0.38273667402060957,
+        "distributed_Nmm": 2.1639456535464916,
+        "distributed_p99_MPa": 1.0202827794908897,
+        "distributed_max_MPa": 1.9085301336575942,
+        "patch_mm": 0.8608302017015016,
+        "patch_Nmm": 8.477040194434926,
+        "patch_p99_MPa": 2.1831178921742485,
+        "patch_max_MPa": 3.137104979221367,
+        "twist_mm": 0.07124794597805713,
+        "twist_Nmm": 0.5117516902522095,
+        "twist_p99_MPa": 0.5990661801929456,
+        "twist_max_MPa": 0.9499219250886789,
+        "payload_mm": 0.37209299795455575,
+        "payload_Nmm": 2.044624307517538,
+        "payload_p99_MPa": 1.0226138573137324,
+        "payload_max_MPa": 2.347670259816107,
+        "floor1_mm": 0.7950484890742815,
+        "floor1_Nmm": 7.009826049432242,
+        "floor1_p99_MPa": 3.2603637635853526,
+        "floor1_max_MPa": 5.804883000039815,
+        "floor2_mm": 0.3734697331915573,
+        "floor2_Nmm": 3.0065153851676243,
+        "floor2_p99_MPa": 2.0101917526833812,
+        "floor2_max_MPa": 4.891033770156156,
+        "floor3_mm": 0.34230743467789804,
+        "floor3_Nmm": 2.7498901664879187,
+        "floor3_p99_MPa": 1.9746887053757032,
+        "floor3_max_MPa": 4.709473905169515,
+        "floor4_mm": 1.0245539750548294,
+        "floor4_Nmm": 9.266474377088448,
+        "floor4_p99_MPa": 3.5676934998865644,
+        "floor4_max_MPa": 6.299072780942383,
+        "compression_N_mm": 3.3474391464602844
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.341477180181783,
+          "equiv_peak_MPa": 3.1006650078337836,
+          "max_deflection_mm": 0.424673336152828
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 8.156113908867779,
+          "equiv_peak_MPa": 3.9891828561512637,
+          "max_deflection_mm": 0.3046061685424799
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 8.528198961751059,
+          "equiv_peak_MPa": 4.016333046846037,
+          "max_deflection_mm": 0.29192659090197187
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.6457702998011605,
+          "equiv_peak_MPa": 2.9264045241988024,
+          "max_deflection_mm": 0.4759842427852945
+        }
+      ],
+      "linear_10g_mm": 1.2403099931818526,
+      "linear_10g_peak_MPa": 7.825567532720358,
+      "relative_stiffness": {
+        "distributed": 0.9342105149656623,
+        "patch": 0.9495073822784736,
+        "twist": 0.9428365180079626,
+        "payload": 0.9539148012047342,
+        "buckling": 0.9330248796529339,
+        "floor1": 0.7294514446865346,
+        "floor2": 0.7370082211698568,
+        "floor3": 0.7365204337153836,
+        "floor4": 0.7085748008018907
+      }
+    }
+  },
+  {
+    "panel": "PowerCover",
+    "scenario": "fine",
+    "n": 176,
+    "overrides": {},
+    "control": {
+      "values": {
+        "n": 176,
+        "edge_mm": 0.75,
+        "elems": 29316,
+        "dof": 89315,
+        "plate_mm3": 49470.75,
+        "distributed_mm": 0.35429130022386734,
+        "distributed_Nmm": 1.9785385325235016,
+        "distributed_p99_MPa": 1.0230866128617193,
+        "distributed_max_MPa": 1.8672390976248971,
+        "patch_mm": 0.8041949435958752,
+        "patch_Nmm": 7.916330872457973,
+        "patch_p99_MPa": 2.156634063669641,
+        "patch_max_MPa": 2.7969118540366966,
+        "twist_mm": 0.06461079293713055,
+        "twist_Nmm": 0.47043438480869937,
+        "twist_p99_MPa": 0.5779422188597148,
+        "twist_max_MPa": 0.9081611648870523,
+        "payload_mm": 0.3486781259007554,
+        "payload_Nmm": 1.9169551913805165,
+        "payload_p99_MPa": 1.0137483173105548,
+        "payload_max_MPa": 2.337641859577387,
+        "floor1_mm": 0.6269739717603111,
+        "floor1_Nmm": 5.019488533315368,
+        "floor1_p99_MPa": 2.199735628089141,
+        "floor1_max_MPa": 4.757050561667971,
+        "floor2_mm": 0.3114572648670339,
+        "floor2_Nmm": 2.1494499885188794,
+        "floor2_p99_MPa": 1.449025093347769,
+        "floor2_max_MPa": 3.9303158578633495,
+        "floor3_mm": 0.28945826436613353,
+        "floor3_Nmm": 1.9818025092510017,
+        "floor3_p99_MPa": 1.381201191613067,
+        "floor3_max_MPa": 3.827349884762698,
+        "floor4_mm": 0.7711772051986487,
+        "floor4_Nmm": 6.492655003645567,
+        "floor4_p99_MPa": 2.4923663100127755,
+        "floor4_max_MPa": 4.744587396062179,
+        "compression_N_mm": 3.6236520958972656
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.312265604264908,
+          "equiv_peak_MPa": 3.00277666381658,
+          "max_deflection_mm": 0.39576262367119697
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 9.646090350337035,
+          "equiv_peak_MPa": 3.791218187031228,
+          "max_deflection_mm": 0.30043449171762615
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 10.04580655158108,
+          "equiv_peak_MPa": 3.8448816547542206,
+          "max_deflection_mm": 0.29078417285785924
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 5.550138675418987,
+          "equiv_peak_MPa": 2.6333118005790164,
+          "max_deflection_mm": 0.4280140432174545
+        }
+      ],
+      "linear_10g_mm": 1.1622604196691848,
+      "linear_10g_peak_MPa": 7.792139531924624
+    },
+    "R1": {
+      "values": {
+        "n": 176,
+        "edge_mm": 0.75,
+        "elems": 29316,
+        "dof": 89315,
+        "plate_mm3": 48116.479561503016,
+        "distributed_mm": 0.3754861028322386,
+        "distributed_Nmm": 2.121534927607425,
+        "distributed_p99_MPa": 1.0290175260836487,
+        "distributed_max_MPa": 1.8977750084582374,
+        "patch_mm": 0.8468824188510451,
+        "patch_Nmm": 8.341937449157586,
+        "patch_p99_MPa": 2.157113696333162,
+        "patch_max_MPa": 2.868659780619523,
+        "twist_mm": 0.06603273905725092,
+        "twist_Nmm": 0.49904699925145335,
+        "twist_p99_MPa": 0.5820275802421166,
+        "twist_max_MPa": 0.9002046225150032,
+        "payload_mm": 0.3661661027883668,
+        "payload_Nmm": 2.0127605600222718,
+        "payload_p99_MPa": 1.0075552349568002,
+        "payload_max_MPa": 2.349059014401482,
+        "floor1_mm": 0.7846308500004605,
+        "floor1_Nmm": 6.869213306322821,
+        "floor1_p99_MPa": 3.2494441118273145,
+        "floor1_max_MPa": 6.335571165335689,
+        "floor2_mm": 0.36473641189054073,
+        "floor2_Nmm": 2.9093808591552452,
+        "floor2_p99_MPa": 1.9645981990251704,
+        "floor2_max_MPa": 4.724305643350792,
+        "floor3_mm": 0.3372220176412563,
+        "floor3_Nmm": 2.679528324026442,
+        "floor3_p99_MPa": 1.9384891424549673,
+        "floor3_max_MPa": 4.581176512779057,
+        "floor4_mm": 1.01552313411406,
+        "floor4_Nmm": 9.159095731374316,
+        "floor4_p99_MPa": 3.5652353347471557,
+        "floor4_max_MPa": 6.573734841823922,
+        "compression_N_mm": 3.377580140924036
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.395870232163491,
+          "equiv_peak_MPa": 3.4185919854788205,
+          "max_deflection_mm": 0.4233766246754622
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 8.29114879539631,
+          "equiv_peak_MPa": 3.916992104395191,
+          "max_deflection_mm": 0.3024083862083429
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 8.639444553898679,
+          "equiv_peak_MPa": 3.9578820473777565,
+          "max_deflection_mm": 0.29134109237654765
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.672923794694334,
+          "equiv_peak_MPa": 3.07185619623702,
+          "max_deflection_mm": 0.47454622174641564
+        }
+      ],
+      "linear_10g_mm": 1.2205536759612228,
+      "linear_10g_peak_MPa": 7.830196714671606,
+      "relative_stiffness": {
+        "distributed": 0.9325976710432061,
+        "patch": 0.9489798887496342,
+        "twist": 0.9426654914553708,
+        "payload": 0.9524010105599967,
+        "buckling": 0.9320928310828088,
+        "floor1": 0.7307224727895901,
+        "floor2": 0.7387997971303709,
+        "floor3": 0.739608718251207,
+        "floor4": 0.7088751110445428
+      }
+    }
+  },
+  {
+    "panel": "PowerCover",
+    "scenario": "frame",
+    "n": 132,
+    "overrides": {
+      "support": "ledge"
+    },
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 48157,
+        "plate_mm3": 49320.0,
+        "distributed_mm": 0.07540604676692515,
+        "distributed_Nmm": 0.2303095931621037,
+        "distributed_p99_MPa": 0.2868072518178737,
+        "distributed_max_MPa": 0.4476207677215356,
+        "patch_mm": 0.32228416032686236,
+        "patch_Nmm": 3.1225353382491186,
+        "patch_p99_MPa": 1.617544387146548,
+        "patch_max_MPa": 2.3510757667837128,
+        "twist_mm": 0.017881085132611208,
+        "twist_Nmm": 0.08692038798285961,
+        "twist_p99_MPa": 0.25778457316504716,
+        "twist_max_MPa": 0.3656232063454807,
+        "payload_mm": 0.08111465484188202,
+        "payload_Nmm": 0.26683508797727856,
+        "payload_p99_MPa": 0.38459309399799624,
+        "payload_max_MPa": 0.7268693574218201,
+        "floor1_mm": 0.06529838931775026,
+        "floor1_Nmm": 0.5254659078563626,
+        "floor1_p99_MPa": 0.8567269562842951,
+        "floor1_max_MPa": 1.244086913211542,
+        "floor2_mm": 0.04923223401991097,
+        "floor2_Nmm": 0.4029494186174618,
+        "floor2_p99_MPa": 0.7559241890626655,
+        "floor2_max_MPa": 1.1444247926531135,
+        "floor3_mm": 0.047088180250324504,
+        "floor3_Nmm": 0.384660488520338,
+        "floor3_p99_MPa": 0.7335828296618815,
+        "floor3_max_MPa": 1.1238186952513034,
+        "floor4_mm": 0.06916033987475301,
+        "floor4_Nmm": 0.5468594836188895,
+        "floor4_p99_MPa": 0.8708183633564596,
+        "floor4_max_MPa": 1.2856020050123156,
+        "compression_N_mm": 9.434548117986592
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 19.50934665691644,
+          "equiv_peak_MPa": 2.427132286117709,
+          "max_deflection_mm": 0.12739289133382792
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 22.278694134594225,
+          "equiv_peak_MPa": 2.549628991556513,
+          "max_deflection_mm": 0.10968298832923606
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 22.80217153410733,
+          "equiv_peak_MPa": 2.562550666235691,
+          "max_deflection_mm": 0.10737127632968643
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 19.12392905108864,
+          "equiv_peak_MPa": 2.458576153179283,
+          "max_deflection_mm": 0.1322617432913953
+        }
+      ],
+      "linear_10g_mm": 0.2703821828062734,
+      "linear_10g_peak_MPa": 2.422897858072734
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 48157,
+        "plate_mm3": 47933.92624582776,
+        "distributed_mm": 0.08042968547332616,
+        "distributed_Nmm": 0.24768248346691732,
+        "distributed_p99_MPa": 0.2982889894501191,
+        "distributed_max_MPa": 0.4515769088455345,
+        "patch_mm": 0.34114867214831346,
+        "patch_Nmm": 3.3074442325321853,
+        "patch_p99_MPa": 1.6263016126927377,
+        "patch_max_MPa": 2.3769620888033236,
+        "twist_mm": 0.0186494877301259,
+        "twist_Nmm": 0.0932316553764389,
+        "twist_p99_MPa": 0.2576869852199119,
+        "twist_max_MPa": 0.3614470184796678,
+        "payload_mm": 0.08644251198629406,
+        "payload_Nmm": 0.2833716237387103,
+        "payload_p99_MPa": 0.387802954216264,
+        "payload_max_MPa": 0.7362457135009164,
+        "floor1_mm": 0.10617968011575497,
+        "floor1_Nmm": 0.8494290238160862,
+        "floor1_p99_MPa": 1.3544951606924478,
+        "floor1_max_MPa": 2.492333589384562,
+        "floor2_mm": 0.08592928433212786,
+        "floor2_Nmm": 0.6832081862741759,
+        "floor2_p99_MPa": 1.2160174664098653,
+        "floor2_max_MPa": 2.1623868063211753,
+        "floor3_mm": 0.08576279599768906,
+        "floor3_Nmm": 0.6768962274966138,
+        "floor3_p99_MPa": 1.1758021927141071,
+        "floor3_max_MPa": 2.3462206950033107,
+        "floor4_mm": 0.11258387612926306,
+        "floor4_Nmm": 0.8971278695981049,
+        "floor4_p99_MPa": 1.3258091179465903,
+        "floor4_max_MPa": 2.730244454904215,
+        "compression_N_mm": 8.78347772626256
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 15.344454359190532,
+          "equiv_peak_MPa": 3.8243499010188926,
+          "max_deflection_mm": 0.16292692554096525
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 17.109545265599333,
+          "equiv_peak_MPa": 3.6997454944486927,
+          "max_deflection_mm": 0.14702109799210972
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 17.189132171417143,
+          "equiv_peak_MPa": 4.032949762972609,
+          "max_deflection_mm": 0.14741880357945622
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 14.930963150604128,
+          "equiv_peak_MPa": 4.076517934831609,
+          "max_deflection_mm": 0.16809857058382066
+        }
+      ],
+      "linear_10g_mm": 0.2881417066209802,
+      "linear_10g_peak_MPa": 2.454152378336388,
+      "relative_stiffness": {
+        "distributed": 0.9298582198400231,
+        "patch": 0.9440931180443517,
+        "twist": 0.93230553111927,
+        "payload": 0.9416436425664144,
+        "buckling": 0.9309908239820419,
+        "floor1": 0.6186107292351405,
+        "floor2": 0.5897900913847592,
+        "floor3": 0.5682709888086387,
+        "floor4": 0.6095669325977705
+      }
+    }
+  },
+  {
+    "panel": "PowerCover",
+    "scenario": "low",
+    "n": 132,
+    "overrides": {
+      "modulus": 1220,
+      "shear": 200,
+      "core": 0.075
+    },
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 50405,
+        "plate_mm3": 49320.0,
+        "distributed_mm": 0.5425638194505237,
+        "distributed_Nmm": 3.130547449284737,
+        "distributed_p99_MPa": 1.0195846302870164,
+        "distributed_max_MPa": 1.7763557113067516,
+        "patch_mm": 1.1862407501497878,
+        "patch_Nmm": 11.65738755975073,
+        "patch_p99_MPa": 2.2986381212968463,
+        "patch_max_MPa": 3.376752727162746,
+        "twist_mm": 0.11269179331095432,
+        "twist_Nmm": 0.7925826295786105,
+        "twist_p99_MPa": 0.6466156657181504,
+        "twist_max_MPa": 0.942139519089998,
+        "payload_mm": 0.5292667544269292,
+        "payload_Nmm": 3.0048828456243757,
+        "payload_p99_MPa": 1.0065643681865577,
+        "payload_max_MPa": 2.173572366194813,
+        "floor1_mm": 0.9473327850203737,
+        "floor1_Nmm": 7.870279640292172,
+        "floor1_p99_MPa": 2.3747582470964184,
+        "floor1_max_MPa": 4.562824015351569,
+        "floor2_mm": 0.5025270440480675,
+        "floor2_Nmm": 3.7605776764339565,
+        "floor2_p99_MPa": 1.5814861520217025,
+        "floor2_max_MPa": 3.603170619814012,
+        "floor3_mm": 0.4686908666254669,
+        "floor3_Nmm": 3.481152482102868,
+        "floor3_p99_MPa": 1.50606276531367,
+        "floor3_max_MPa": 3.4766191589598296,
+        "floor4_mm": 1.1424778482348348,
+        "floor4_Nmm": 9.862528560678054,
+        "floor4_p99_MPa": 2.6421214775288595,
+        "floor4_max_MPa": 4.610049413670219,
+        "compression_N_mm": 2.5081890146116512
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.041037359267573,
+          "equiv_peak_MPa": 2.3001366325150534,
+          "max_deflection_mm": 0.47755399609467
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 7.292689381677047,
+          "equiv_peak_MPa": 2.627680411948835,
+          "max_deflection_mm": 0.3664773638134895
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 7.579725439410728,
+          "equiv_peak_MPa": 2.6351818682310553,
+          "max_deflection_mm": 0.3552548084980512
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 4.503196114097262,
+          "equiv_peak_MPa": 2.075995660543609,
+          "max_deflection_mm": 0.5144801806613309
+        }
+      ],
+      "linear_10g_mm": 1.7642225147564305,
+      "linear_10g_peak_MPa": 7.245241220649378
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 50405,
+        "plate_mm3": 47933.92624582776,
+        "distributed_mm": 0.5750270259771095,
+        "distributed_Nmm": 3.3593858815826207,
+        "distributed_p99_MPa": 1.0457129252927369,
+        "distributed_max_MPa": 1.8595657085302602,
+        "patch_mm": 1.252998949826532,
+        "patch_Nmm": 12.31880800192647,
+        "patch_p99_MPa": 2.2997984877120103,
+        "patch_max_MPa": 3.358424722439052,
+        "twist_mm": 0.11659414217570342,
+        "twist_Nmm": 0.8523744970927786,
+        "twist_p99_MPa": 0.648139598201685,
+        "twist_max_MPa": 0.9398783483880233,
+        "payload_mm": 0.5561861586493548,
+        "payload_Nmm": 3.160298892220073,
+        "payload_p99_MPa": 1.0069571929262702,
+        "payload_max_MPa": 2.1786263528083034,
+        "floor1_mm": 1.1836450098887135,
+        "floor1_Nmm": 10.537569779869829,
+        "floor1_p99_MPa": 3.4644271211784736,
+        "floor1_max_MPa": 6.377205540226176,
+        "floor2_mm": 0.5985181296078196,
+        "floor2_Nmm": 4.989281176081789,
+        "floor2_p99_MPa": 2.137605695208398,
+        "floor2_max_MPa": 4.540009752441579,
+        "floor3_mm": 0.5515650201123723,
+        "floor3_Nmm": 4.589663158067377,
+        "floor3_p99_MPa": 2.1028131636986283,
+        "floor3_max_MPa": 4.398268659868326,
+        "floor4_mm": 1.4903836956579926,
+        "floor4_Nmm": 13.52142248136909,
+        "floor4_p99_MPa": 3.7855044245297154,
+        "floor4_max_MPa": 6.805424126791152,
+        "compression_N_mm": 2.3070866751426036
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 4.356570697445853,
+          "equiv_peak_MPa": 2.7782746788138706,
+          "max_deflection_mm": 0.5156633166259176
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 6.33134541905404,
+          "equiv_peak_MPa": 2.8744369948581654,
+          "max_deflection_mm": 0.37894250181132605
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 6.601225843206908,
+          "equiv_peak_MPa": 2.903396474288981,
+          "max_deflection_mm": 0.364100526497473
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 3.8459515291973205,
+          "equiv_peak_MPa": 2.6173331327268774,
+          "max_deflection_mm": 0.573194345340661
+        }
+      ],
+      "linear_10g_mm": 1.8539538621645162,
+      "linear_10g_peak_MPa": 7.262087842694345,
+      "relative_stiffness": {
+        "distributed": 0.9318808733606759,
+        "patch": 0.9463080809383257,
+        "twist": 0.9298525850807337,
+        "payload": 0.9508223582970915,
+        "buckling": 0.9198216967311832,
+        "floor1": 0.7468780567723456,
+        "floor2": 0.7537313580284595,
+        "floor3": 0.7584766816675753,
+        "floor4": 0.7294002220748182
+      }
+    }
+  },
+  {
+    "panel": "PowerCover",
+    "scenario": "solid",
+    "n": 132,
+    "overrides": {
+      "core": 1.0
+    },
+    "control": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 50405,
+        "plate_mm3": 49320.0,
+        "distributed_mm": 0.292837324844816,
+        "distributed_Nmm": 1.6100089058200766,
+        "distributed_p99_MPa": 0.9031136888500294,
+        "distributed_max_MPa": 1.5036774226848093,
+        "patch_mm": 0.674399921469184,
+        "patch_Nmm": 6.640266153563487,
+        "patch_p99_MPa": 1.7561988034280303,
+        "patch_max_MPa": 2.4412592036480247,
+        "twist_mm": 0.0541881842972792,
+        "twist_Nmm": 0.371619223185256,
+        "twist_p99_MPa": 0.48918238679050113,
+        "twist_max_MPa": 0.7680299682026608,
+        "payload_mm": 0.2880028685369925,
+        "payload_Nmm": 1.557573257957762,
+        "payload_p99_MPa": 0.8927586389364549,
+        "payload_max_MPa": 1.8995968998521653,
+        "floor1_mm": 0.5177796729669855,
+        "floor1_Nmm": 4.091683118239121,
+        "floor1_p99_MPa": 1.770562304664051,
+        "floor1_max_MPa": 3.9396506809890957,
+        "floor2_mm": 0.2505311814262538,
+        "floor2_Nmm": 1.6707943881034795,
+        "floor2_p99_MPa": 1.1673734537990246,
+        "floor2_max_MPa": 3.272087678772716,
+        "floor3_mm": 0.2302283215001998,
+        "floor3_Nmm": 1.5134303442543866,
+        "floor3_p99_MPa": 1.1186327009063266,
+        "floor3_max_MPa": 3.1793642606881956,
+        "floor4_mm": 0.6388801499164948,
+        "floor4_Nmm": 5.325129166099354,
+        "floor4_p99_MPa": 2.0103032146572697,
+        "floor4_max_MPa": 3.90199671975495,
+        "compression_N_mm": 4.247933895821747
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 6.991397609516343,
+          "equiv_peak_MPa": 2.7543664353396595,
+          "max_deflection_mm": 0.3620003567837536
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 10.940911218147198,
+          "equiv_peak_MPa": 3.579962079144563,
+          "max_deflection_mm": 0.2741039413362171
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 11.495656524948403,
+          "equiv_peak_MPa": 3.6548879508568013,
+          "max_deflection_mm": 0.26466257062816906
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 6.1284398034233405,
+          "equiv_peak_MPa": 2.3913152010173544,
+          "max_deflection_mm": 0.39153385403653174
+        }
+      ],
+      "linear_10g_mm": 0.960009561789975,
+      "linear_10g_peak_MPa": 6.331989666173884
+    },
+    "R1": {
+      "values": {
+        "n": 132,
+        "edge_mm": 1.0,
+        "elems": 16440,
+        "dof": 50405,
+        "plate_mm3": 47933.92624582776,
+        "distributed_mm": 0.3032479570074866,
+        "distributed_Nmm": 1.6869960018985901,
+        "distributed_p99_MPa": 0.9118235516141655,
+        "distributed_max_MPa": 1.5169196199261987,
+        "patch_mm": 0.6940197714663737,
+        "patch_Nmm": 6.8391439359257005,
+        "patch_p99_MPa": 1.7726896033657793,
+        "patch_max_MPa": 2.4550660620771447,
+        "twist_mm": 0.053828417250040284,
+        "twist_Nmm": 0.3820634417604064,
+        "twist_p99_MPa": 0.49912388586202444,
+        "twist_max_MPa": 0.764951120537817,
+        "payload_mm": 0.2952821633322257,
+        "payload_Nmm": 1.5946815216243264,
+        "payload_p99_MPa": 0.8918767752169202,
+        "payload_max_MPa": 1.919265874963765,
+        "floor1_mm": 0.6416839461122803,
+        "floor1_Nmm": 5.638929862071281,
+        "floor1_p99_MPa": 2.829617275614349,
+        "floor1_max_MPa": 4.667511593919971,
+        "floor2_mm": 0.28684777859026633,
+        "floor2_Nmm": 2.2705173733196267,
+        "floor2_p99_MPa": 1.7264989239860973,
+        "floor2_max_MPa": 3.9093317618886636,
+        "floor3_mm": 0.2619931165037403,
+        "floor3_Nmm": 2.0747512243094457,
+        "floor3_p99_MPa": 1.724881288701244,
+        "floor3_max_MPa": 3.7701180161926655,
+        "floor4_mm": 0.8387560169413458,
+        "floor4_Nmm": 7.588134525016579,
+        "floor4_p99_MPa": 3.078883958402542,
+        "floor4_max_MPa": 5.0980072975432265,
+        "compression_N_mm": 4.055778102597785
+      },
+      "local_1mJ": [
+        {
+          "case": "floor1",
+          "peak_equivalent_N": 5.955478367075601,
+          "equiv_peak_MPa": 2.7797264325664948,
+          "max_deflection_mm": 0.38215348595713916
+        },
+        {
+          "case": "floor2",
+          "peak_equivalent_N": 9.385395601033808,
+          "equiv_peak_MPa": 3.6690625121011613,
+          "max_deflection_mm": 0.26921798793474055
+        },
+        {
+          "case": "floor3",
+          "peak_equivalent_N": 9.818202452587025,
+          "equiv_peak_MPa": 3.7015781953125355,
+          "max_deflection_mm": 0.2572301459017941
+        },
+        {
+          "case": "floor4",
+          "peak_equivalent_N": 5.133900968872206,
+          "equiv_peak_MPa": 2.6172664604174747,
+          "max_deflection_mm": 0.43060903280225676
+        }
+      ],
+      "linear_10g_mm": 0.9842738777740856,
+      "linear_10g_peak_MPa": 6.397552916545884,
+      "relative_stiffness": {
+        "distributed": 0.9543643873536924,
+        "patch": 0.9709206613831421,
+        "twist": 0.9726636536408002,
+        "payload": 0.9767299845371216,
+        "buckling": 0.9547648814843926,
+        "floor1": 0.7256134086293055,
+        "floor2": 0.7358650533735763,
+        "floor3": 0.7294514766502246,
+        "floor4": 0.7017705272018382
+      }
+    }
+  }
+]
